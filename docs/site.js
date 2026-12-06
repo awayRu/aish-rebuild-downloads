@@ -3,6 +3,7 @@ const picker = gallery.querySelector(".gallery-picker");
 const tabs = Array.from(picker.querySelectorAll("button"));
 const panels = tabs.map((tab) => document.getElementById(tab.dataset.panel));
 const isAndroid = /android/i.test(navigator.userAgentData?.platform || navigator.userAgent);
+const desktopLayout = window.matchMedia("(min-width: 900px)");
 
 function selectTab(selectedIndex, moveFocus = false) {
   tabs.forEach((tab, index) => {
@@ -19,6 +20,13 @@ function selectTab(selectedIndex, moveFocus = false) {
 picker.setAttribute("role", "tablist");
 picker.setAttribute("aria-label", "Экраны Aish Rebuild");
 
+function syncTabOrientation() {
+  picker.setAttribute("aria-orientation", desktopLayout.matches ? "vertical" : "horizontal");
+}
+
+syncTabOrientation();
+desktopLayout.addEventListener("change", syncTabOrientation);
+
 tabs.forEach((tab, index) => {
   const panel = panels[index];
   tab.setAttribute("role", "tab");
@@ -29,9 +37,11 @@ tabs.forEach((tab, index) => {
 
   tab.addEventListener("click", () => selectTab(index));
   tab.addEventListener("keydown", (event) => {
+    const previousKey = desktopLayout.matches ? "ArrowUp" : "ArrowLeft";
+    const nextKey = desktopLayout.matches ? "ArrowDown" : "ArrowRight";
     const destinations = {
-      ArrowLeft: (index + tabs.length - 1) % tabs.length,
-      ArrowRight: (index + 1) % tabs.length,
+      [previousKey]: (index + tabs.length - 1) % tabs.length,
+      [nextKey]: (index + 1) % tabs.length,
       Home: 0,
       End: tabs.length - 1,
     };

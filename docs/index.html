@@ -16,8 +16,9 @@
   <link rel="canonical" href="https://aishr.cc/">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="./aish-icon.png">
-  <link rel="stylesheet" href="./site.css?v=0.3.0">
-  <script defer src="./site.js?v=0.3.0-navigation"></script>
+  <link rel="stylesheet" href="./site.css?v=0.3.0-wide">
+  <link rel="stylesheet" href="./desktop.css?v=0.3.0-wide" media="(min-width: 900px)">
+  <script defer src="./site.js?v=0.3.0-wide"></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -44,7 +45,9 @@
         <p class="hero-summary">Работайте с документами, пишите код и храните диалоги и заметки в своём рабочем пространстве.</p>
         <div class="hero-actions">
           <a class="button button-primary hero-windows" href="./downloads/v0.3.0/Aish-Rebuild-Windows-x64.exe" download aria-label="Скачать Aish Rebuild для Windows, EXE">
-            <span class="platform-windows" aria-hidden="true"></span> Windows <span class="file-kind">EXE</span>
+            <span class="platform-windows" aria-hidden="true"></span>
+            <span class="compact-label">Windows</span><span class="desktop-only">Скачать для Windows</span>
+            <span class="file-kind">EXE</span>
           </a>
           <a class="button button-outline hero-android" href="./downloads/v0.3.0/Aish-Rebuild-Android.apk" download aria-label="Скачать Aish Rebuild для Android, APK">
             <span class="platform-android" aria-hidden="true"></span> Android <span class="file-kind">APK</span>
@@ -55,6 +58,10 @@
       <figure class="hero-stage">
         <div class="stage-glow" aria-hidden="true"></div>
         <div class="desktop-preview">
+          <div class="desktop-only preview-bar">
+            <span><span class="platform-windows" aria-hidden="true"></span> Aish Rebuild для Windows</span>
+            <a href="#screens">Смотреть экраны <span aria-hidden="true">↘</span></a>
+          </div>
           <img src="./screens/home-desktop.webp" width="980" height="860" alt="Главная Aish Rebuild в широком окне Windows с боковой панелью" fetchpriority="high">
         </div>
         <div class="phone-preview">

@@ -25,6 +25,7 @@ body {
     linear-gradient(var(--canvas), var(--page-end));
 }
 [hidden] { display: none !important; }
+.desktop-only { display: none; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 button { font: inherit; }
