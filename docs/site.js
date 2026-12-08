@@ -52,7 +52,9 @@ tabs.forEach((tab, index) => {
   });
 });
 
-selectTab(isAndroid ? 1 : 0);
+const target = isAndroid ? (window.matchMedia("(min-width: 720px)").matches ? "screen-tablet" : "screen-android")
+                         : "screen-windows";
+selectTab(tabs.findIndex((tab) => tab.dataset.panel === target));
 gallery.classList.add("is-enhanced");
 picker.hidden = false;
 

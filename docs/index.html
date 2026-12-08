@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1427">
+  <meta name="theme-color" content="#0a1226">
   <title>Aish Rebuild — чат с ИИ, PDF и Python</title>
   <meta name="description" content="Чат с ИИ, работа с PDF, редактор Python и проекты в Aish Rebuild. Скачать для Windows и Android.">
   <meta property="og:type" content="website">
@@ -16,9 +16,10 @@
   <link rel="canonical" href="https://aishr.cc/">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="./aish-icon.png">
-  <link rel="stylesheet" href="./site.css?v=0.3.0-wide">
-  <link rel="stylesheet" href="./desktop.css?v=0.3.0-wide" media="(min-width: 900px)">
-  <script defer src="./site.js?v=0.3.0-wide"></script>
+  <link rel="stylesheet" href="./site.css?v=0.3.9-neon">
+  <link rel="stylesheet" href="./desktop.css?v=0.3.9-neon" media="(min-width: 900px)">
+  <link rel="stylesheet" href="./neon.css?v=0.3.9">
+  <script defer src="./site.js?v=0.3.9-neon"></script>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -41,19 +42,19 @@
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <h1 id="hero-title">Aish <span>Rebuild</span></h1>
-        <p class="hero-tagline">Чат с ИИ, PDF и Python</p>
-        <p class="hero-summary">Работайте с документами, пишите код и храните диалоги и заметки в своём рабочем пространстве.</p>
+        <p class="hero-tagline">Чат, документы и код в одном приложении</p>
+        <p class="hero-summary">Общайтесь с ИИ, открывайте PDF, запускайте Python и продолжайте работу в проектах на телефоне, планшете или компьютере.</p>
         <div class="hero-actions">
-          <a class="button button-primary hero-windows" href="./downloads/v0.3.2/Aish-Rebuild-Windows-x64.exe" download aria-label="Скачать Aish Rebuild для Windows, EXE" aria-describedby="windows-requirements">
+          <a class="button button-primary hero-windows" href="./downloads/v0.3.9/Aish-Rebuild-Windows-x64.exe" download aria-label="Скачать Aish Rebuild для Windows, EXE" aria-describedby="windows-requirements">
             <span class="platform-windows" aria-hidden="true"></span>
             <span class="compact-label">Windows</span><span class="desktop-only">Скачать для Windows</span>
             <span class="file-kind">EXE</span>
           </a>
-          <a class="button button-outline hero-android" href="./downloads/v0.3.2/Aish-Rebuild-Android.apk" download aria-label="Скачать Aish Rebuild для Android, APK" aria-describedby="android-requirements">
+          <a class="button button-outline hero-android" href="./downloads/v0.3.9/Aish-Rebuild-Android.apk" download aria-label="Скачать Aish Rebuild для Android, APK" aria-describedby="android-requirements">
             <span class="platform-android" aria-hidden="true"></span> Android <span class="file-kind">APK</span>
           </a>
         </div>
-        <p class="hero-note">Windows 10/11 x64 и Android 11+</p>
+        <p class="hero-note">Windows 10/11 x64 · Android 11+ · планшеты</p>
       </div>
       <figure class="hero-stage">
         <div class="stage-glow" aria-hidden="true"></div>
@@ -62,17 +63,17 @@
             <span><span class="platform-windows" aria-hidden="true"></span> Aish Rebuild для Windows</span>
             <a href="#screens">Смотреть экраны <span aria-hidden="true">↘</span></a>
           </div>
-          <img src="./screens/home-desktop.webp" width="980" height="860" alt="Главная Aish Rebuild в широком окне Windows с боковой панелью" fetchpriority="high">
+          <img src="./screens/home-desktop.webp" width="1180" height="800" alt="Главная Aish Rebuild в широком окне Windows с боковой панелью" fetchpriority="high">
         </div>
         <div class="phone-preview">
-          <img src="./screens/home-android.webp" width="412" height="867" alt="Главная Aish Rebuild с нижним меню Android" fetchpriority="high">
+          <img src="./screens/home-android.webp" width="412" height="880" alt="Главная Aish Rebuild с нижним меню Android" fetchpriority="high">
         </div>
       </figure>
     </section>
 
     <section id="features" class="wrap section" aria-labelledby="features-title">
       <div class="section-heading">
-        <h2 id="features-title">Инструменты на каждый день</h2>
+        <h2 id="features-title">50 основных инструментов</h2>
       </div>
       <div class="feature-grid">
         <article class="feature feature-chat">
@@ -112,6 +113,7 @@
         <div class="gallery-picker" hidden>
           <button type="button" class="gallery-tab" id="screen-windows-tab" data-panel="screen-windows">Windows</button>
           <button type="button" class="gallery-tab" id="screen-android-tab" data-panel="screen-android">Android</button>
+          <button type="button" class="gallery-tab" id="screen-tablet-tab" data-panel="screen-tablet">Планшет</button>
           <button type="button" class="gallery-tab" id="screen-pdf-tab" data-panel="screen-pdf">PDF</button>
           <button type="button" class="gallery-tab" id="screen-python-tab" data-panel="screen-python">Python</button>
         </div>
@@ -121,7 +123,16 @@
             <p>Разверните приложение, чтобы рядом с перепиской появились история, проекты и поиск. В компактном окне навигация возвращается вниз.</p>
           </div>
           <div class="gallery-image gallery-wide">
-            <img src="./screens/chat-desktop.webp" width="980" height="860" alt="Открытый чат Aish Rebuild с боковой панелью Windows" decoding="async">
+            <img src="./screens/chat-desktop.webp" width="1180" height="800" alt="Открытый чат Aish Rebuild с боковой панелью Windows" decoding="async">
+          </div>
+        </article>
+        <article class="gallery-panel" id="screen-tablet">
+          <div class="gallery-copy">
+            <h3>Больше места на планшете</h3>
+            <p>На широком экране разделы переходят в боковую панель. При повороте приложение подстраивает раскладку.</p>
+          </div>
+          <div class="gallery-image gallery-wide">
+            <img src="./screens/home-tablet.webp" width="1024" height="768" alt="Главная и боковая панель Aish Rebuild на планшете" decoding="async">
           </div>
         </article>
         <article class="gallery-panel" id="screen-android">
@@ -130,7 +141,7 @@
             <p>На телефоне основные разделы доступны в нижнем меню. Поиск и категории помогают быстро найти нужный инструмент.</p>
           </div>
           <div class="gallery-image gallery-phone">
-            <img src="./screens/tools-android.webp" width="412" height="867" alt="Каталог Aish Rebuild на Android с поиском, категориями и действиями" decoding="async">
+            <img src="./screens/tools-android.webp" width="412" height="880" alt="Каталог Aish Rebuild на Android с поиском, категориями и действиями" decoding="async">
           </div>
         </article>
         <article class="gallery-panel" id="screen-pdf">
@@ -139,7 +150,7 @@
             <p>Выберите файл. Когда появится результат, его можно скопировать и использовать дальше.</p>
           </div>
           <div class="gallery-image gallery-phone">
-            <img src="./screens/pdf-result.webp" width="412" height="824" alt="Результат извлечения текста из PDF в Aish Rebuild" decoding="async">
+            <img src="./screens/pdf-result.webp" width="412" height="880" alt="Результат извлечения текста из PDF в Aish Rebuild" decoding="async">
           </div>
         </article>
         <article class="gallery-panel" id="screen-python">
@@ -148,7 +159,7 @@
             <p>Вставьте или откройте код, запустите его и проверьте результат в том же окне.</p>
           </div>
           <div class="gallery-image gallery-phone">
-            <img src="./screens/python-editor-output.webp?v=0.3.0" width="412" height="824" alt="Редактор Python с выводом программы" decoding="async">
+            <img src="./screens/python-editor-output.webp?v=0.3.9" width="412" height="880" alt="Редактор Python с выводом программы" decoding="async">
           </div>
         </article>
       </div>
@@ -163,18 +174,18 @@
         <article class="download-card" id="download-windows">
           <div class="download-heading">
             <span class="platform-symbol" aria-hidden="true"><span class="platform-windows"></span></span>
-            <div><h3>Windows</h3><p id="windows-requirements">Windows 10/11 · x64 · 108,6&nbsp;МБ</p></div>
+            <div><h3>Windows</h3><p id="windows-requirements">Windows 10/11 · x64 · 109,3&nbsp;МБ</p></div>
           </div>
           <p>Запустите EXE, затем откройте Aish Rebuild из меню «Пуск».</p>
-          <a class="button button-primary" href="./downloads/v0.3.2/Aish-Rebuild-Windows-x64.exe" download aria-describedby="windows-requirements">Скачать EXE <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="./downloads/v0.3.9/Aish-Rebuild-Windows-x64.exe" download aria-describedby="windows-requirements">Скачать EXE <span aria-hidden="true">↓</span></a>
         </article>
         <article class="download-card" id="download-android">
           <div class="download-heading">
             <span class="platform-symbol" aria-hidden="true"><span class="platform-android"></span></span>
-            <div><h3>Android</h3><p id="android-requirements">Android 11 и новее · 119,8&nbsp;МБ</p></div>
+            <div><h3>Android</h3><p id="android-requirements">Android 11 и новее · 120,7&nbsp;МБ</p></div>
           </div>
           <p>Откройте скачанный APK. Android может запросить разрешение на установку для браузера или файлового менеджера.</p>
-          <a class="button button-primary" href="./downloads/v0.3.2/Aish-Rebuild-Android.apk" download aria-describedby="android-requirements">Скачать APK <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="./downloads/v0.3.9/Aish-Rebuild-Android.apk" download aria-describedby="android-requirements">Скачать APK <span aria-hidden="true">↓</span></a>
         </article>
       </div>
       <details class="migration">
@@ -186,7 +197,7 @@
           <li>В новом приложении войдите, откройте «Чат» → «⋮» → «История чатов». В меню истории выберите «Импорт диалога».</li>
         </ol>
       </details>
-      <p class="download-help">После установки откройте раздел «Обновления» в настройках, чтобы проверить версию.</p>
+      <p class="download-help">Aish проверяет версию при запуске. Когда выйдет исправление, приложение может загрузить его заранее и предложит установку.</p>
     </section>
   </main>
 

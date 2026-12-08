@@ -1,0 +1,78 @@
+:root {
+  --canvas: #0a1226;
+  --page-end: #080d1f;
+  --panel: #172541;
+  --ink: #f2f6ff;
+  --muted: #becbe8;
+  --blue: #a7d6ff;
+  --lilac: #ccbeff;
+  --edge: #a99bfb48;
+  --desktop-edge: #8d84d045;
+  --desktop-surface: #121b37;
+  --desktop-accent: #ded3ff;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 760px 570px at 81% 13rem, #41338b78, transparent 78%),
+    radial-gradient(ellipse 560px 490px at 2% 36rem, #17457464, transparent 82%),
+    linear-gradient(var(--canvas), var(--page-end));
+}
+
+.topbar { background: #0b1329ec; border-color: var(--edge); }
+.wordmark img { object-fit: contain; filter: drop-shadow(0 0 7px #8e6dff88); }
+.navigation a:hover, .footer nav a:hover { color: #decfff; }
+.hero { position: relative; isolation: isolate; }
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: auto 8% 0 4%;
+  content: "";
+  height: 7rem;
+  background: url("./neon-wave.webp") center bottom / 100% auto no-repeat;
+  pointer-events: none;
+}
+.hero h1 span {
+  background-image: linear-gradient(110deg, #9dd5ff, #d6bdff 65%, #a88bff);
+}
+.hero-tagline { color: #edf0ff; }
+.stage-glow { background: radial-gradient(ellipse, #5f45db58, #276fe32a 52%, transparent 76%); }
+.desktop-preview, .phone-preview, .gallery-image {
+  border-color: #9c8ee789;
+  box-shadow: 0 20px 60px #060716b0, 0 0 25px #624dce32;
+}
+.button-primary, .button-primary:hover, .hero-actions .button-primary, .hero-actions .button-primary:hover {
+  background: linear-gradient(115deg, #3c72bd, #6450cc 54%, #6b3dcc);
+  color: #fff;
+  border-color: #c1b2ffb5;
+  box-shadow: 0 8px 26px #6545c746, inset 0 1px #e6deff45;
+}
+.button-primary:hover { box-shadow: 0 10px 29px #8062df62, inset 0 1px #fff7; }
+.hero-actions .button-primary .platform-windows { color: #fff; }
+.button-outline { border-color: #a69bfb6e; background: #192948e8; }
+.button-outline:hover { background: #27345c; border-color: #c3adff; }
+.feature, .download-card, .gallery-panel, .migration {
+  color: var(--ink);
+  border-color: var(--edge);
+  background: linear-gradient(145deg, #202f55, #131c37 72%);
+}
+.gallery-tab[aria-selected="true"] { color: #fff; background: linear-gradient(112deg, #395c9f, #6347bc); }
+.footer { border-color: var(--edge); }
+:focus-visible { outline-color: #c6b3ff; }
+@media (max-width: 720px) {
+  .hero::after { inset-inline: -8px; height: 4.5rem; }
+  .desktop-preview, .phone-preview, .gallery-image { box-shadow: 0 12px 32px #08071899; }
+}
+@media (max-width: 520px) {
+  .hero-stage { min-width: 0; aspect-ratio: auto; padding-block: 0; }
+  .desktop-preview { display: none; }
+  .phone-preview { position: relative; inset: auto; width: min(74%, 290px); margin-inline: auto; }
+  .topbar-inner { grid-template-columns: minmax(0, 1fr) auto; gap: .3rem; }
+  .top-download { padding-inline: .62rem; }
+  .hero-copy { min-width: 0; }
+  .gallery-picker { max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button { transition: none; }
+}
