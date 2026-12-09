@@ -76,3 +76,27 @@ body {
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+/* Match the blue edge and violet reflected light of the application panels. */
+.feature,.download-card,.gallery-panel{
+  background:radial-gradient(ellipse at 97% 95%,#5f419535,transparent 58%),linear-gradient(145deg,#203457,#131c37 76%);
+  box-shadow:inset 0 1px 0 #b6c7ff30,0 12px 30px #04081755;
+}
+.button:active,.gallery-tab:active{transform:scale(.978)}
+@media(prefers-reduced-motion:reduce){.button:active,.gallery-tab:active{transform:none}}
+
+.hero-stage .desktop-preview,
+.hero-stage .phone-preview {
+  border-color: #9eabf5ad;
+  box-shadow: 0 0 0 1px #b1b8ff23, 0 0 28px #6354ed53, 0 20px 60px #060716b0;
+}
+
+.gallery-tab[aria-selected="true"] {
+  background: linear-gradient(110deg, #446abd, #7951cb);
+  box-shadow: inset 0 1px #d8d2ff88, 0 0 16px #684ae83d;
+}
+
+.feature .feature-icon {
+  border-color: #afc8ff6b;
+  background: linear-gradient(145deg, #374e82, #242050);
+}

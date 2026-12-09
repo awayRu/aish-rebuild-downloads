@@ -29,3 +29,9 @@ footer { display: flex; flex-wrap: wrap; gap: .75rem 1.15rem; margin-top: 2rem; 
 .plan p, .payment-agent ul { margin: 0; }
 .plan strong { display: block; color: #b4dfff; font-size: 1.9rem; }
 .payment-agent { margin-top: 1rem; }
+
+body{background:radial-gradient(ellipse at 85% 2%,#51407777,transparent 35rem),linear-gradient(145deg,#101d36,#090f20);color:#f3f4ff}
+.plan,.payment-agent{background:linear-gradient(135deg,#223657,#221c41);border-color:#666392}
+details.plan{margin-block:.75rem}summary{cursor:pointer;font-weight:600}a{color:#c6caff}
+
+h1{font-size:clamp(1.7rem,6vw,3.2rem);overflow-wrap:anywhere}

@@ -1,0 +1,21 @@
+/* Public navigation and service cards use the application's blue/violet surfaces. */
+.top-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .45rem; }
+.top-actions .button { min-height: 42px; white-space: nowrap; padding-inline: .75rem; }
+.top-actions .button:focus-visible, .inline-link:focus-visible { outline: 2px solid #d0c0ff; outline-offset: 3px; }
+.hero-copy { animation: settle-copy .38s ease-out both; }
+@keyframes settle-copy { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.service-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.15rem; align-items: center;
+  padding: clamp(1.05rem, 3.4vw, 2.15rem); border: 1px solid #9396ed78; border-radius: 22px;
+  background: radial-gradient(ellipse at 86% 100%, #6b47bf3a, transparent 70%), linear-gradient(135deg,#20375d,#101b36 75%);
+  box-shadow: inset 0 1px #e4e6ff24, 0 17px 45px #04061255;
+}
+.service-card h2 { margin: 0; }
+.service-card p { color: var(--muted); margin: .55rem 0 0; max-width: 52ch; }
+.service-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.service-actions .button { justify-content: center; }
+@media (max-width: 930px) { .top-actions .button { padding-inline: .6rem; } }
+@media (max-width: 720px) { .top-actions { gap: .28rem; } .service-card { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 410px) { .top-actions a:first-child { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-copy { animation: none; } }
+
