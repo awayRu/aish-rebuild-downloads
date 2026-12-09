@@ -73,6 +73,17 @@ jobs:
           e0bd30dda40a5f4621a8d1b8c4224fd21a3808dd3e3dbc6de0ee6edeb29e5f51  Aish-Rebuild-Android.apk
           CHECKSUMS
 
+      - name: Include verified Android update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          destination="docs/downloads/v0.3.14"
+          gh release download aish-rebuild-v0.3.14 --repo "$GITHUB_REPOSITORY" --dir "$destination" --pattern 'Aish-Rebuild-Android.apk'
+          cd "$destination"
+          sha256sum --check <<'CHECKSUMS'
+          e112953b8dafa6aabbf32fc58ab3e8932606d39901e1c7ed33d745a507639d09  Aish-Rebuild-Android.apk
+          CHECKSUMS
+
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: docs
