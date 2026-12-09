@@ -1,26 +1,50 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.15",
+    "version": "0.3.18",
     "changes": [
-      "Восстановление пароля профиля на компьютере по коду из письма."
+      "Обновлены интерфейс и просмотр документов.",
+      "Добавлена поддержка серверных моделей Aish. Доступ появится после включения на сервере."
     ],
+    "channel": "direct",
+    "arches": [
+      "x64"
+    ],
+    "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.15/Aish-Rebuild-Windows-x64.exe",
-      "size": 114033463,
-      "sha256": "41e7780019ec7da26d4bc41c0d69d081bc42987c5fe5105bf3c2c8a9de304027"
+      "url": "https://aishr.cc/downloads/v0.3.18/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "2c505a88a48539977d9e94f7d9df5c20b1b1914d023549ff2636eb562c2238a7",
+      "size": 117790700
+    },
+    "signing": {
+      "algorithm": "RS256",
+      "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
+      "signature": "Jsr7pJjh1P9hpv4JCIEMN5KgP5moIFR1pOFthyX0HuoWPl3Q2ZnaOgkfGtmRuKs8UHunYdUzlzA5XnTTJGlVWXJl6B34CUYjlzIOVPuQxPBk947WRVtFdPtGKm6ZL+65qhrB5nbmSJDj3+TKidKKk2zWn3At2/ZIhzDDZA9D+zY+KY9bWPiY6pW0jd4n3++GirBBdmYwxsD+X0ZGVRGERKkaPGpQ3hiiZKLyyY64rwdDMESPQBJ8NqVGjVm8ahH9w3DOWGuvzbVnObacttMuwHA/RX5lawSW02yWb+rDgHlUMmEe5G5aocXnpj579tjDnvJf55oSoZ4Y0N0Zt5QzRo9XhGjAI5To2DGxW55s2+7pjT3GE9VFEDj66KL+z6/U0UCchZqIWRrHNm82URjReT2RDbmVCbXqIzYTUkJ8E0jgkATTNHRgwJp8uYsviloLvQMfA8JiorFCxCqQX4aiGIlCHkcFkVzNHP6OwHOcGz0kIc1HGEdGNOW/+EjGeagM"
     }
   },
   "android": {
-    "version": "0.3.15",
+    "version": "0.3.18",
     "changes": [
-      "Вход через Google с выбором аккаунта на Android.",
-      "Восстановление пароля профиля на устройстве по коду из письма."
+      "Обновлены интерфейс и просмотр документов.",
+      "Добавлена поддержка серверных моделей Aish. Доступ появится после включения на сервере."
     ],
+    "channel": "direct",
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "min_sdk": 30,
+    "version_code": 20,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.15/Aish-Rebuild-Android.apk",
-      "size": 123487320,
-      "sha256": "9ff4b16cad107c9a2337e89782245383b661be63aa814b2e9b09c8b4a2bd50db"
+      "url": "https://aishr.cc/downloads/v0.3.18/Aish-Rebuild-Android.apk",
+      "sha256": "69d813a400ba85c9ee7a9c76beb9f9847da7a5aaedd9dba2b7cc495943eafd2e",
+      "size": 123536331
+    },
+    "signing": {
+      "algorithm": "RS256",
+      "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
+      "signature": "i3fJJIhcUIaGJnc4Sx/UCGeKK/l6zEW6wdT3DZQjm1eAfd404sHCVocG325pYQBv6dC+AGdtqhX5rDWjAB4ep4FqpYIdyihG8p/zzmbnjCfswKo/4j2Ioe0TBPMv9+ImSzI3kvGl1HpZjL8PlOWKqYDsfw5jMVkH8NtyTj5jwbvVDj6H5FkVczOu2dM9A4YeZ8qhvYt0A9+SuZ0wpdPVzUP/6GMDgAxQb9u3X4Db+HixqMh3NWm7yhM/jxtbQ8M9o9U7/uONsWu+B14GRzvokEhrDHXE4ysUpEQp8cXdFBQTuduTyn1UzB29b8pHhDaF/8mwcOS0CatBRZpTC3bxCiw30kVS/bfiBsCJaMM55mgoDgwVgny2DbvYb6cEXk5/SsWJ1cYp+x4LWtKPsPUNSf2/sdHd6uBbTFMXHH0wH+Mpnf/p69brNchM3YzOeQbfPYugHhR0Q7csnwKHqQbhOguiwSjAyQf5UmF8X0J1r/pNzUqfRnc2gaMnSIV+NMzO"
     }
   }
 }
