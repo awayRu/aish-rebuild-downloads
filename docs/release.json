@@ -1,9 +1,10 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.19",
+    "version": "0.3.20",
     "changes": [
-      "Добавлены суточные лимиты токенов и изображений Aish."
+      "В приложении вход через настроенный Google подтверждается сервером Aish.",
+      "На сайте появился кабинет с входом по почте и чатом Aish."
     ],
     "channel": "direct",
     "arches": [
@@ -11,20 +12,21 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.19/Aish-Rebuild-Windows-x64.exe",
-      "size": 117793267,
-      "sha256": "f978eb2cbbc7645267afc355f8436791026af2ebddebebf3934a16c5845811fa"
+      "url": "https://aishr.cc/downloads/v0.3.20/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "5698ebf671f936c73c72a7dfce2fb3c9b5e75a7cd661b30d441b9a5deea84960",
+      "size": 117785810
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "MZdFzX9A5EE17LnY0NquptDsHPwp9kzSLwsk2cFX7C6tShQX05uAeOEaNItFOcey9lb9fCLSzKpOLVkEn5Scomd8zIR+uHdKQ+4nNO5SgFZVEdQ6bpQM1RANdirTKFoKB6b3qUOg40rG8lsKWz/WxOIBs1TImI3XNLK+iG7cc2BfXMkgfDEKLG/NCabk24ia5h6k575yf/T/G/ujZ6DGWwubSEAHbScJ8WcszBWEFRbORPgo2rSNcSyPAiNenPSgpjZ7UyNDGadQO/V0OwqMudtYc33AED4rNEqACxwe6/TWLPfkIdiunSNiw817e815DXdTASE+bVqKNQPpiUW8q0MdyBIv362t0R/I5W0HRVzw61ZL1erABmjcjxoIoTsLB86WixAlA7jE2uSi5yfOEMNQyPHKS1OY+f6XAER4Bvy/zKRwSnuMZ4hzgNWmS47bnV9GKXBaM+j59TCPppzSdMDbrdixzEeA3YU5ivqmsMXQdK9DpNZIZzrG0RxBZ4+N"
+      "signature": "K8cvhXkGJpv1KiQz2uoYZtq98LJLet2NDzZ/tCaTBtVlA+fUkA8YTv5KpYdRR0PFCFeRyPsHg8Pgaz/k5H+tF/e26bT0KYyiuWbaiQjsyugttxwHbs5n9g6XVGPYiQHziOyLDX5Y9Ygk2BIu1a1DS+xOawTqQ+VTlcXrQHFHgGF9zpZEfFeAhVDy6d766itYarpQol+qNtwCjYJ4cdNb7BxizkSablElfba/KCyBVHKqFXnqc6LL43wY4FGxyUH9xwvR6S3qvHDIdNI6FTxPeGum+v/3VqagBHf+B6hWzIsc6BwDDoCIvNlfaXkVYBC2Slkhvt3r1kFbsBMIpL+uagBCtsdrOJFKHeGC7tANLEBrwgmPrlf9lgXRM0SUk+Pig04v6GbB0GYcy38cyjVIiMpR4Pe+KGbs5s3/Ym5aYfObUSGgIQFweYC0f5ywV6yaguhkooQo7j09V/VLdOu8gpb02LlWAmTWZ8CqXrCDHQOO7D9akPpHJiuSETgtx1o0"
     }
   },
   "android": {
-    "version": "0.3.19",
+    "version": "0.3.20",
     "changes": [
-      "Добавлены суточные лимиты токенов и изображений Aish."
+      "В приложении вход через настроенный Google подтверждается сервером Aish.",
+      "На сайте появился кабинет с входом по почте и чатом Aish."
     ],
     "channel": "direct",
     "abis": [
@@ -33,16 +35,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 21,
+    "version_code": 22,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.19/Aish-Rebuild-Android.apk",
-      "size": 123519947,
-      "sha256": "d6982fe221b82c0bdb3cfed06d7c8924aedda14e4875abadbd2daf5b3f45a104"
+      "url": "https://aishr.cc/downloads/v0.3.20/Aish-Rebuild-Android.apk",
+      "sha256": "893496601e042a025fb4ff5e8030e9e4ee1dcb38dceab7ede73290d75e6b46ad",
+      "size": 123495371
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "JH2sSKLsUsipTNJsYAuP5nM5Ghqiluo5XuFWzhnMlxZIsZoZbQkXIOIJhijFCzyU6nShRUlxAAY/mY5/gSo1Csvg21vTdDQFf09RpxN+Y4dsnwvVdh+vQ0vscJ1mNN9FkHE8vW8Jm2XUGzYxd86rFT2dBdqtfw5/w9ePdkx+ySBqnQ5qA4X/vHJT2x7N6EDglL4OoUOIinB0HVnNpiqBhqOaq/ms9otx6D9RAMRTLJy5H4D63E9ENiFyVd24PANLeAtM6Ie7Vh5zA7w7D2ftbjM6yWQNyywsBUxLrPCKLbg8um/AhcitGzx/VKseJ+VZqVHNXyh02wjpX56XXHnJrReHB7QwuD/caTDnZvGgJvhowmy5fgi/s2B+lP/yJMQ7NPLWgKsaGe0AQFs6yuvDOMCPksmF1dYox74bshkurzBzLKcyxjEH96vZHnrFMEC7uigGhX1oKBwBnypet7d/2L/XpfVYvUmt8xjyMM6Du2V3nZyOq9389nOYhiPJV5P4"
+      "signature": "jiGyd5jK1c/zYCdwrW9swBk833ldHk/scAwH7D86/oZvAVO351g9DLd8TJEitbzaDe7hoM/z0xnAK/U7C2tl1LXPEmbh425H2q0P7sT7HBp2lqJZPhDPLNET71xGuKVa9ukUwco4EE9eBD28QY8P96ePXlJRQ0JAF6o/c7brpdGJv024OgB1MPYKVDRJMl8eA6deoCeHgdXquEDSzsGuAqocySMT0NEJ/o7ZWCnNZCP2n7YVF7s1vdX1ur59xAyUh2u2HlMZ6uFqWbZMq/mPunrNwJESh6V7OdawZ/iX6iWvUYR5LpEZZl6f/eNtZoty1UeprkdmRG/7IS3lSj3TnDmF5KfpAj45e9vKK1GQoaPA2LYbqTHm007hFj2WjrTMPKjc/XDEYAFoYs54sAQkIGzXgCVjYawIS6dWflOHcO+OoOKsl0YzyVun10Q0upAH9bFLkfEguTJbkfo+mosVS/hDiYZFbd22jdiegbzML9MlmH+iIMhrh5v54bgZAWv3"
     }
   }
 }
