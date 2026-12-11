@@ -1,0 +1,22 @@
+:root {
+  color-scheme: dark;
+  --ui-bg: #111114;
+  --ui-surface: #18181d;
+  --ui-raised: #202027;
+  --ui-hover: #282830;
+  --ui-border: #34343f;
+  --ui-field-border: #565664;
+  --ui-text: #f3f2f6;
+  --ui-muted: #b6b5c2;
+  --ui-dim: #9594a3;
+  --ui-accent: #c1b6f2;
+  --ui-accent-hover: #d3cbf9;
+  --ui-accent-ink: #211a34;
+  --ui-selected: #302940;
+  --ui-danger: #ffafb6;
+  --ui-good: #b0dbca;
+  --ui-radius: 8px;
+  --ui-radius-panel: 12px;
+  --ui-motion: 140ms ease;
+  --ui-font: "Segoe UI", system-ui, sans-serif;
+}

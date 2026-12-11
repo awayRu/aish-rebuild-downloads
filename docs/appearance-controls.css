@@ -1,0 +1,32 @@
+.appearance-picker { position:relative; flex:none; margin:0; font-size:13px }
+.appearance-picker > summary {
+  display:inline-flex; align-items:center; gap:5px; min-height:38px; padding:5px 8px; cursor:pointer;
+  list-style:none; color:inherit; border:1px solid var(--ui-border,#536791);
+  border-radius:8px; background:var(--ui-raised,#162441); white-space:nowrap;
+}
+.appearance-picker > summary::-webkit-details-marker { display:none }
+.appearance-picker > summary::after { content:""; width:5px; height:5px; margin:0 2px 3px 1px; border:solid currentColor; border-width:0 1px 1px 0; transform:rotate(45deg) }
+.appearance-picker > .appearance-options {
+  position:absolute; z-index:12; top:calc(100% + 5px); right:0; min-width:154px; padding:4px;
+  border:1px solid var(--ui-border,#536791); border-radius:9px; background:var(--ui-surface,#162441);
+  box-shadow:0 8px 18px #0005;
+}
+.appearance-options a {
+  display:block; min-height:36px; padding:7px 8px; color:inherit; border-radius:6px; text-decoration:none;
+}
+.appearance-options a:hover,.appearance-options [aria-current] { background:var(--ui-selected,#2e3568); color:#fff }
+.top-actions,.portal-top-actions,.admin-top-actions { display:flex; align-items:center; gap:6px; flex:none }
+.top-actions > .button { display:inline-flex }
+.top-actions .appearance-options a:first-child { display:block }
+.site-legal-footer { display:flex; flex-wrap:wrap; align-items:center }
+.site-legal-footer .appearance-picker { margin-left:auto }
+.site-legal-footer .appearance-options { top:auto; bottom:calc(100% + 5px) }
+.portal-top-actions .appearance-picker { margin-left:auto }
+.portal-top-actions { flex:0 1 auto; min-width:0; flex-wrap:wrap; justify-content:flex-end }
+.portal-top-actions .portal-tabs { min-width:0 }
+.portal-top .portal-nav-row { display:contents }
+@media(max-width:680px) {
+  .portal-top { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px }
+  .portal-top .portal-nav-row nav { grid-row:2; grid-column:1/-1; justify-self:stretch }
+  .portal-top .portal-nav-row .appearance-picker { grid-row:1; grid-column:2; justify-self:end }
+}

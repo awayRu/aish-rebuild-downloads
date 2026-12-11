@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-static-appearance="modern">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
@@ -16,12 +16,10 @@
   <link rel="canonical" href="https://aishr.cc/">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="./aish-icon.png">
-  <link rel="stylesheet" href="./site.css?v=0.3.13-neon">
-  <link rel="stylesheet" href="./desktop.css?v=0.3.13-neon" media="(min-width: 900px)">
-  <link rel="stylesheet" href="./neon.css?v=0.3.13">
+  <link rel="stylesheet" href="./interface-tokens.css?v=2">
+  <link rel="stylesheet" href="./site.css?v=2">
   <script defer src="./site.js?v=0.3.13-neon"></script>
-  <link rel="stylesheet" href="./site-final.css?v=20261211-design">
-</head>
+<link rel="stylesheet" href="./appearance-controls.css?v=1"><script src="./appearance.js?v=1"></script></head>
 <body class="site-index">
   <a class="skip" href="#main">К содержанию</a>
   <header class="topbar">
@@ -34,19 +32,19 @@
         <a href="#features">Возможности</a>
         <a href="#screens">Интерфейс</a>
         <a href="#download">Установка</a>
-        <a href="https://109.69.63.126/account/workspace">Веб-чат</a>
+        <a href="https://app.aishr.cc/account/workspace">Веб-чат</a>
       </nav>
-      <div class="top-actions"><a class="button button-outline" href="https://109.69.63.126/account">Войти</a></div>
+      <div class="top-actions"><a class="button button-outline" href="https://app.aishr.cc/account">Войти</a><details class="appearance-picker"><summary>Дизайн</summary><div class="appearance-options"><a data-appearance-choice="modern" href="./?appearance=modern">Новый</a><a data-appearance-choice="classic" href="./classic/?appearance=classic">Классический</a></div></details></div>
     </div>
   </header>
 
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">Ваши идеи.<br>Пространство <span>Aish</span></h1>
-        <p class="hero-summary">Чат с ИИ, работа с документами, запуск Python и проекты на компьютере, телефоне и планшете.</p>
+        <h1 id="hero-title">ИИ для вашей работы</h1>
+        <p class="hero-summary">Обсуждайте идеи, работайте с PDF и запускайте Python в Aish. Доступно в браузере, на компьютере и телефоне.</p>
         <div class="hero-start">
-          <a class="button button-primary" href="https://109.69.63.126/account/workspace">Открыть веб-чат <span aria-hidden="true">→</span></a>
+          <a class="button button-primary" href="https://app.aishr.cc/account/workspace">Открыть веб-чат <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-actions">
           <a class="button button-outline hero-windows" href="./downloads/v0.3.20/Aish-Rebuild-Windows-x64.exe" download aria-label="Скачать Aish Rebuild для Windows, EXE" aria-describedby="windows-requirements">
@@ -62,13 +60,13 @@
       <figure class="hero-stage">
         <div class="desktop-preview">
           <div class="desktop-only preview-bar">
-            <span><span class="platform-windows" aria-hidden="true"></span> Aish Rebuild для Windows</span>
+            <span>Веб-чат Aish</span>
             <a href="#screens">Смотреть экраны <span aria-hidden="true">↘</span></a>
           </div>
-          <img src="./screens/home-desktop.webp" width="1180" height="800" alt="Главная Aish Rebuild в широком окне Windows с боковой панелью" fetchpriority="high">
+          <img src="./screens/workspace-web.webp" width="1440" height="871" alt="Веб-чат Aish в широком окне с историей диалогов" fetchpriority="high">
         </div>
         <div class="phone-preview">
-          <img src="./screens/home-android.webp?v=0.3.14" width="720" height="1652" alt="Главная Aish Rebuild с нижним меню Android" fetchpriority="high">
+          <img src="./screens/workspace-web-phone.webp" width="390" height="870" alt="Веб-чат Aish на узком экране">
         </div>
       </figure>
     </section>
@@ -80,29 +78,27 @@
       <div class="feature-grid">
         <article class="feature feature-chat">
           <div class="feature-copy">
-            <img class="feature-icon" src="./ui/chat.webp" width="44" height="44" alt="" loading="lazy">
+            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 11.6a7.9 7.9 0 0 1-8.4 7.9 8.6 8.6 0 0 1-3.1-.6L4 20.4l1.5-4.3a7.9 7.9 0 0 1-.9-4.5 7.9 7.9 0 0 1 7.9-7.2 7.9 7.9 0 0 1 7.9 7.2z"/></svg>
             <h3>Разговор с ИИ</h3>
             <p>Выбирайте модель, задавайте вопросы и продолжайте разговор из истории. Модели с поддержкой изображений принимают фото.</p>
           </div>
-          <img class="feature-preview" src="./screens/chat-detail.webp" width="400" height="250" alt="" loading="lazy" decoding="async">
         </article>
         <article class="feature feature-pdf">
-          <img class="feature-icon" src="./ui/pdf.webp" width="44" height="44" alt="" loading="lazy">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 3.4H7a2 2 0 0 0-2 2v13.2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9z"/><path d="M13.4 3.4V9h5.6M8.6 13h6.8M8.6 16.4h4.8"/></svg>
           <h3>Работа с PDF</h3>
           <p>Открывайте документы, извлекайте текст и копируйте нужные фрагменты.</p>
         </article>
         <article class="feature feature-code">
-          <img class="feature-icon" src="./ui/code.webp" width="44" height="44" alt="" loading="lazy">
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8.2 7.4-5 4.6 5 4.6M15.8 7.4l5 4.6-5 4.6M13.4 4.4l-2.8 15.2"/></svg>
           <h3>Редактор Python</h3>
           <p>Пишите и запускайте код в песочнице. Вывод и ошибки появляются рядом с редактором.</p>
         </article>
         <article class="feature feature-projects">
           <div class="feature-copy">
-            <img class="feature-icon" src="./ui/projects.webp" width="44" height="44" alt="" loading="lazy">
+            <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.4 7.2a2 2 0 0 1 2-2h3.5l2.1 2.4h7.6a2 2 0 0 1 2 2v8.2a2 2 0 0 1-2 2H5.4a2 2 0 0 1-2-2z"/></svg>
             <h3>Проекты и заметки</h3>
             <p>Храните диалоги, списки задач и идеи на устройстве. Переносите текст переписки между Windows и Android через JSON.</p>
           </div>
-          <img class="feature-preview" src="./screens/workspace-detail.webp" width="400" height="250" alt="" loading="lazy" decoding="async">
         </article>
       </div>
     </section>
@@ -215,7 +211,7 @@
       <nav aria-label="Документы и поддержка">
         <a href="./privacy.html">Конфиденциальность</a>
         <a href="./terms.html">Условия</a>
-        <a href="https://109.69.63.126/account/billing">Подписка</a>
+        <a href="https://app.aishr.cc/account/billing">Подписка</a>
         <a href="./models.html">Модели</a>
         <a href="./changes.html">Обновления</a>
         <a href="./help.html">Поддержка</a>

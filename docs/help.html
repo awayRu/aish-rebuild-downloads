@@ -1,21 +1,22 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-static-appearance="modern">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Помощь с установкой, аккаунтом и подпиской Aish Rebuild">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Поддержка · Aish Rebuild</title>
   <link rel="icon" href="./favicon.ico">
-  <link rel="stylesheet" href="./legal.css?v=0.3.13">
-</head>
+  <link rel="stylesheet" href="./interface-tokens.css?v=2"><link rel="stylesheet" href="./legal.css?v=2">
+<link rel="stylesheet" href="./appearance-controls.css?v=1"><script src="./appearance.js?v=1"></script></head>
 <body>
   <main>
     <a href="./"><img src="./aish-mark.png" width="36" alt=""> Aish Rebuild</a>
     <h1>Поддержка Aish</h1>
     <section class="plan" id="contact">
       <h2>Обращения</h2>
-      <p>Веб-кабинет с обращениями готовится к подключению. Ниже есть ответы по установке, входу и подписке.</p>
+      <p>Войдите в кабинет, чтобы отправить обращение и посмотреть ответы поддержки.</p>
+      <p><a href="https://app.aishr.cc/account/support">Написать в поддержку</a></p>
     </section>
     <h2>Частые вопросы</h2>
     <details class="plan"><summary>Как установить Aish?</summary>
@@ -34,8 +35,8 @@
     <details class="plan"><summary>Где найти подписку?</summary>
       <p>Откройте профиль и выберите «Aish Premium». Тариф и срок доступа отображаются в разделе подписки.</p>
     </details>
-  <section><h2>Поддержка Aish</h2><p><a href="https://109.69.63.126/account/support">Написать в поддержку</a></p></section></main>
-  <footer><a href="./">Главная</a><a href="./#download">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a></footer>
+  </main>
+  <footer class="site-legal-footer"><a href="./">Главная</a><a href="./#download">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a><details class="appearance-picker"><summary>Дизайн</summary><div class="appearance-options"><a data-appearance-choice="modern" href="./help.html?appearance=modern">Новый</a><a data-appearance-choice="classic" href="./classic/help.html?appearance=classic">Классический</a></div></details></footer>
 </body>
 </html>
 
