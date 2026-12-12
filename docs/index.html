@@ -5,7 +5,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1226">
+  <meta name="theme-color" content="#0d0f14">
   <title>Aish Rebuild — чат с ИИ, PDF и Python</title>
   <meta name="description" content="Чат с ИИ, работа с PDF, редактор Python и проекты в Aish Rebuild. Скачать для Windows и Android.">
   <meta property="og:type" content="website">
@@ -16,8 +16,8 @@
   <link rel="canonical" href="https://aishr.cc/">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="./aish-icon.png">
-  <link rel="stylesheet" href="./interface-tokens.css?v=2">
-  <link rel="stylesheet" href="./site.css?v=2">
+  <link rel="stylesheet" href="./interface-tokens.css?v=3">
+  <link rel="stylesheet" href="./site.css?v=3">
   <script defer src="./site.js?v=0.3.13-neon"></script>
 <link rel="stylesheet" href="./appearance-controls.css?v=1"><script src="./appearance.js?v=1"></script></head>
 <body class="site-index">
@@ -41,8 +41,8 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">ИИ для вашей работы</h1>
-        <p class="hero-summary">Обсуждайте идеи, работайте с PDF и запускайте Python в Aish. Доступно в браузере, на компьютере и телефоне.</p>
+        <h1 id="hero-title">Чат, документы<br> и код в Aish</h1>
+        <p class="hero-summary">Обсудите идею в веб-чате. В приложении можно разобрать PDF, запустить Python и собрать материалы в проекте.</p>
         <div class="hero-start">
           <a class="button button-primary" href="https://app.aishr.cc/account/workspace">Открыть веб-чат <span aria-hidden="true">→</span></a>
         </div>
@@ -58,29 +58,30 @@
         </div>
       </div>
       <figure class="hero-stage">
-        <div class="desktop-preview">
-          <div class="desktop-only preview-bar">
-            <span>Веб-чат Aish</span>
-            <a href="#screens">Смотреть экраны <span aria-hidden="true">↘</span></a>
+        <figcaption class="preview-bar">
+          <span><img src="./aish-mark.png" width="23" height="21" alt="">Чат Aish</span>
+          <a href="#screens">Смотреть экраны <span aria-hidden="true">↘</span></a>
+        </figcaption>
+        <div class="sample-chat">
+          <p>Покажи горы на закате в стиле иллюстрации</p>
+          <div class="sample-reply">
+            <strong>Aish</strong>
+            <img src="./ui/alpine.webp" width="1922" height="818" alt="Пример иллюстрации с горными вершинами на закате" fetchpriority="high">
           </div>
-          <img src="./screens/workspace-web.webp" width="1440" height="871" alt="Веб-чат Aish в широком окне с историей диалогов" fetchpriority="high">
-        </div>
-        <div class="phone-preview">
-          <img src="./screens/workspace-web-phone.webp" width="390" height="870" alt="Веб-чат Aish на узком экране">
         </div>
       </figure>
     </section>
 
     <section id="features" class="wrap section" aria-labelledby="features-title">
       <div class="section-heading">
-        <h2 id="features-title">Всё для ваших задач</h2>
+        <h2 id="features-title">Возможности Aish</h2>
       </div>
       <div class="feature-grid">
         <article class="feature feature-chat">
           <div class="feature-copy">
             <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 11.6a7.9 7.9 0 0 1-8.4 7.9 8.6 8.6 0 0 1-3.1-.6L4 20.4l1.5-4.3a7.9 7.9 0 0 1-.9-4.5 7.9 7.9 0 0 1 7.9-7.2 7.9 7.9 0 0 1 7.9 7.2z"/></svg>
             <h3>Разговор с ИИ</h3>
-            <p>Выбирайте модель, задавайте вопросы и продолжайте разговор из истории. Модели с поддержкой изображений принимают фото.</p>
+            <p>Задавайте вопросы, возвращайтесь к диалогам и создавайте изображения по описанию. <a href="./models.html">Модели и лимиты</a></p>
           </div>
         </article>
         <article class="feature feature-pdf">

@@ -5,8 +5,8 @@ main > a:first-child { display:inline-flex; gap:.45rem; align-items:center; font
 a { color:var(--ui-accent); text-underline-offset:.2em; overflow-wrap:anywhere }
 :focus-visible { outline:2px solid var(--ui-accent); outline-offset:3px }
 h1,h2,h3 { letter-spacing:-.029em; line-height:1.22 }
-h1 { margin:1.55rem 0 1rem; font-size:clamp(1.65rem,6vw,2.55rem) }
-h2 { margin:1.5rem 0 .55rem; font-size:1.2rem }
+h1 { margin:2rem 0 1.25rem; padding-bottom:1rem; border-bottom:1px solid var(--ui-border); font-size:clamp(1.6rem,4vw,2.1rem) }
+h2 { margin:2rem 0 .65rem; font-size:1.2rem }
 h3 { margin:0 0 .55rem; font-size:1rem }
 p,li,small { color:var(--ui-muted) }
 ul { padding-left:1.25rem }
@@ -21,3 +21,13 @@ article.plan + article.plan { margin-top:.65rem }
 .payment-agent { margin-top:1rem }
 details.plan { margin-block:.6rem }
 summary { cursor:pointer; font-weight:620 }
+
+.model-list { grid-template-columns:1fr; gap:0; border-block:1px solid var(--ui-border) }
+.model-list article.plan { display:grid; grid-template-columns:1fr auto; align-items:center; gap:.2rem 1rem; padding:1rem 0; border:0; border-radius:0; background:none }
+.model-list article.plan + article.plan { border-top:1px solid var(--ui-border) }
+.model-list h2 { font-size:1.04rem }
+.model-list p { grid-column:1; margin:0 }
+.model-list small { grid-area:1/2/3/3; color:var(--ui-accent); font-weight:600 }
+.action-link { display:inline-flex; min-height:44px; align-items:center; padding:.6rem 1rem; color:var(--ui-accent-ink); background:var(--ui-accent); font-weight:600; border-radius:var(--ui-radius); text-decoration:none; transition:background var(--ui-motion) }
+.action-link:hover { background:var(--ui-accent-hover) }
+@media (prefers-reduced-motion:reduce) { .action-link { transition:none } }
