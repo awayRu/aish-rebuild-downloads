@@ -31,6 +31,10 @@ class Page(HTMLParser):
         for name, value in attrs:
             if value and name in ("src", "href"):
                 register(self.path, value)
+            elif name == "srcset" and value:
+                for entry in value.split(","):
+                    if entry.strip():
+                        register(self.path, entry.split()[0])
 
 
 def check(folder):
