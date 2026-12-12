@@ -1,11 +1,10 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.29",
+    "version": "0.3.30",
     "changes": [
-      "Исправлены подписи вкладок и заголовки диалогов на узких экранах.",
-      "В Windows добавлены разделы настроек и обновлены карточки инструментов.",
-      "Серверные модели, подключение профиля и обновление лимитов Premium."
+      "Старые профили Google могут подключить чат и генерацию из выбора моделей.",
+      "Статус покупки и доступ к моделям теперь проверяются отдельно."
     ],
     "channel": "direct",
     "arches": [
@@ -13,22 +12,21 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.29/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "516ebcb201e568e0bc1645afb828e827b6b083a356c2af3133939d9153f47c95",
-      "size": 121613323
+      "url": "https://aishr.cc/downloads/v0.3.30/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "2e69bbff442a400166b735793eda1c723d03cf8c945f1e926b3be675edc002ac",
+      "size": 121613601
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "PtNFAokmL5sI6gqYIJgHC5YNvdxEyqlONdpdCZ4vKMZuoQ4NOycvZLq3LSFNeqE5OLKydyuIzvooOGccqcfHS6AvlhWL2bA99qydd4qYtl/3z6uSLmkQSnCwAfwhQ95LrsxdL+T7swIvX3LCyDVxhHyL0U2+Hy1vLZXCYqXMnCzvL+9pli8krCnBN6sBHjmvutdpvumA3es7JhOVIS6DDLJTumDE1KcBITqD+LYMLIofQeEdNxq8xPp1Qru8zYLNvxxgbZsxwM1+Jo/l3/ymBvHS9KP+j3mjROgBt2uSgGGATS7ZGYZmlvMo+FUQeLSkiK3uPdM5JJTEW3TXhODbm+mAdGmuvaQleOeHTyIDscdf6Ri7UBaXpXGz9JpY+nB4pQ0tnjPgxOIzsPPGT6PtclY8spas7ykXQTCJugBv1wk1F4jmZF0y3ROD7dE5qtv2E8G57H2Wd/xfFMKKIyVDyuKEmFh1+lgThRL6bjjMmpNNy2c40A2d8l3iS/nek73k"
+      "signature": "CpR8o+nTzhc1rBdeZK+pzjWadxiwPcDBan3kfUUDfkXOBdT12c5A9Qb9WSBMdPomsvFsqhUvqWjpmSjUZUN6z8zuVUuAEH07ePEX7dlRn+bm5CsxaIrspfDvMfK75o/YA6859/Ac5WQDgcsg6G63W5qe5RKgbIl8iXysdxeRRN2R5Gl62r8FbQkeUpWBam7MyVlFMNknmocCt9kJC9Z4ZOOW9kZP24N1QyYr3+QPUXMx0ndYiKyUtzQax0BIz7s2Xy3YrOeUpbJ0LpUNduqYvj0bpJYZ3ZjSZRAmhdr3TwDt2xEn7cDmMYBBwm1iHyVaN+vVPpP9yR/DI8dRVQh11s52d+MsnHwLCU4KEpzsJ04JLVLkkdKub8jgoLBwS2nk5ITYLlDqgqSfpcRVGWQLDpLvbd66AB8Vm0x0n+AaBd3RCpowIw+WVl5+A2TfrQ1/fuqO5ivZlXiboHXCtFFBILkppzGvIMhaz6JqY0ZArZGrKyVd16DgF5s+JI7BP7ze"
     }
   },
   "android": {
-    "version": "0.3.29",
+    "version": "0.3.30",
     "changes": [
-      "Исправлены подписи вкладок и заголовки диалогов на узких экранах.",
-      "В Windows добавлены разделы настроек и обновлены карточки инструментов.",
-      "Серверные модели, подключение профиля и обновление лимитов Premium."
+      "Старые профили Google могут подключить чат и генерацию из выбора моделей.",
+      "Статус покупки и доступ к моделям теперь проверяются отдельно."
     ],
     "channel": "direct",
     "abis": [
@@ -37,16 +35,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 31,
+    "version_code": 32,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.29/Aish-Rebuild-Android.apk",
-      "sha256": "9a9d28787826bdc931df60bd361b885c958435c882caa1863870cf1bf74d38a2",
+      "url": "https://aishr.cc/downloads/v0.3.30/Aish-Rebuild-Android.apk",
+      "sha256": "40306d416f2d1e600457ce014c7d921bfcda076fdd2e62403740b047e67ba1a6",
       "size": 127185867
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "st0OXtP/xH9IwxlyYraq0va/vaNtENnJL6rmUbdEgtZzCofatTsRyKKDpW4MevaRyTbUY0KwQoIg+0Hfp0qdG2cWdNcvMCgq9/W8w+GovQlmb3KSVS9o3gdb16BIQma/x2vFzEjLOg3/uqNtbUm3biPRvUPLAjjikOvHYCvDMOWVH0YYs52FP7SZEF9vV7js2kQ0qsk33AVwFn7yzYE9/5K/0C9hutW4eAifiCINXWIdiQ7Rx0bZPVyeZRgDNKQ0TAdYjtAwkW0wROYVpXRcypCEATIw1bFnkTBwQZqwHOQ1cuLPT1sAkYGR+5gHYMef5dMGIg5s5+ZWuyuQYbp0u7CODXkhpMb/l57Ge+ajwlyPgwWtg+YtSJtdeO/+oO9lxhBjbEld/ZP0ZuKajhM/+AIxX4rsGEjKlLkxeUQM7ZUXs3vxf9V07Wr+BO2FTo1vIpwQr2SFEGQWofKoEkDdTkF9LVSLojbviKEBPpszFgISoe/nAFlrJvjdFOIO7s7I"
+      "signature": "k/Rh1RnUajtegmsY6lCVYNcGzDcH8IJnceVLdfJHrYvReaV/V2z9PZZVIpjIx8aW/rFRAAQQHNMtIFEl40lIXrpQaAeUV455URV1FtC+u/qqp275OYHh4KoLAsMgRP1L72LtB+6FxUQSaq9XLGpA1MzsIPjHq9LOJORFjIbUOCJa16IAZJUR+Ahbx43xlCgRLjq6c4QNUMsgE2uYdP3SFO6Mj6DkxgdwNkz7BujcDW+JxN86ss4jUZ9vlrCkMQ5yVvmDN/I3pH/Ny8Zh9d8p4EZoF0bEzZaHJ9IBSo2a+TDKzsq/+UWcKOdtGDPAtmPqNz5X5KK9qUZUy4QlFJHgmD6Sc/B3R1KyzRTTUZwHtM2S+h61WBDDiSGX09IWxFKCryXKCaLg06H4j96Ub2Z1rYHHdxHgMfNQD6se4yctZDIVEAGkRZ5wX6w2ghoR1aMJNHlAPdBPfbfXkqQwM000JYtnFYM+vzuhsJmO9Pi/dVzp7KVNIH2s4cqzHWq9xqod"
     }
   }
 }
