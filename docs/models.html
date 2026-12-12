@@ -1,24 +1,57 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Модели Aish для пользователей приложения Aish Rebuild"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'"><title>Модели Aish · Aish Rebuild</title><link rel="icon" href="./favicon.ico"><link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3"></head><body><main><a href="./"><img src="./aish-violet.png" width="36" alt=""> Aish Rebuild</a><h1>Модели Aish</h1>
-<p>Выберите модель в шапке чата. Для генерации изображений откройте раздел «Изображения» в списке моделей.</p>
-<article class="plan"><h2>Если список пуст</h2>
-<p>Откройте «Профиль» → «Модели Aish». Нажмите «Подтвердить почту», получите код и введите его в приложении. Если в профиле есть кнопка «Получить код для подключения», можно начать с неё.</p>
-<p>Старый профиль Google иногда показывает Premium до подключения моделей. Повторно покупать подписку не нужно.</p>
-<a href="./screens/models-free-chat-0330.png">Показать выбор модели</a> · <a href="./screens/models-free-image-0330.png">Где найти GPT Image</a></article>
-<h2>Чат и изображения</h2>
-<div class="plans model-list">
-<article class="plan"><h2>Aish Лайт</h2><p>Повседневные вопросы и короткие тексты.</p><small>Free</small></article>
-<article class="plan"><h2>Aish Глубина</h2><p>Сложные задачи и анализ кода.</p><small>Premium</small></article>
-<article class="plan"><h2>Aish Спектр</h2><p>Сопоставление вариантов и работа с идеями.</p><small>Premium</small></article>
-<article class="plan"><h2>Aish Экспресс</h2><p>Короткие ответы и быстрые черновики.</p><small>Free</small></article>
-<article class="plan"><h2>Aish Баланс</h2><p>Вопросы, разбор идей и работа с текстом.</p><small>Free</small></article>
-<article class="plan"><h2>Aish Фокус</h2><p>Подробные ответы, документы и код.</p><small>Premium</small></article>
-<article class="plan"><h2>GPT Image</h2><p>Создание изображений по описанию.</p><small>Free</small></article>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Модели Aish для пользователей приложения Aish Rebuild"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'"><title>Модели Aish · Aish Rebuild</title><link rel="icon" href="./favicon.ico"><link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3"><link rel="stylesheet" href="./models.css?v=32"><script src="./models.js?v=31" defer></script></head>
+<body><main>
+<header><a class="brand" href="./"><img src="./aish-violet.png" width="36" alt="">Aish</a>
+<nav aria-label="Навигация"><a href="./download.html">Скачать</a><a href="./premium.html">Тарифы</a><a href="./help.html">Помощь</a></nav></header>
+<div class="intro"><h1>Модели Aish</h1>
+<p>В приложении откройте «Профиль» → «Модели Aish». Выберите чат или изображения. Для серверных моделей личный ключ не нужен.</p>
+<div class="links"><a class="primary" href="https://app.aishr.cc/account/workspace">Открыть веб-чат</a><a href="https://app.aishr.cc/account?next=images">Создать изображение</a></div></div>
+<div class="catalog">
+<section aria-label="Каталог">
+<div class="picks" role="group" aria-label="Показать модели" hidden>
+<button type="button" aria-pressed="true" data-filter="all">Все</button>
+<button type="button" aria-pressed="false" data-filter="chat">Чат</button>
+<button type="button" aria-pressed="false" data-filter="image">Изображения</button>
+<button type="button" aria-pressed="false" data-filter="free">Free</button>
+<button type="button" aria-pressed="false" data-filter="paid">Premium</button>
 </div>
+<p class="meter" aria-live="polite"></p>
+<div class="plans model-list"><article class="plan" data-type="chat" data-plan="free">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 13.9 9l5.8 1.9-5.8 1.9L12 18.6l-1.9-5.8L4.3 10.9 10.1 9z"/><path d="M18.8 3.2 19.5 5l1.8.7-1.8.7-.7 1.8-.7-1.8L16.3 5.7 18.1 5z"/></svg></span><div><h2>Aish Лайт</h2><p>Быстрые вопросы, проверка короткого текста.</p></div><small>Все тарифы</small>
+</article>
+<article class="plan" data-type="chat" data-plan="free">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.8 5.8 13.4h5.4l-.6 7.8 7.6-11.2h-5.6z"/></svg></span><div><h2>Aish Экспресс</h2><p>Черновики писем, списки идей и планы.</p></div><small>Все тарифы</small>
+</article>
+<article class="plan" data-type="chat" data-plan="free">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2.2-3-3.6-4.1-5.8-4.1a4.1 4.1 0 1 0 0 8.2c2.2 0 3.6-1.1 5.8-4.1 2.2-3 3.6-4.1 5.8-4.1a4.1 4.1 0 1 1 0 8.2c-2.2 0-3.6-1.1-5.8-4.1Z"/></svg></span><div><h2>Aish Баланс</h2><p>Объяснения, сравнение идей и работа с текстом.</p></div><small>Все тарифы</small>
+</article>
+<article class="plan" data-type="image" data-plan="free">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="4.4" width="17.2" height="15.2" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="m4.4 17 4.8-4.6 3.5 3.2 2.8-2.4 4.2 3.8"/></svg></span><div><h2>GPT Image</h2><p>Иллюстрации по вашему описанию.</p></div><small>Все тарифы</small>
+</article>
+<article class="plan" data-type="chat" data-plan="paid">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4.2a3 3 0 0 0-3 3 2.8 2.8 0 0 0-1.6 5 2.9 2.9 0 0 0 1.7 4.9 3 3 0 0 0 5.9.7V4.9a3 3 0 0 0-3-3z"/><path d="M14.5 4.2a3 3 0 0 1 3 3 2.8 2.8 0 0 1 1.6 5 2.9 2.9 0 0 1-1.7 4.9 3 3 0 0 1-5.9.7"/></svg></span><div><h2>Aish Глубина</h2><p>Сложные задачи и анализ кода.</p></div><small>Premium</small>
+</article>
+<article class="plan" data-type="chat" data-plan="paid">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span><div><h2>Aish Фокус</h2><p>Разбор документов и точные ответы.</p></div><small>Premium</small>
+</article>
+<article class="plan" data-type="chat" data-plan="paid">
+ <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.4 8.6 4.6L12 12.6 3.4 8z"/><path d="m3.4 12.4 8.6 4.6 8.6-4.6M3.4 16.6 12 21.2l8.6-4.6"/></svg></span><div><h2>Aish Спектр</h2><p>Несколько подходов к одной задаче.</p></div><small>Premium</small>
+</article></div>
+</section>
+<aside aria-label="Тарифы и подсказки">
 <h2>Суточные лимиты</h2>
-<div class="plans">
-<section class="plan"><h3>Free</h3><p>12&nbsp;000 токенов<br>3 изображения</p></section>
-<section class="plan"><h3>Premium</h3><p>80&nbsp;000 токенов<br>5 изображений</p></section>
-</div>
-<p>На Free доступны 12 000 токенов и 3 изображения в сутки. На Premium — 80 000 токенов и 5 изображений. Токены расходуются на запросы и ответы. Остаток виден в профиле. Лимиты обновляются в полночь по Москве.</p>
-<p><a class="action-link" href="https://app.aishr.cc/account/workspace">Открыть веб-чат</a></p>
-</main><footer class="site-legal-footer"><a href="./">Главная</a><a href="./download.html">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a></footer></body></html>
+<dl><dt>Free</dt><dd>12 000 токенов · 3 изображения</dd>
+<dt>Premium</dt><dd>80 000 токенов · 5 изображений</dd></dl>
+<p>Учитываются запросы и ответы. Счётчик обновляется в полночь по Москве.</p>
+<a href="https://app.aishr.cc/account">Проверить остаток →</a>
+<h2>Где найти в приложении</h2>
+<a class="shot" href="./screens/models-chat-0331.png"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 11.6a7.9 7.9 0 0 1-8.4 7.9 8.6 8.6 0 0 1-3.1-.6L4 20.4l1.5-4.3a7.9 7.9 0 0 1-.9-4.5 7.9 7.9 0 0 1 7.9-7.2 7.9 7.9 0 0 1 7.9 7.2z"/></svg>Чат с Premium</a>
+<a class="shot" href="./screens/models-image-0331.png"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="4.4" width="17.2" height="15.2" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="m4.4 17 4.8-4.6 3.5 3.2 2.8-2.4 4.2 3.8"/></svg>Выбор GPT Image</a>
+<a class="shot" href="./screens/models-free-0331.png"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 19.4 6v6.1c0 4.4-3 7.6-7.4 8.8-4.4-1.2-7.4-4.4-7.4-8.8V6z"/><path d="m8.8 11.9 2.3 2.3 4.2-4.3"/></svg>Модели Free</a>
+</aside></div>
+<section class="faq"><h2>Если модели не появились</h2>
+<details><summary>Как подключить модели?</summary>
+<p>Войдите в аккаунт Aish. Если появится «Подтвердить почту», получите код и введите его в приложении. В окне выбора моделей нажмите «Обновить». Для создания картинки выберите GPT Image во вкладке «Изображения».</p></details>
+<details><summary>Чем анализ фото отличается от генерации?</summary><p>GPT Image создаёт новую картинку по описанию. Чтобы задать вопрос по снимку, прикрепите его в чате и выберите модель с поддержкой фото. Если подходящей модели в списке нет, проверьте «Подключения». Для снимка с камеры или экрана откройте визуального помощника и подтвердите отправку одного кадра.</p></details>
+<details><summary>Premium уже оплачен, но модели закрыты</summary>
+<p>Убедитесь, что вошли с той же почтой. Откройте «Профиль» → «Управление подпиской» и нажмите «Обновить статус подписки». Повторная оплата не нужна. Если доступ не появился, <a href="https://app.aishr.cc/account/support">напишите в поддержку</a>.</p></details>
+</section></main><footer class="site-legal-footer"><a href="./">Главная</a><a href="./download.html">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a></footer></body></html>

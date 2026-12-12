@@ -1,10 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.30",
+    "version": "0.3.31",
     "changes": [
-      "Старые профили Google могут подключить чат и генерацию из выбора моделей.",
-      "Статус покупки и доступ к моделям теперь проверяются отдельно."
+      "В профиле доступны модели и остаток дневных лимитов. Улучшена синхронизация Premium.",
+      "Добавили управление устройствами и выбор режима визуального помощника.",
+      "Подготовка фото в чате больше не блокирует ввод. Обновили обработку аудио и видео."
     ],
     "channel": "direct",
     "arches": [
@@ -12,21 +13,22 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.30/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "2e69bbff442a400166b735793eda1c723d03cf8c945f1e926b3be675edc002ac",
-      "size": 121613601
+      "url": "https://aishr.cc/downloads/v0.3.31/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "fdab8123b24abd03a1fba8ad558096cb9ef8eef3c0a022656fc1be5dc543930e",
+      "size": 122013095
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "CpR8o+nTzhc1rBdeZK+pzjWadxiwPcDBan3kfUUDfkXOBdT12c5A9Qb9WSBMdPomsvFsqhUvqWjpmSjUZUN6z8zuVUuAEH07ePEX7dlRn+bm5CsxaIrspfDvMfK75o/YA6859/Ac5WQDgcsg6G63W5qe5RKgbIl8iXysdxeRRN2R5Gl62r8FbQkeUpWBam7MyVlFMNknmocCt9kJC9Z4ZOOW9kZP24N1QyYr3+QPUXMx0ndYiKyUtzQax0BIz7s2Xy3YrOeUpbJ0LpUNduqYvj0bpJYZ3ZjSZRAmhdr3TwDt2xEn7cDmMYBBwm1iHyVaN+vVPpP9yR/DI8dRVQh11s52d+MsnHwLCU4KEpzsJ04JLVLkkdKub8jgoLBwS2nk5ITYLlDqgqSfpcRVGWQLDpLvbd66AB8Vm0x0n+AaBd3RCpowIw+WVl5+A2TfrQ1/fuqO5ivZlXiboHXCtFFBILkppzGvIMhaz6JqY0ZArZGrKyVd16DgF5s+JI7BP7ze"
+      "signature": "NAEC38Y+G+XId2JesUqOE4Qm4kVfMYXnBkquIKYBN5PAAbfbrS0EWxwgm0QjkIqSFAj/1NdRczUasVUzV8t5NPXZESw3fO6i3kcu5auOXrNiw9n20hO1XNf4kE+yFpwiRHAmvtbCmr7otdMzrzOmLq+4J04m4cc1jFRurcOHa6HpgcNLbW3lwjwTueh1+maJn+AZRu4RrAHwdpxUvJowLqKolTtbv9zjBlN7YD67Dw7uqHp8eJ8YwNMtd4dh1lmoLxZCEJYoER7uQAe06jcAl/qyn5P75auqnznmG1cWCJkQINeNkb/GevYk0jNumbYnYZwfeWog6L/AUADpLNhNPkQ22/pBwDOY9fqya9S/Jse4NI/PeUBETxLTVq5YwbYnlimCx55p+mVtWi+I5MWzzMvSbiJZz+fhiAQ5yOCsLzas4ut6ztZuwqeq1tgHnM5Q/XGzeWk6E8tnN18xfSSU2li6rYwttZH5+CCs6je2fox/TL0OUcijZoLUFS2AVb0X"
     }
   },
   "android": {
-    "version": "0.3.30",
+    "version": "0.3.31",
     "changes": [
-      "Старые профили Google могут подключить чат и генерацию из выбора моделей.",
-      "Статус покупки и доступ к моделям теперь проверяются отдельно."
+      "В профиле доступны модели и остаток дневных лимитов. Улучшена синхронизация Premium.",
+      "Добавили управление устройствами и выбор режима визуального помощника.",
+      "Подготовка фото в чате больше не блокирует ввод. Обновили обработку аудио и видео."
     ],
     "channel": "direct",
     "abis": [
@@ -35,16 +37,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 32,
+    "version_code": 33,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.30/Aish-Rebuild-Android.apk",
-      "sha256": "40306d416f2d1e600457ce014c7d921bfcda076fdd2e62403740b047e67ba1a6",
-      "size": 127185867
+      "url": "https://aishr.cc/downloads/v0.3.31/Aish-Rebuild-Android.apk",
+      "sha256": "e80cc4fa30d5dd6f2b48092d912a68d6d5d42c662d02ef8bead0c579e0be26f7",
+      "size": 127222731
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "k/Rh1RnUajtegmsY6lCVYNcGzDcH8IJnceVLdfJHrYvReaV/V2z9PZZVIpjIx8aW/rFRAAQQHNMtIFEl40lIXrpQaAeUV455URV1FtC+u/qqp275OYHh4KoLAsMgRP1L72LtB+6FxUQSaq9XLGpA1MzsIPjHq9LOJORFjIbUOCJa16IAZJUR+Ahbx43xlCgRLjq6c4QNUMsgE2uYdP3SFO6Mj6DkxgdwNkz7BujcDW+JxN86ss4jUZ9vlrCkMQ5yVvmDN/I3pH/Ny8Zh9d8p4EZoF0bEzZaHJ9IBSo2a+TDKzsq/+UWcKOdtGDPAtmPqNz5X5KK9qUZUy4QlFJHgmD6Sc/B3R1KyzRTTUZwHtM2S+h61WBDDiSGX09IWxFKCryXKCaLg06H4j96Ub2Z1rYHHdxHgMfNQD6se4yctZDIVEAGkRZ5wX6w2ghoR1aMJNHlAPdBPfbfXkqQwM000JYtnFYM+vzuhsJmO9Pi/dVzp7KVNIH2s4cqzHWq9xqod"
+      "signature": "IICMBc2uOwcUSSKH48fSMlCt1ooQLpi+qv1biebSpKZVf/Cl8gYWOxX18ODQkMcjcU8yDFeBcf2JAzn9k1W1CtYMnVZf4oz7GllinB5jfXecpeqHG2JqHUSU8dYkVzRlCclu5+IyFWW7UQl3Ii02A+n4CrmsZM29y3ww8w2Psht8Kysg4Ljq/v1OpIbPop1jt0fPvIac48YMzznw3i3BHROklE7CTqbrt3OzuFQIBz6+fLCdaEW17w3pk4HMDcdvNoXkNNusKK0WubNexUmvlukrAdlDBxui+yZYvMpInqbjqDRaR13wx8wM7nOtnsl2tKADNndWefQqgM15c5c6heZ8RO8D29e88XYmidQGKx+VKQcpIQe7sRwCYcLxC96RyuhvnMB6QLgc7LPk35ghKhtAZDoTD0IYCozNd2RPTLU2Pp0/oNcv9J5qJZVJNqDagwkdadhJYUbjsvBBrRfjGEfFcSU5EvnLmxHhm1vqJHkT6TVcygrYvR3TJb/h2J/e"
     }
   }
 }
