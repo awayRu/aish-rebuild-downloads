@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 230" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="r" x1="0" x2="1" y1=".3" y2=".6">
+  <stop stop-color="#7e2aff" stop-opacity=".12"/><stop offset=".18" stop-color="#9e45ff"/><stop offset=".31" stop-color="#9160ff"/><stop offset=".49" stop-color="#bd7eff" stop-opacity=".6"/><stop offset=".7" stop-color="#7739fc"/><stop offset=".86" stop-color="#407bff"/><stop offset="1" stop-color="#6341ff" stop-opacity=".24"/>
+ </linearGradient>
+ <linearGradient id="s"><stop stop-color="#6220d9" stop-opacity=".12"/><stop offset=".2" stop-color="#e4aaff"/><stop offset=".37" stop-color="#9d75ff" stop-opacity=".3"/><stop offset=".55" stop-color="#faeaff"/><stop offset=".68" stop-color="#9463fa"/><stop offset=".84" stop-color="#85d4ff"/><stop offset="1" stop-color="#4032f3" stop-opacity=".18"/></linearGradient>
+ <filter id="a" x="-20%" y="-70%" width="140%" height="250%"><feGaussianBlur stdDeviation="17"/></filter>
+ <filter id="b" x="-20%" y="-70%" width="140%" height="250%"><feGaussianBlur stdDeviation="4.3"/></filter>
+ <path id="curve" d="M-25 199C490 -81 793 245 1184 158S1464 72 1630 37" fill="none"/>
+ <path id="fold" d="M-25 199C490 -81 793 245 1184 158S1464 72 1630 37C1415 129 1390 64 1115 165S410 -71 -25 199"/>
+</defs>
+<use href="#curve" stroke="url(#r)" stroke-width="31" filter="url(#a)" opacity=".75"/>
+<use href="#fold" fill="url(#r)" opacity=".64"/>
+<path d="M-20 197C560 -61 713 274 1155 142S1374 77 1630 114C1442 53 1304 124 1174 146S460 -47 -20 197" fill="url(#r)" opacity=".35"/>
+<use href="#curve" stroke="url(#r)" stroke-width="9" filter="url(#b)"/>
+<use href="#curve" stroke="url(#s)" stroke-width="2.5"/>
+<use href="#fold" fill="none" stroke="url(#s)" opacity=".64"/>
+</svg>

@@ -1,9 +1,11 @@
+const isAndroid = /android/i.test(navigator.userAgentData?.platform || navigator.userAgent);
 const gallery = document.querySelector(".gallery");
+if (gallery) {
 const picker = gallery.querySelector(".gallery-picker");
 const tabs = Array.from(picker.querySelectorAll("button"));
 const panels = tabs.map((tab) => document.getElementById(tab.dataset.panel));
-const isAndroid = /android/i.test(navigator.userAgentData?.platform || navigator.userAgent);
-const desktopLayout = window.matchMedia("(min-width: 900px)");
+
+
 
 function selectTab(selectedIndex, moveFocus = false) {
   tabs.forEach((tab, index) => {
@@ -20,13 +22,6 @@ function selectTab(selectedIndex, moveFocus = false) {
 picker.setAttribute("role", "tablist");
 picker.setAttribute("aria-label", "Экраны Aish Rebuild");
 
-function syncTabOrientation() {
-  picker.setAttribute("aria-orientation", desktopLayout.matches ? "vertical" : "horizontal");
-}
-
-syncTabOrientation();
-desktopLayout.addEventListener("change", syncTabOrientation);
-
 tabs.forEach((tab, index) => {
   const panel = panels[index];
   tab.setAttribute("role", "tab");
@@ -37,8 +32,8 @@ tabs.forEach((tab, index) => {
 
   tab.addEventListener("click", () => selectTab(index));
   tab.addEventListener("keydown", (event) => {
-    const previousKey = desktopLayout.matches ? "ArrowUp" : "ArrowLeft";
-    const nextKey = desktopLayout.matches ? "ArrowDown" : "ArrowRight";
+    const previousKey = "ArrowLeft";
+    const nextKey = "ArrowRight";
     const destinations = {
       [previousKey]: (index + tabs.length - 1) % tabs.length,
       [nextKey]: (index + 1) % tabs.length,
@@ -58,19 +53,24 @@ selectTab(tabs.findIndex((tab) => tab.dataset.panel === target));
 gallery.classList.add("is-enhanced");
 picker.hidden = false;
 
-if (isAndroid) {
-  document.documentElement.dataset.device = "android";
-  const actions = document.querySelector(".hero-actions");
-  const windowsButton = actions.querySelector(".hero-windows");
-  const androidButton = actions.querySelector(".hero-android");
-  actions.prepend(androidButton);
-  windowsButton.classList.replace("button-primary", "button-outline");
-  androidButton.classList.replace("button-outline", "button-primary");
-}
 
-window.addEventListener("load", () => {
-  const platform = window.location.hash;
-  if (platform === "#download-android" || platform === "#download-windows") {
-    document.getElementById(platform.slice(1)).scrollIntoView({ block: "start", behavior: "instant" });
-  }
-}, { once: true });
+document.querySelectorAll('[data-open]').forEach(item => {
+  item.addEventListener('click', () => selectTab(tabs.findIndex(t => t.dataset.panel === 'screen-' + item.dataset.open)));
+});
+const dialog = gallery.querySelector('dialog');
+const view = dialog.querySelector('.view');
+const ratio = dialog.querySelector('.ratio');
+gallery.querySelectorAll('.zoom').forEach(button => button.addEventListener('click', () => {
+  const img = button.querySelector('img').cloneNode();
+  img.loading = 'eager';
+  view.replaceChildren(img);
+  view.classList.remove('actual');
+  ratio.setAttribute('aria-pressed','false');
+  dialog.showModal();
+}));
+ratio.addEventListener('click', () => ratio.setAttribute('aria-pressed',String(view.classList.toggle('actual'))));
+}
+if (isAndroid) {
+  const downloads = document.querySelector('.platforms');
+  if (downloads) downloads.prepend(document.querySelector('#download-android'));
+}
