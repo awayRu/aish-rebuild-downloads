@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.28",
+    "version": "0.3.29",
     "changes": [
-      "Фиолетовый интерфейс Aish и компактная шапка чата.",
-      "Серверные модели чата и изображений, обновление тарифов и лимитов.",
-      "Исправлено подключение ранее созданных профилей."
+      "Исправлены подписи вкладок и заголовки диалогов на узких экранах.",
+      "В Windows добавлены разделы настроек и обновлены карточки инструментов.",
+      "Серверные модели, подключение профиля и обновление лимитов Premium."
     ],
     "channel": "direct",
     "arches": [
@@ -13,22 +13,22 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.28/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "6cb7e391f9893f985ff6eb5cc1e0f4b2f09e6152f0a52332336876d8c4e58fde",
-      "size": 121616793
+      "url": "https://aishr.cc/downloads/v0.3.29/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "516ebcb201e568e0bc1645afb828e827b6b083a356c2af3133939d9153f47c95",
+      "size": 121613323
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "jjUDUGMfyNBcONlvVW19pbFxMJuZGr6ig+ZBaHeTjbKQLG2GRrTuFTSQ6PoKBOX60maEmxF77+1Bte+JcqzkK87vkkQFHSd3UZ5RGzllRtJT95kjH4wOQlJvAXwBuIu/8KAogSA5mwTQ5s8eLnYmcbBGqVznkx6ceW8ZHVMHMETds9oZoXtSr9qmZOnbQ9jtp7cCC3pCEuJoyQyIRLmDk7YZIyE9OizSqjGOKabGAcgIgL3CJgChMTWCjNOU5NWenbYwqfg+9wPfQbClW7jLOPJcw/HZzjjfU1b92A51lOJ7uLwIWdiRm8d2FCacPmQXIXBGcuuhIcBIaEwredb2pSBLatrsfplO73EEaOIrvrljyPnCqL5vGJZOSuPe4vLHqE2oLbrXKS7KbYjIQGzsHAAtX/8PQYt8eUtu5SIsewqO3UbmOqX1yteza4XLFojFVZtgO1t1i30F8xgJQAr3f+H/+soFxH9gr/ajBqoe/7ZqxLRnTgQoehMCJ0vJIioi"
+      "signature": "PtNFAokmL5sI6gqYIJgHC5YNvdxEyqlONdpdCZ4vKMZuoQ4NOycvZLq3LSFNeqE5OLKydyuIzvooOGccqcfHS6AvlhWL2bA99qydd4qYtl/3z6uSLmkQSnCwAfwhQ95LrsxdL+T7swIvX3LCyDVxhHyL0U2+Hy1vLZXCYqXMnCzvL+9pli8krCnBN6sBHjmvutdpvumA3es7JhOVIS6DDLJTumDE1KcBITqD+LYMLIofQeEdNxq8xPp1Qru8zYLNvxxgbZsxwM1+Jo/l3/ymBvHS9KP+j3mjROgBt2uSgGGATS7ZGYZmlvMo+FUQeLSkiK3uPdM5JJTEW3TXhODbm+mAdGmuvaQleOeHTyIDscdf6Ri7UBaXpXGz9JpY+nB4pQ0tnjPgxOIzsPPGT6PtclY8spas7ykXQTCJugBv1wk1F4jmZF0y3ROD7dE5qtv2E8G57H2Wd/xfFMKKIyVDyuKEmFh1+lgThRL6bjjMmpNNy2c40A2d8l3iS/nek73k"
     }
   },
   "android": {
-    "version": "0.3.28",
+    "version": "0.3.29",
     "changes": [
-      "Фиолетовый интерфейс Aish и компактная шапка чата.",
-      "Серверные модели чата и изображений, обновление тарифов и лимитов.",
-      "Исправлено подключение ранее созданных профилей."
+      "Исправлены подписи вкладок и заголовки диалогов на узких экранах.",
+      "В Windows добавлены разделы настроек и обновлены карточки инструментов.",
+      "Серверные модели, подключение профиля и обновление лимитов Premium."
     ],
     "channel": "direct",
     "abis": [
@@ -37,16 +37,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 30,
+    "version_code": 31,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.28/Aish-Rebuild-Android.apk",
-      "sha256": "beb7c7a38348caee287cf770c2bf3bab80bb2a81f9b8d30aaaeb3be51cb1cf77",
+      "url": "https://aishr.cc/downloads/v0.3.29/Aish-Rebuild-Android.apk",
+      "sha256": "9a9d28787826bdc931df60bd361b885c958435c882caa1863870cf1bf74d38a2",
       "size": 127185867
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "Ciak0nWCLXLj85wUHlPeRvyVFHbmxPfPUoVI3iiw5vs6zBAzkQzvy5dTh3yZRx9Mk5kXsRV+PVeNDNQOx2VsjxqZmO+DA9XUdc2csXBeBpHxjlfIvAUKMaujNmIovfI0Qenbln1cY5Qun32tr44+pqR52zvQuA4ZqJ57lsKTTmcfoGpWEsAelP53LpHyEOPj3pPap842APiqTzu2b3QmJXvvo9HHiH9/3Na+Hw0cUdK76Teh5G5MU6W3f49QWitZFOgnEyz7y1pXmmgyWbyV6rh3A4mWx1wD6FQaLZweoZs7jjFAzNvEP2vWPK7JpKGDEUKLnENBUjwNYJga+LZZWeyNJp5zLJiGbj/AnwpDruv0vxntVuDesDd+eQSSsV20GpkXmmgjPkbLF8C1wpuYtBdn0z21B8yrLHVIBpxIgjLN4u3DY6MBP14hmPXCsaaZx4TObXtyzAOwTV3zu60XUSmaQYlfEz9ElgIQiM9UCvzmHb+kxsRJ3wotUE/BKLV8"
+      "signature": "st0OXtP/xH9IwxlyYraq0va/vaNtENnJL6rmUbdEgtZzCofatTsRyKKDpW4MevaRyTbUY0KwQoIg+0Hfp0qdG2cWdNcvMCgq9/W8w+GovQlmb3KSVS9o3gdb16BIQma/x2vFzEjLOg3/uqNtbUm3biPRvUPLAjjikOvHYCvDMOWVH0YYs52FP7SZEF9vV7js2kQ0qsk33AVwFn7yzYE9/5K/0C9hutW4eAifiCINXWIdiQ7Rx0bZPVyeZRgDNKQ0TAdYjtAwkW0wROYVpXRcypCEATIw1bFnkTBwQZqwHOQ1cuLPT1sAkYGR+5gHYMef5dMGIg5s5+ZWuyuQYbp0u7CODXkhpMb/l57Ge+ajwlyPgwWtg+YtSJtdeO/+oO9lxhBjbEld/ZP0ZuKajhM/+AIxX4rsGEjKlLkxeUQM7ZUXs3vxf9V07Wr+BO2FTo1vIpwQr2SFEGQWofKoEkDdTkF9LVSLojbviKEBPpszFgISoe/nAFlrJvjdFOIO7s7I"
     }
   }
 }
