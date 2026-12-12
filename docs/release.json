@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.31",
+    "version": "0.3.32",
     "changes": [
-      "В профиле доступны модели и остаток дневных лимитов. Улучшена синхронизация Premium.",
-      "Добавили управление устройствами и выбор режима визуального помощника.",
-      "Подготовка фото в чате больше не блокирует ввод. Обновили обработку аудио и видео."
+      "Обновили показ лимитов изображений при смене тарифа. Убрали устаревшие предупреждения.",
+      "Если лимит исчерпан, сохраняются предыдущая картинка и новый текст запроса.",
+      "В медиатеке видны названия, форматы и время создания. Большие списки открываются по частям."
     ],
     "channel": "direct",
     "arches": [
@@ -13,22 +13,22 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.31/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "fdab8123b24abd03a1fba8ad558096cb9ef8eef3c0a022656fc1be5dc543930e",
-      "size": 122013095
+      "url": "https://aishr.cc/downloads/v0.3.32/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "3c1bfd8bc8f2db2a2644b8c586c0de02cdbe04cccb5afb7edae91f0bbea576cc",
+      "size": 122014900
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "NAEC38Y+G+XId2JesUqOE4Qm4kVfMYXnBkquIKYBN5PAAbfbrS0EWxwgm0QjkIqSFAj/1NdRczUasVUzV8t5NPXZESw3fO6i3kcu5auOXrNiw9n20hO1XNf4kE+yFpwiRHAmvtbCmr7otdMzrzOmLq+4J04m4cc1jFRurcOHa6HpgcNLbW3lwjwTueh1+maJn+AZRu4RrAHwdpxUvJowLqKolTtbv9zjBlN7YD67Dw7uqHp8eJ8YwNMtd4dh1lmoLxZCEJYoER7uQAe06jcAl/qyn5P75auqnznmG1cWCJkQINeNkb/GevYk0jNumbYnYZwfeWog6L/AUADpLNhNPkQ22/pBwDOY9fqya9S/Jse4NI/PeUBETxLTVq5YwbYnlimCx55p+mVtWi+I5MWzzMvSbiJZz+fhiAQ5yOCsLzas4ut6ztZuwqeq1tgHnM5Q/XGzeWk6E8tnN18xfSSU2li6rYwttZH5+CCs6je2fox/TL0OUcijZoLUFS2AVb0X"
+      "signature": "FrnR8PrThtAJMUDFDsVj0Xb+0QHKPgBZfHBfkjgpnfaB7M0d4HLzNxkWyEs6OUr6LGHot++25ULCAmXgTJe+ez5XNwX9nvUqrIDqSTP3w9T3w6oUEM75Ea5qTlLQXLJ0XetCD+oQpXnyPretj0rZ5YokBajWa9jEH55mMymSTm5sDv2asPzZAUCRkZsgpYDJsxmbOINczkkIdgq2OR9h9a98RL6Rj+u79HJC2TqolxopO9chiqvHqtwjzYTxA/N1YNNPGzgbM9L9Z4KSL3M57fQlYdQg994yqsQyEYJ6xosmGrzWhbAE+BtEZyZrR81edbqaPVW5Z67WkcSWibfajpETUGhT1+NDhw+g6ZHRBMPGdppdPF130PRyanE2hL+gFHCrFOnKZeReoPbCvzjfGZXzc9g/Q+nmmnkLrQE65MAKQoLNlUEG9Xpo+ChrZsewy2OiLsYunTC8esUhUbgik88LZVeVAQc0V9AwvtnJuX8D0o+8So/pefg0Xmok+WDD"
     }
   },
   "android": {
-    "version": "0.3.31",
+    "version": "0.3.32",
     "changes": [
-      "В профиле доступны модели и остаток дневных лимитов. Улучшена синхронизация Premium.",
-      "Добавили управление устройствами и выбор режима визуального помощника.",
-      "Подготовка фото в чате больше не блокирует ввод. Обновили обработку аудио и видео."
+      "Обновили показ лимитов изображений при смене тарифа. Убрали устаревшие предупреждения.",
+      "Если лимит исчерпан, сохраняются предыдущая картинка и новый текст запроса.",
+      "В медиатеке видны названия, форматы и время создания. Большие списки открываются по частям."
     ],
     "channel": "direct",
     "abis": [
@@ -37,16 +37,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 33,
+    "version_code": 34,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.31/Aish-Rebuild-Android.apk",
-      "sha256": "e80cc4fa30d5dd6f2b48092d912a68d6d5d42c662d02ef8bead0c579e0be26f7",
-      "size": 127222731
+      "url": "https://aishr.cc/downloads/v0.3.32/Aish-Rebuild-Android.apk",
+      "sha256": "63b2d0b0885d029067208a75e03e0e3e2ae2ad4e807e375ddf1a0dd42b3689c2",
+      "size": 127226827
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "IICMBc2uOwcUSSKH48fSMlCt1ooQLpi+qv1biebSpKZVf/Cl8gYWOxX18ODQkMcjcU8yDFeBcf2JAzn9k1W1CtYMnVZf4oz7GllinB5jfXecpeqHG2JqHUSU8dYkVzRlCclu5+IyFWW7UQl3Ii02A+n4CrmsZM29y3ww8w2Psht8Kysg4Ljq/v1OpIbPop1jt0fPvIac48YMzznw3i3BHROklE7CTqbrt3OzuFQIBz6+fLCdaEW17w3pk4HMDcdvNoXkNNusKK0WubNexUmvlukrAdlDBxui+yZYvMpInqbjqDRaR13wx8wM7nOtnsl2tKADNndWefQqgM15c5c6heZ8RO8D29e88XYmidQGKx+VKQcpIQe7sRwCYcLxC96RyuhvnMB6QLgc7LPk35ghKhtAZDoTD0IYCozNd2RPTLU2Pp0/oNcv9J5qJZVJNqDagwkdadhJYUbjsvBBrRfjGEfFcSU5EvnLmxHhm1vqJHkT6TVcygrYvR3TJb/h2J/e"
+      "signature": "Uaeh7dxDRznIutaCvDiBOxeLOtNs/ccJa35Z1mDlyMthAq0cRGvjB/L92UN/CFgKTLqaOIGBDVfCGNJdTd+S97y4CxVUNgvo5UQdhZGhV7KcrxXyxc2ON3YOViACRtmP6YhA9hrnJJmNeaj0JSsBk3VQpnqUyaLPRXjuvig3WjC1ZryZIGD9l7R2BVDidqSlAp0LqFNAnr2EiBDn7bstyBgrbUsTlldoEokNXHtHYC33NmLn5We3i7+MYsU3ANzg+EE3btnVfZHMa17PeULGlTmgn6AmwkFRD/7COuUioNlwlDBqW7GbaDXJJMoC3Ew/I/hYMcf4ZuDxY19MvoKWHqxoHg6SN5cQPkfgl6AKmXUI/mdSasI9xzyBUOzun9Md+K+aN52vM4tBCBeqsXIHE7PuFv6SSovwbSzj/x7X6ORe/d/FtMlIQzWwWUrhW76KCD5eHFJb95tpH/qxR0uGyC135kLa1ynLwNMw/UAIAakcLNN72zoMHo3OIRmfpdZx"
     }
   }
 }
