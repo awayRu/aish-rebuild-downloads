@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.32",
+    "version": "0.3.34",
     "changes": [
-      "Обновили показ лимитов изображений при смене тарифа. Убрали устаревшие предупреждения.",
-      "Если лимит исчерпан, сохраняются предыдущая картинка и новый текст запроса.",
-      "В медиатеке видны названия, форматы и время создания. Большие списки открываются по частям."
+      "В проектах можно ограничить чат и сравнение локальными моделями.",
+      "Перед отправкой текста можно проверить получателя и скрыть личные данные.",
+      "Добавили выбор проекта из резервной копии и обрезку кадра перед анализом."
     ],
     "channel": "direct",
     "arches": [
@@ -13,22 +13,22 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.32/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "3c1bfd8bc8f2db2a2644b8c586c0de02cdbe04cccb5afb7edae91f0bbea576cc",
-      "size": 122014900
+      "url": "https://aishr.cc/downloads/v0.3.34/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "188605ad6bd51297cae0536df1b8ddd9d72537f2a478f6654ebb56af017bd8b6",
+      "size": 122210173
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "FrnR8PrThtAJMUDFDsVj0Xb+0QHKPgBZfHBfkjgpnfaB7M0d4HLzNxkWyEs6OUr6LGHot++25ULCAmXgTJe+ez5XNwX9nvUqrIDqSTP3w9T3w6oUEM75Ea5qTlLQXLJ0XetCD+oQpXnyPretj0rZ5YokBajWa9jEH55mMymSTm5sDv2asPzZAUCRkZsgpYDJsxmbOINczkkIdgq2OR9h9a98RL6Rj+u79HJC2TqolxopO9chiqvHqtwjzYTxA/N1YNNPGzgbM9L9Z4KSL3M57fQlYdQg994yqsQyEYJ6xosmGrzWhbAE+BtEZyZrR81edbqaPVW5Z67WkcSWibfajpETUGhT1+NDhw+g6ZHRBMPGdppdPF130PRyanE2hL+gFHCrFOnKZeReoPbCvzjfGZXzc9g/Q+nmmnkLrQE65MAKQoLNlUEG9Xpo+ChrZsewy2OiLsYunTC8esUhUbgik88LZVeVAQc0V9AwvtnJuX8D0o+8So/pefg0Xmok+WDD"
+      "signature": "crKg7oSYtc9i3+/A7BPg2HRHlFfaZ6/7oY3UPvhE6JFfFu6+AJB4svBVaOXjtnaBUSjEB7n4rf/ZCtWwYeur0T1x1XT3/f+7vfL9kY5AN4+Mg8vzMm1opxwIDMHMG0Ag9Bg4vIIR9QMeX6XMC9BXoqMdLDvfI57B5Kf5kv12iyqrxjFRykvORHb4ik6K4JPVMSvsQ11WajEcXUZMECzewt+yg5ySYWfeGeESnanQAG2xgRXkp4X4Wt9KylwEDhmVI515OqL6aCvPVhK44Y9iLJ20qHLg0KMVYkQ7AJLOCzs/hN6Obxdg/goApIsGxSeRPwuGOa6NYELCrx1wbUowQucBtDHyVgpNHmSwshrKR8/h4hmLNABzQtDIgmB95Swo+nNf38wtYqQLQtokZNSKagZy8feWoujw56m8U8p4ja0VIr2048KHMEwAywDMLKrAbjTFzxs1VYZyYBbjysuDUBIsyOkEDnNFXtC+7O4HLRMB027v62102gIFX6ESIkoQ"
     }
   },
   "android": {
-    "version": "0.3.32",
+    "version": "0.3.34",
     "changes": [
-      "Обновили показ лимитов изображений при смене тарифа. Убрали устаревшие предупреждения.",
-      "Если лимит исчерпан, сохраняются предыдущая картинка и новый текст запроса.",
-      "В медиатеке видны названия, форматы и время создания. Большие списки открываются по частям."
+      "В проектах можно ограничить чат и сравнение локальными моделями.",
+      "Перед отправкой текста можно проверить получателя и скрыть личные данные.",
+      "Добавили выбор проекта из резервной копии и обрезку кадра перед анализом."
     ],
     "channel": "direct",
     "abis": [
@@ -37,16 +37,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 34,
+    "version_code": 36,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.32/Aish-Rebuild-Android.apk",
-      "sha256": "63b2d0b0885d029067208a75e03e0e3e2ae2ad4e807e375ddf1a0dd42b3689c2",
-      "size": 127226827
+      "url": "https://aishr.cc/downloads/v0.3.34/Aish-Rebuild-Android.apk",
+      "sha256": "ecf813bbdf7b02899045f4eea3b6b7272e233bc1b6607f92ce0ab5e736963aed",
+      "size": 127271883
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "Uaeh7dxDRznIutaCvDiBOxeLOtNs/ccJa35Z1mDlyMthAq0cRGvjB/L92UN/CFgKTLqaOIGBDVfCGNJdTd+S97y4CxVUNgvo5UQdhZGhV7KcrxXyxc2ON3YOViACRtmP6YhA9hrnJJmNeaj0JSsBk3VQpnqUyaLPRXjuvig3WjC1ZryZIGD9l7R2BVDidqSlAp0LqFNAnr2EiBDn7bstyBgrbUsTlldoEokNXHtHYC33NmLn5We3i7+MYsU3ANzg+EE3btnVfZHMa17PeULGlTmgn6AmwkFRD/7COuUioNlwlDBqW7GbaDXJJMoC3Ew/I/hYMcf4ZuDxY19MvoKWHqxoHg6SN5cQPkfgl6AKmXUI/mdSasI9xzyBUOzun9Md+K+aN52vM4tBCBeqsXIHE7PuFv6SSovwbSzj/x7X6ORe/d/FtMlIQzWwWUrhW76KCD5eHFJb95tpH/qxR0uGyC135kLa1ynLwNMw/UAIAakcLNN72zoMHo3OIRmfpdZx"
+      "signature": "JUId4qLyv+yzwe7E+GmZ2yH2KYsxBI/iqPiOH4v90g7S2Q+yg8lWgwUhc3lofivyuFeTXMRJVNaAd5o09ZyE6kVq3o29AcZmg8ZoDPsJ8YnBDbbyDzvkpWYLaW2Xfr+kVKyM5uyRiaT0N3IEHgOxAoYzfKKljWqufe4/QyWHATEtu8ZglYruoHXg1yhV1Kf+e9nv87Ix6XPnoiudsZURYzLMcd4ye9HlPWAVYWhXVD0Gt+y2uJk1HvzbRjuVYsTUx2rk/Dafb+MfH9NfyNGXDhDoMu12mVqIWxv3C93Sx5ZJscP/hmwdRsap5F5eh4W2RJOZBbQBGdPqSaaeUlM6GMfKXK16JH5O76TYbOxCm4TOT3mZ8CSfw6b/CHVvp/oBwpIg0yfDoivCyKTklAafhcDiwFAgsKOvoJNwaPRcfbBljhY4KmnhzfaFExsrDCh17Oynh72gVvD6VzEy47+Uqv8PKweJVI1QbUF3gBBcyS9dtAHaWwMxqkFLfybLfR1i"
     }
   }
 }
