@@ -31,6 +31,18 @@ body.lightweight { padding:0; font-size:16px; background:radial-gradient(ellipse
 .gallery-picker button[aria-selected=true] { box-shadow:inset 0 0 0 1px #7658b4; background:#31255f }
 .gallery .panel { animation:arrive .16s var(--ease) both }
 .gallery .panel a { font-size:15px; color:var(--lavender) }
+.gallery .panel:focus-visible { outline:2px solid #bcabff; outline-offset:3px }
+.gallery .panel a, .gallery .share-screen {
+  display:inline-flex; align-items:center; min-height:40px; margin-right:14px;
+  text-underline-offset:.25em; font-size:15px;
+}
+.gallery .share-screen { padding:0; color:var(--lavender); text-decoration:underline }
+.gallery .share-screen:hover { color:#fff }
+.gallery .share-result { display:block; font-size:14px; color:#d5c9ff }
+.gallery .share-address {
+  width:100%; min-width:0; border:1px solid #8776c0; padding:9px; color:inherit;
+  background:#10132b; font:inherit; font-size:16px; border-radius:8px;
+}
 .questions kbd { padding:2px 6px; border:1px solid #44466e; border-bottom-width:2px; border-radius:5px; background:#171931; color:#e4e6f9; font:500 .88em var(--ui-font); white-space:nowrap }
 @media(max-width:1050px) {
   .gallery-picker { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; border:1px solid var(--line); background:#10132b; padding:5px; border-radius:15px }
@@ -137,6 +149,16 @@ dialog.finder { border:1px solid #514878; border-radius:18px; padding:0; backgro
 .edit-actions button:first-child,.topics [aria-pressed=true] { border-color:#8467d6; color:#eee8ff; background:#362765 }
 #writing-demo small { min-height:22px }
 #writing-demo output { white-space:normal; font-size:clamp(16px,1.35vw,19px) }
+.compare-actions { align-items:center; gap:6px 18px }
+.compare-actions svg { width:18px; height:18px }
+.compare-actions label { display:flex; align-items:center; min-height:42px; cursor:pointer }
+.compare-actions label input { accent-color:#7851d7; width:19px; height:19px; margin:0; flex:none }
+#compare-demo output { font-size:clamp(16px,1.28vw,19px); line-height:1.55; font-weight:500; max-height:52vh; overflow:auto }
+#compare-demo output span { padding:5px 0; white-space:break-spaces }
+#compare-demo .change-title { display:block; font-size:13px; font-weight:560; color:#bdb9dc; margin-bottom:3px }
+#compare-demo del,#compare-demo ins { border-radius:3px; padding:0 2px; box-decoration-break:clone; -webkit-box-decoration-break:clone }
+#compare-demo del { color:#ffc8dd; background:#552342 }
+#compare-demo ins { color:#e1e9ff; background:#2e377d; text-underline-offset:.2em }
 #examples .ex-form textarea { line-height:1.52 }
 .ex-choices button { min-width:0; overflow-wrap:break-word }
 .ex-form input:focus,.ex-form textarea:focus { border-color:#8666ed; outline:2px solid #9669eb4f }

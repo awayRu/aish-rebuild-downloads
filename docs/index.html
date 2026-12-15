@@ -60,11 +60,11 @@
   <link rel="icon" type="image/webp" href="./brand-64.webp">
   <link rel="stylesheet" href="./interface-tokens.css?v=28">
   <link rel="stylesheet" href="./site.css?v=32">
-  <script defer src="./site.js?v=35"></script>
+  <script defer src="./site.js?v=35.2"></script>
   <link rel="stylesheet" href="./examples.css?v=33">
-  <script defer src="./examples.js?v=35"></script>
-  <link rel="stylesheet" href="./product.css?v=35">
-  <script defer src="./product.js?v=35.1"></script>
+  <script defer src="./examples.js?v=35.2"></script>
+  <link rel="stylesheet" href="./product.css?v=35.2">
+  <script defer src="./product.js?v=35.2"></script>
 </head>
 <body class="showcase page-index">
 <a href="#main" class="skip">К содержанию</a>
@@ -85,12 +85,12 @@
  <a class="btn" href="./download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать</a></div>
    <a class="try-now" href="#examples">Попробовать без регистрации <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a>
  </div>
- <a class="show-product" href="#screens" data-open="windows" aria-label="Посмотреть экраны Aish">
+ <a class="show-product" href="#screens" aria-label="Посмотреть экраны Aish">
    <img class="computer-shot" src="./screens/aish-035-home-1250.png" width="1250" height="797" fetchpriority="high" alt="Главная Aish для Windows">
    <img class="phone-shot" src="./screens/aish-035-chat-390.png" width="390" height="826" alt="Пример диалога в Aish на узком экране">
  </a>
 </div></section>
-<nav class="wrap features" id="features" aria-label="Возможности"><a href="#screens" data-open="windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z M8 11h.2M12 11h.2M16 11h.2"/></svg>Чат</a><a href="#screens" data-open="pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v14H5V2ZM14 2v6h5M8 12h8M8 16h6"/></svg>Документы</a><a href="#screens" data-open="images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 17l5-5 4 4 4-5 5 5M8 8h.3"/></svg>Изображения</a><a href="#screens" data-open="projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Проекты</a></nav>
+<nav class="wrap features" id="features" aria-label="Возможности"><a href="#screen-windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z M8 11h.2M12 11h.2M16 11h.2"/></svg>Чат</a><a href="#screen-pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v14H5V2ZM14 2v6h5M8 12h8M8 16h6"/></svg>Документы</a><a href="#screen-images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 17l5-5 4 4 4-5 5 5M8 8h.3"/></svg>Изображения</a><a href="#screen-projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Проекты</a></nav>
 <section class="wrap gallery" id="screens"><h2>Внутри приложения</h2>
  <div class="gallery-picker" hidden>
 <button id="tab-windows" data-panel="screen-windows">Windows</button>
@@ -100,22 +100,22 @@
 <button id="tab-pdf" data-panel="screen-pdf">Документы</button>
 <button id="tab-python" data-panel="screen-python">Python</button>
 <button id="tab-images" data-panel="screen-images">Изображения</button>
-<button id="tab-projects" data-panel="screen-projects">Проекты</button></div><article id="screen-windows" class="panel"><div><h3>Диалоги и проекты</h3><p>Откройте переписку из бокового меню. Для отправки нажмите Enter, для новой строки — Shift + Enter.</p><a href="./screens/aish-035-home-1250.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Windows"><img src="./screens/aish-035-home-1250.png" width="1250" height="797" decoding="async" loading="lazy" alt="Диалоги и проекты"></button></template></article>
-<article id="screen-android" class="panel"><div><h3>Инструменты на телефоне</h3><p>Найдите инструмент по названию или выберите раздел. Для генерации изображений откройте верхнюю карточку.</p><a href="./screens/violet-android-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Android"><img src="./screens/violet-android-0329.png" width="720" height="1550" decoding="async" loading="lazy" alt="Инструменты на телефоне"></button></template></article>
-<article id="screen-history" class="panel"><div><h3>Поиск в переписке</h3><p>Введите несколько слов из сообщения. В результатах появится фрагмент с подсветкой. Нажмите на него, чтобы сразу перейти к нужному ответу.</p><a href="./screens/aish-035-search.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок поиска"><img src="./screens/aish-035-search.png" width="365" height="740" decoding="async" loading="lazy" alt="Результат поиска в избранных чатах"></button></template></article>
-<article id="screen-tablet" class="panel"><div><h3>Больше места для работы</h3><p>В широком окне меню и рабочая область видны одновременно. На снимке показана планшетная компоновка.</p><a href="./screens/violet-tablet-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Планшет"><img src="./screens/violet-tablet-0329.png" width="820" height="1024" decoding="async" loading="lazy" alt="Больше места для работы"></button></template></article>
-<article id="screen-pdf" class="panel"><div><h3>PDF, DOCX и TXT</h3><p>Откройте документ, извлеките текст или сравните два файла.</p><a href="./screens/violet-pdf-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Документы"><img src="./screens/violet-pdf-0329.png" width="1160" height="780" decoding="async" loading="lazy" alt="PDF, DOCX и TXT"></button></template></article>
-<article id="screen-python" class="panel"><div><h3>Редактор Python</h3><p>Пишите и запускайте код. Смотрите вывод и исправляйте ошибки в том же окне.</p><a href="./screens/violet-python-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Python"><img src="./screens/violet-python-0329.png" width="1160" height="780" decoding="async" loading="lazy" alt="Редактор Python"></button></template></article>
-<article id="screen-images" class="panel"><div><h3>От идеи до изображения</h3><p>Опишите сцену, выберите формат и запустите генерацию. Доступный лимит зависит от тарифа.</p><a href="./screens/violet-images-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Изображения"><img src="./screens/violet-images-0329.png" width="1160" height="780" decoding="async" loading="lazy" alt="От идеи до изображения"></button></template></article>
-<article id="screen-projects" class="panel"><div><h3>Всё по одной теме</h3><p>Соберите связанные диалоги, файлы и задачи в проекте.</p><a href="./screens/violet-projects-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Проекты"><img src="./screens/violet-projects-0329.png" width="1160" height="780" decoding="async" loading="lazy" alt="Всё по одной теме"></button></template></article>
+<button id="tab-projects" data-panel="screen-projects">Проекты</button></div><div id="screen-windows" class="panel"><div><h3>Диалоги и проекты</h3><p>Откройте переписку из бокового меню. Для отправки нажмите Enter, для новой строки — Shift + Enter.</p><a href="./screens/aish-035-home-1250.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Windows"><img src="./screens/aish-035-home-1250.png" width="1250" height="797" decoding="async" loading="lazy" alt="Диалоги и проекты"></button></template></div>
+<div id="screen-android" class="panel"><div><h3>Инструменты на телефоне</h3><p>В компактном режиме поиск и разделы всегда над списком. Чтобы создать картинку, откройте верхнюю карточку.</p><a href="./screens/aish-035-android.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Android"><img src="./screens/aish-035-android.png" width="412" height="870" decoding="async" loading="lazy" alt="Инструменты на телефоне"></button></template></div>
+<div id="screen-history" class="panel"><div><h3>Поиск в переписке</h3><p>Введите несколько слов из сообщения. В результатах появится фрагмент с подсветкой. Нажмите на него, чтобы сразу перейти к нужному ответу.</p><a href="./screens/aish-035-search.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок поиска"><img src="./screens/aish-035-search.png" width="365" height="740" decoding="async" loading="lazy" alt="Результат поиска в избранных чатах"></button></template></div>
+<div id="screen-tablet" class="panel"><div><h3>Больше места для работы</h3><p>В широком окне меню и рабочая область видны одновременно. На снимке показана планшетная компоновка.</p><a href="./screens/aish-035-tablet.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Планшет"><img src="./screens/aish-035-tablet.png" width="820" height="1024" decoding="async" loading="lazy" alt="Больше места для работы"></button></template></div>
+<div id="screen-pdf" class="panel"><div><h3>PDF, DOCX и TXT</h3><p>Откройте документ, извлеките текст или сравните два файла.</p><a href="./screens/aish-035-pdf.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Документы"><img src="./screens/aish-035-pdf.png" width="1160" height="780" decoding="async" loading="lazy" alt="PDF, DOCX и TXT"></button></template></div>
+<div id="screen-python" class="panel"><div><h3>Редактор Python</h3><p>Пишите и запускайте код. Смотрите вывод и исправляйте ошибки в том же окне.</p><a href="./screens/aish-035-python.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Python"><img src="./screens/aish-035-python.png" width="1160" height="780" decoding="async" loading="lazy" alt="Редактор Python"></button></template></div>
+<div id="screen-images" class="panel"><div><h3>От идеи до изображения</h3><p>Подтвердите почту, выберите модель и опишите сцену. Количество изображений зависит от тарифа.</p><a href="./screens/aish-035-images.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Изображения"><img src="./screens/aish-035-images.png" width="1160" height="780" decoding="async" loading="lazy" alt="От идеи до изображения"></button></template></div>
+<div id="screen-projects" class="panel"><div><h3>Всё по одной теме</h3><p>Соберите связанные диалоги, файлы и задачи в проекте.</p><a href="./screens/aish-035-projects.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Проекты"><img src="./screens/aish-035-projects.png" width="1160" height="780" decoding="async" loading="lazy" alt="Всё по одной теме"></button></template></div>
 
  <dialog aria-label="Снимок экрана"><form method="dialog" class="viewer">
    <button type="button" class="step" data-step="-1" aria-label="Предыдущий снимок"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
@@ -158,11 +158,15 @@
   </form>
   <form id="compare-demo" class="ex-form" hidden autocomplete="off">
    <div class="ex-inputs">
-    <label>Первая редакция<textarea name="old" maxlength="1200" rows="3">Доставка за 10 дней с даты заказа.</textarea></label>
-    <label>Новая редакция<textarea name="current" maxlength="1200" rows="3">Доставка за 15 дней с даты заказа.</textarea></label>
+    <label>Первая редакция<textarea name="old" aria-describedby="compare-guide" rows="3">Доставка за 10 дней с даты заказа.</textarea></label>
+    <label>Новая редакция<textarea name="current" aria-describedby="compare-guide" rows="3">Доставка за 15 дней с даты заказа.</textarea></label>
+   </div>
+   <div class="edit-actions compare-actions">
+    <button type="button" data-swap><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></svg>Поменять местами</button>
+    <label><input type="checkbox" name="fold"> Без учёта регистра</label>
    </div>
    <output aria-live="polite"></output>
-   <small>Выделен участок между первым и последним отличием. Учитываются пробелы и регистр.</small>
+   <small id="compare-guide">До 1 200 знаков в каждом поле. Удалённое зачёркнуто, добавленное подчёркнуто.</small>
    <div class="ex-foot"><a href="./download.html">Сравнение файлов для Windows и Android</a><button type="reset">Сбросить</button></div>
   </form>
  </div>

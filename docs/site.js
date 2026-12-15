@@ -17,9 +17,41 @@ function setupGallery(section) {
   const position = dialog.querySelector(".position");
   let current = 0;
   let preview = 0;
+  const share = document.createElement("button");
+  share.type = "button";
+  share.className = "share-screen";
+  const status = document.createElement("span");
+  status.className = "share-result";
+  status.setAttribute("role", "status");
+  const manual = document.createElement("input");
+  manual.type = "text";
+  manual.readOnly = true;
+  manual.className = "share-address";
+  manual.setAttribute("aria-label", "Ссылка на выбранный экран");
+  manual.addEventListener("focus", () => manual.select());
+  const screenUrl = index => new URL("./#" + panels[index].id, location.href);
+  const fromHash = () => panels.findIndex(panel => panel.id === location.hash.slice(1));
+  share.addEventListener("click", async () => {
+    const index = current;
+    const url = screenUrl(index).href;
+    try {
+      await navigator.clipboard.writeText(url);
+      if (current === index) {
+        manual.hidden = true;
+        status.textContent = "Ссылка скопирована";
+      }
+    } catch {
+      if (current !== index) return;
+      manual.value = url;
+      manual.hidden = false;
+      status.textContent = "Скопируйте выделенную ссылку";
+      manual.focus({preventScroll:true});
+      manual.select();
+    }
+  });
 
   // A hidden template keeps inactive screenshots out of the initial download.
-  function showPanel(index, moveFocus = false) {
+  function showPanel(index, moveFocus = false, remember = false) {
     if (!panels[index]) return;
     current = index;
     tabs.forEach((tab, i) => {
@@ -35,6 +67,14 @@ function setupGallery(section) {
         dialog.showModal();
       });
       template.replaceWith(button);
+    }
+    share.textContent = "Ссылка на экран";
+    share.setAttribute("aria-label", "Ссылка на экран «" + tabs[index].textContent + "»");
+    status.textContent = "";
+    manual.hidden = true;
+    panels[index].firstElementChild.append(share, status, manual);
+    if (remember && fromHash() !== -1 && fromHash() !== index) {
+      history.replaceState(history.state, "", "#" + panels[index].id);
     }
     if (moveFocus) tabs[index].focus();
   }
@@ -61,7 +101,7 @@ function setupGallery(section) {
     panel.setAttribute("role", "tabpanel");
     panel.setAttribute("aria-labelledby", tab.id);
     panel.tabIndex = 0;
-    tab.addEventListener("click", () => showPanel(index));
+    tab.addEventListener("click", () => showPanel(index, false, true));
     tab.addEventListener("keydown", event => {
       if (event.altKey || event.ctrlKey || event.metaKey) return;
       const destinations = {
@@ -72,18 +112,24 @@ function setupGallery(section) {
       };
       if (Object.hasOwn(destinations, event.key)) {
         event.preventDefault();
-        showPanel(destinations[event.key], true);
+        showPanel(destinations[event.key], true, true);
       }
     });
   });
   const start = isAndroid ? (matchMedia("(min-width: 720px)").matches ? "tablet" : "android") : "windows";
-  const open = name => showPanel(tabs.findIndex(tab => tab.dataset.panel === "screen-" + name));
-  open(start);
+  const defaultIndex = tabs.findIndex(tab => tab.dataset.panel === "screen-" + start);
+  const reveal = () => {
+    const index = fromHash();
+    if (index >= 0) {
+      showPanel(index);
+      section.scrollIntoView({block:"start"});
+    }
+  };
+  showPanel(fromHash() >= 0 ? fromHash() : defaultIndex);
   section.classList.add("is-enhanced");
   picker.hidden = false;
-  document.querySelectorAll("[data-open]").forEach(item => {
-    item.addEventListener("click", () => open(item.dataset.open));
-  });
+  window.addEventListener("hashchange", reveal);
+  if (fromHash() >= 0) window.addEventListener("load", reveal, {once:true});
   dialog.querySelectorAll("[data-step]").forEach(button => {
     button.addEventListener("click", () => showPreview(preview + Number(button.dataset.step)));
   });
@@ -114,7 +160,7 @@ function setupGallery(section) {
   });
   dialog.addEventListener("close", () => {
     if (preview !== current) {
-      showPanel(preview);
+      showPanel(preview, false, true);
       panels[preview].querySelector(".zoom").focus({preventScroll: true});
     }
     view.replaceChildren();

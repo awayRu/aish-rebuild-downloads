@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
 ORIGIN = "https://aishr.cc/"
 links = {"/release.json": set()}
+fragments = set()
 
 
 def register(source, url):
@@ -21,6 +22,8 @@ def register(source, url):
         return
     path = unquote(parsed.path) or "/"
     links.setdefault(path, set()).add(source)
+    if parsed.fragment and (path == "/" or path.endswith(".html")):
+        fragments.add((source, path.lstrip("/") or "index.html", unquote(parsed.fragment)))
 
 
 class Page(HTMLParser):
@@ -29,9 +32,20 @@ class Page(HTMLParser):
         self.path = path
         self.canonicals = []
         self.descriptions = []
+        self.ids = set()
+        self.heading_count = 0
 
     def handle_starttag(self, tag, attrs):
         data = dict(attrs)
+        if tag == "h1":
+            self.heading_count += 1
+        if element_id := data.get("id"):
+            if element_id in self.ids:
+                raise ValueError(f"{self.path} contains a duplicate id {element_id}")
+            self.ids.add(element_id)
+        for relation in ("aria-controls", "aria-describedby", "aria-labelledby", "data-panel"):
+            for dest in data.get(relation, "").split():
+                fragments.add((self.path, self.path, dest))
         if tag == "link" and data.get("rel") == "canonical":
             self.canonicals.append(data.get("href"))
         if tag == "meta" and data.get("name") == "description":
@@ -55,12 +69,15 @@ def check(folder):
         raise ValueError("The robots.txt sitemap link is missing")
     locations = [node.text for node in ET.parse(DOCS / "sitemap.xml").iterfind(
         "{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-    expected, descriptions = set(), set()
+    expected, descriptions, anchors = set(), set(), {}
     for page in DOCS.glob("*.html"):
         if "docs/" + page.name in tracked and not re.fullmatch(r"google[0-9a-f]+\.html|404\.html", page.name):
             parser = Page(page.name)
             parser.feed(page.read_text("utf-8"))
             parser.close()
+            anchors[page.name] = parser.ids
+            if parser.heading_count != 1:
+                raise ValueError(f"{page.name} must contain exactly one h1")
             canonical = ORIGIN + ("" if page.name == "index.html" else page.name)
             if parser.canonicals != [canonical]:
                 raise ValueError(f"Incorrect canonical link on {page.name}")
@@ -68,6 +85,13 @@ def check(folder):
                 raise ValueError(f"Missing or duplicate description on {page.name}")
             descriptions.add(parser.descriptions[0])
             expected.add(canonical)
+    # Local search destinations are ordinary URLs in the command list.
+    commands = (DOCS / "product.js").read_text("utf-8")
+    for dest in re.findall(r'\["[^"\n]+",\s*"(\./[^"\n]*)",', commands):
+        register("product.js", dest)
+    for origin, target, fragment in sorted(fragments):
+        if fragment not in anchors.get(target, set()):
+            raise ValueError(f"Missing target {target}#{fragment} used by {origin}")
     if set(locations) != expected or len(locations) != len(expected):
         raise ValueError("The sitemap must match the public pages without account routes or duplicates")
     for path in list(links):
@@ -103,7 +127,7 @@ def check(folder):
                 raise ValueError(f"Release mismatch for {url}")
         elif "docs/" + name not in tracked or not file.is_file():
             raise ValueError(f"Missing tracked file {url} linked from {sorted(sources)}")
-    print(f"Verified {len(links)} local paths and {len(installers)} installer digests")
+    print(f"Verified {len(links)} local paths, {len(fragments)} anchors and {len(installers)} installer digests")
 
 
 if __name__ == "__main__":

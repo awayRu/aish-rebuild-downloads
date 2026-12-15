@@ -17,31 +17,71 @@
     out.textContent = "Прибыль " + amount(total) + "  ·  Маржа " + margin + "  ·  Выручка " + amount(income);
   }
 
+  // Match whole words and numeric amounts. Keep emoji sequences and whitespace intact.
+  function tokens(text) {
+    return text.match(/[\p{Letter}\p{Mark}]+(?:[-’'][\p{Letter}\p{Mark}]+)*|\p{Number}+(?:[.,]\p{Number}+)*|\s+|\p{Regional_Indicator}{2}|\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier}|\u200D\p{Extended_Pictographic})*|./gu) || [];
+  }
+
   function compare(form, out) {
-    const [a, b] = [...form.querySelectorAll("textarea")].map(field => [...field.value]);
-    if (!a.join("").trim() || !b.join("").trim()) {
+    const {old, current, fold} = form.elements;
+    const values = [old.value, current.value];
+    // Guard before tokenization and before any quadratic allocation. Do not truncate a paste.
+    if (values.some(s => s.length > 2400 || Array.from(s).length > 1200)) {
+      out.textContent = "Выделите фрагменты до 1 200 знаков. Исходный текст сохранён в полях.";
+      return;
+    }
+    if (values.some(s => !s.trim())) {
       out.textContent = "Заполните обе редакции.";
       return;
     }
-    let from = 0, end = 0;
-    while (from < a.length && a[from] === b[from]) from++;
-    if (from === a.length && from === b.length) {
-      out.textContent = "Тексты совпадают.";
+    const parts = values.map(tokens);
+    const [a,b] = parts.map(items => items.map(word =>
+      (fold.checked ? word.toLocaleLowerCase("ru") : word).normalize("NFC")));
+    let first = 0, m = a.length, n = b.length;
+    while (first < m && a[first] === b[first]) first++;
+    if (first === m && first === n) {
+      out.textContent = fold.checked ? "Тексты совпадают без учёта регистра." : "Тексты совпадают.";
       return;
     }
-    while (end < Math.min(a.length, b.length) - from && a[a.length - end - 1] === b[b.length - end - 1]) end++;
-    // Keep an edited amount or a date component readable as a whole.
-    const digit = c => c != null && /^\d$/u.test(c);
-    while (from && digit(a[from-1]) && (digit(a[from]) || digit(b[from]))) from--;
-    while (end && digit(a[a.length-end]) && (digit(a[a.length-end-1]) || digit(b[b.length-end-1]))) end--;
-    out.replaceChildren();
-    for (const [parts, tag] of [[a, "del"], [b, "ins"]]) {
-      const row = document.createElement("span");
-      const segment = document.createElement(tag);
-      segment.textContent = parts.slice(from, parts.length - end).join("") || "∅";
-      row.append(parts.slice(0, from).join(""), segment, parts.slice(parts.length - end).join(""));
-      out.append(row);
+    while (m > first && n > first && a[m-1] === b[n-1]) { m--; n--; }
+    // Longest common subsequence of the changed middle only, capped at 2.8 MiB.
+    const cols = n - first + 1;
+    const table = new Uint16Array((m-first+1) * cols);
+    const pos = (i,j) => (i-first) * cols + j-first;
+    for (let i=m-1; i>=first; i--) {
+      for (let j=n-1; j>=first; j--) {
+        const cell = pos(i,j);
+        table[cell] = a[i] === b[j] ? 1 + table[cell+cols+1] :
+          Math.max(table[cell+cols],table[cell+1]);
+      }
     }
+    const masks = [new Uint8Array(a.length), new Uint8Array(b.length)];
+    let i=first, j=first;
+    while (i<m || j<n) {
+      if (i<m && j<n && a[i]===b[j]) {i++; j++;}
+      else if (j>=n || (i<m && table[pos(i+1,j)] >= table[pos(i,j+1)])) masks[0][i++]=1;
+      else masks[1][j++]=1;
+    }
+    const rows = parts.map((words, k) => {
+      const row = document.createElement("span");
+      const heading = document.createElement("strong");
+      heading.className = "change-title";
+      heading.textContent = k ? "Стало" : "Было";
+      row.append(heading);
+      for (let start=0,end; start<words.length; start=end) {
+        end=start+1;
+        while (end<words.length && masks[k][end]===masks[k][start]) end++;
+        const value = words.slice(start,end).join("");
+        if (masks[k][start]) {
+          const mark = document.createElement(k ? "ins" : "del");
+          mark.textContent = value;
+          row.append(mark);
+        } else row.append(value);
+      }
+      return row;
+    });
+    out.replaceChildren(...rows);
+    out.scrollTop=0;
   }
 
   function writing(form, out) {
@@ -126,6 +166,13 @@
     const update = {"sales-demo": profit, "compare-demo": compare, "writing-demo": writing}[form.id];
     const render = () => update(form, form.querySelector("output"));
     if (form.id === "writing-demo") editor(form, render);
+    if (form.id === "compare-demo") {
+      form.querySelector("[data-swap]").addEventListener("click", () => {
+        const {old, current} = form.elements;
+        [old.value, current.value] = [current.value, old.value];
+        render();
+      });
+    }
     form.addEventListener("input", render);
     form.addEventListener("reset", () => requestAnimationFrame(render));
     form.addEventListener("submit", event => event.preventDefault());
