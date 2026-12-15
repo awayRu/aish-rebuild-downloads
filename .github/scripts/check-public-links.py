@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from urllib.parse import urljoin, urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,8 +27,15 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.path = path
+        self.canonicals = []
+        self.descriptions = []
 
     def handle_starttag(self, tag, attrs):
+        data = dict(attrs)
+        if tag == "link" and data.get("rel") == "canonical":
+            self.canonicals.append(data.get("href"))
+        if tag == "meta" and data.get("name") == "description":
+            self.descriptions.append(data.get("content", ""))
         for name, value in attrs:
             if value and name in ("src", "href"):
                 register(self.path, value)
@@ -41,11 +49,27 @@ def check(folder):
     tracked = set(subprocess.check_output(
         ["git", "ls-files", "-z", "--", "docs"], cwd=ROOT
     ).decode().split("\0"))
+    if not {"docs/robots.txt", "docs/sitemap.xml"} <= tracked:
+        raise ValueError("Missing discovery files in the release tree")
+    if "Sitemap: " + ORIGIN + "sitemap.xml" not in (DOCS / "robots.txt").read_text("utf-8").splitlines():
+        raise ValueError("The robots.txt sitemap link is missing")
+    locations = [node.text for node in ET.parse(DOCS / "sitemap.xml").iterfind(
+        "{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    expected, descriptions = set(), set()
     for page in DOCS.glob("*.html"):
-        if "docs/" + page.name in tracked:
+        if "docs/" + page.name in tracked and not re.fullmatch(r"google[0-9a-f]+\.html|404\.html", page.name):
             parser = Page(page.name)
             parser.feed(page.read_text("utf-8"))
             parser.close()
+            canonical = ORIGIN + ("" if page.name == "index.html" else page.name)
+            if parser.canonicals != [canonical]:
+                raise ValueError(f"Incorrect canonical link on {page.name}")
+            if len(parser.descriptions) != 1 or not parser.descriptions[0].strip() or parser.descriptions[0] in descriptions:
+                raise ValueError(f"Missing or duplicate description on {page.name}")
+            descriptions.add(parser.descriptions[0])
+            expected.add(canonical)
+    if set(locations) != expected or len(locations) != len(expected):
+        raise ValueError("The sitemap must match the public pages without account routes or duplicates")
     for path in list(links):
         if path.endswith(".css"):
             stylesheet = DOCS / path.lstrip("/")
