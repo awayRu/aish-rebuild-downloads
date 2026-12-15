@@ -207,6 +207,18 @@ jobs:
           188605ad6bd51297cae0536df1b8ddd9d72537f2a478f6654ebb56af017bd8b6  Aish-Rebuild-Windows-x64.exe
           CHECKSUMS
 
+      - name: Include verified Aish 0.3.35 installers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          destination="docs/downloads/v0.3.35"
+          gh release download aish-rebuild-v0.3.35 --repo "$GITHUB_REPOSITORY" --dir "$destination" --pattern 'Aish-Rebuild-Android.apk' --pattern 'Aish-Rebuild-Windows-x64.exe'
+          cd "$destination"
+          sha256sum --check <<'CHECKSUMS'
+          b70fcf7ca2fe37a6c214b0c4505761c8f19efe057b8b516c65959e4146d676b0  Aish-Rebuild-Android.apk
+          569cf3ff68ef6de51937cc9ffa2869a7f2de7f6a11f18d75d6869e21816397cd  Aish-Rebuild-Windows-x64.exe
+          CHECKSUMS
+
       - name: Check published pages, screenshots and release links
         run: python3 .github/scripts/check-public-links.py
 

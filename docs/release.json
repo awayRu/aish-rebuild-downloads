@@ -1,11 +1,12 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.34",
+    "version": "0.3.35",
     "changes": [
-      "В проектах можно ограничить чат и сравнение локальными моделями.",
-      "Перед отправкой текста можно проверить получателя и скрыть личные данные.",
-      "Добавили выбор проекта из резервной копии и обрезку кадра перед анализом."
+      "Поиск в истории находит нужную фразу и открывает сообщение в чате.",
+      "Черновик с главной сохраняется отдельно. Из сообщения можно создать задачу в проекте.",
+      "Планировщик показывает сроки и просроченные задачи. В широком окне рядом со списком есть календарь.",
+      "Обновили карточки, анимации и оформление ответов."
     ],
     "channel": "direct",
     "arches": [
@@ -13,22 +14,23 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.34/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "188605ad6bd51297cae0536df1b8ddd9d72537f2a478f6654ebb56af017bd8b6",
-      "size": 122210173
+      "url": "https://aishr.cc/downloads/v0.3.35/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "569cf3ff68ef6de51937cc9ffa2869a7f2de7f6a11f18d75d6869e21816397cd",
+      "size": 122233648
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "crKg7oSYtc9i3+/A7BPg2HRHlFfaZ6/7oY3UPvhE6JFfFu6+AJB4svBVaOXjtnaBUSjEB7n4rf/ZCtWwYeur0T1x1XT3/f+7vfL9kY5AN4+Mg8vzMm1opxwIDMHMG0Ag9Bg4vIIR9QMeX6XMC9BXoqMdLDvfI57B5Kf5kv12iyqrxjFRykvORHb4ik6K4JPVMSvsQ11WajEcXUZMECzewt+yg5ySYWfeGeESnanQAG2xgRXkp4X4Wt9KylwEDhmVI515OqL6aCvPVhK44Y9iLJ20qHLg0KMVYkQ7AJLOCzs/hN6Obxdg/goApIsGxSeRPwuGOa6NYELCrx1wbUowQucBtDHyVgpNHmSwshrKR8/h4hmLNABzQtDIgmB95Swo+nNf38wtYqQLQtokZNSKagZy8feWoujw56m8U8p4ja0VIr2048KHMEwAywDMLKrAbjTFzxs1VYZyYBbjysuDUBIsyOkEDnNFXtC+7O4HLRMB027v62102gIFX6ESIkoQ"
+      "signature": "FcYqVOcGFGn22EsnyWH6d93Hc6B6sm8LeLW2PainUF/1t9hrYKAXx1Iil2tyBUGC9H/UaVNg1Gcenri707QzlZzlTw52JQ6ZGYIysj16Yu5zLq9kpLepYxbfGmefTXzJcph6X2hv+cBDR6cRqmzbkOPudlAXv2J3m2oRvWYDc8WQZn6ezc2DOvzRmBHknQbA0pEoIeJxAZUUu5LdLuKnSSXEtr7SLpdN9ulWf0dUW9u4XWyYMG8QsyHdPqbWvWC8Y1Cq2B8KipceH42h50PG7RwELkmtDCnbZtal8Mll7gXTHx9ERzuOUQVrcIBDiABlNQD8D1bdyEtZKp6mZUxPhlrRFIAUKuAKScwneKvM85P2uw1gaH++30P3ASNY2bIn1pcn+IkIAYFR/01mYD3ysNhBWpRjt6lcSyifnT5fb6OucR4nePvrCVYLUSvQiGPu9ThxlKJbn4qkjRmVv5bu8PkzfeM/cp1bkQv0FbCwjDPv/GTddY3CpKQk77vq7eus"
     }
   },
   "android": {
-    "version": "0.3.34",
+    "version": "0.3.35",
     "changes": [
-      "В проектах можно ограничить чат и сравнение локальными моделями.",
-      "Перед отправкой текста можно проверить получателя и скрыть личные данные.",
-      "Добавили выбор проекта из резервной копии и обрезку кадра перед анализом."
+      "Поиск в истории находит нужную фразу и открывает сообщение в чате.",
+      "Черновик с главной сохраняется отдельно. Из сообщения можно создать задачу в проекте.",
+      "Планировщик показывает сроки и просроченные задачи. В широком окне рядом со списком есть календарь.",
+      "Обновили карточки, анимации и оформление ответов."
     ],
     "channel": "direct",
     "abis": [
@@ -37,16 +39,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 36,
+    "version_code": 37,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.34/Aish-Rebuild-Android.apk",
-      "sha256": "ecf813bbdf7b02899045f4eea3b6b7272e233bc1b6607f92ce0ab5e736963aed",
-      "size": 127271883
+      "url": "https://aishr.cc/downloads/v0.3.35/Aish-Rebuild-Android.apk",
+      "sha256": "b70fcf7ca2fe37a6c214b0c4505761c8f19efe057b8b516c65959e4146d676b0",
+      "size": 127280075
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "JUId4qLyv+yzwe7E+GmZ2yH2KYsxBI/iqPiOH4v90g7S2Q+yg8lWgwUhc3lofivyuFeTXMRJVNaAd5o09ZyE6kVq3o29AcZmg8ZoDPsJ8YnBDbbyDzvkpWYLaW2Xfr+kVKyM5uyRiaT0N3IEHgOxAoYzfKKljWqufe4/QyWHATEtu8ZglYruoHXg1yhV1Kf+e9nv87Ix6XPnoiudsZURYzLMcd4ye9HlPWAVYWhXVD0Gt+y2uJk1HvzbRjuVYsTUx2rk/Dafb+MfH9NfyNGXDhDoMu12mVqIWxv3C93Sx5ZJscP/hmwdRsap5F5eh4W2RJOZBbQBGdPqSaaeUlM6GMfKXK16JH5O76TYbOxCm4TOT3mZ8CSfw6b/CHVvp/oBwpIg0yfDoivCyKTklAafhcDiwFAgsKOvoJNwaPRcfbBljhY4KmnhzfaFExsrDCh17Oynh72gVvD6VzEy47+Uqv8PKweJVI1QbUF3gBBcyS9dtAHaWwMxqkFLfybLfR1i"
+      "signature": "brQV0+4sm3JcIyjt64wJUlfdYjb3eX8QpafXVn67ttYq0u8OBG56oepXyVrweDP0PNDi9FuvEiwl7BfAiJB5qboYM62AqAvJdRtiM6zlskGIczvS8L9uzQ5GLFmy37pQu3SldgWRTqG7Yio6rbNxDpY9aHAd7gBHtP8otAhD2NfrUs/O3wq1K4K3YgiGcaz+c7TEpPkBAVdeDynNa7sXB71mKElH4szQmcEjMaTJz9lh39SLn6GMvTgjLNF7JemDazSqRVGGfBzfWXrComdLJ4lz3fA4vy657iPO5w6+R/bQIUOmsVZuhwgxPEUhoUp1XDfXPrZYJ3ejc/NgihBRKVFTALSMNfTCQjpkGk0xEZ/FPtUo6YJEVlvQ2UWssfHcKFiA8Jgyl4BvAKUurS1FPcFfajwhnZt80UZ1xkP9jXz76FVKJ69CshA1NF7n/bpou/BxE4oB06ekx95dYgm5ioTNTcBA+aprdQNv78sZtIq8p8GU353LKGDa4DVsDPTZ"
     }
   }
 }
