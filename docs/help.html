@@ -18,35 +18,97 @@
 
   <link rel="icon" type="image/webp" href="./brand-64.webp">
   <link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3">
+  <link rel="stylesheet" href="./product.css?v=35">
+  <script defer src="./product.js?v=35"></script>
 </head>
-<body>
-  <main>
-    <a href="./"><img src="./brand-128.webp" width="36" height="36" alt=""> Aish Rebuild</a>
-    <h1>Поддержка Aish</h1>
-    <section class="plan" id="contact">
-      <h2>Обращения</h2>
-      <p>Войдите в кабинет, чтобы отправить обращение и посмотреть ответы поддержки.</p>
-      <p><a href="https://app.aishr.cc/account/support">Написать в поддержку</a></p>
-    </section>
+<body class="lightweight page-help">
+<a href="#main" class="skip">К содержанию</a>
+<header class="product-header"><div class="topbar">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Разделы сайта"><a href="./#features">Возможности</a><a href="./models.html">Модели</a><a href="./download.html">Скачать</a><a href="./help.html" aria-current="page">Поддержка</a></nav>
+  <div class="account-links">
+    <button type="button" class="find-open" hidden aria-label="Поиск по сайту" aria-haspopup="dialog" title="Поиск по сайту (Ctrl+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><kbd>Ctrl K</kbd></button>
+    <a class="login" href="https://app.aishr.cc/account">Войти</a>
+  </div>
+</div></header>
+<main id="main"><section class="help-intro">
+ <span class="overline">Поддержка Aish</span>
+ <h1>Чем помочь?</h1>
+ <div class="support-tools" hidden>
+   <label class="faq-input">
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+     <input type="search" maxlength="160" placeholder="Например, не приходит код" aria-label="Поиск по вопросам" autocomplete="off">
+   </label>
+   <div role="group" aria-label="Тема вопроса" class="topics">
+    <button type="button" data-topic="all" aria-pressed="true">Все</button>
+    <button type="button" data-topic="install" aria-pressed="false">Установка</button>
+    <button type="button" data-topic="login" aria-pressed="false">Вход</button>
+    <button type="button" data-topic="chat" aria-pressed="false">Чаты и файлы</button>
+    <button type="button" data-topic="plan" aria-pressed="false">Подписка</button>
+   </div>
+ </div>
+</section>
+<div class="help-grid">
+  <section class="questions">
     <h2>Частые вопросы</h2>
-    <details class="plan"><summary>Как установить Aish?</summary>
-      <p>Скачайте EXE для Windows 10/11 x64 или APK для Android 11 и новее. Для обновления запустите установщик поверх текущей версии.</p>
-      <p><a href="./download.html">Скачать Aish для своего устройства</a></p>
+    <p id="matches" role="status"></p>
+    <button class="reset-faq" hidden type="button">Показать все вопросы</button>
+    <details id="windows" data-question="install" data-keys="windows exe пк компьютер обновление виндовс винда блокировка">
+      <summary>Как установить или обновить Aish на Windows?</summary>
+      <p>Закройте приложение, <a href="./download.html#download-windows">скачайте EXE</a> и запустите установщик. Приложение рассчитано на Windows 10 и 11 x64. После установки откройте Aish из меню «Пуск».</p>
+      <p>Если файл занят, закройте другие окна Aish и нажмите «Повторить». Пропускать копирование программы не стоит.</p>
     </details>
-    <details class="plan"><summary>Как восстановить пароль?</summary>
-      <p>На устройстве, где сохранён профиль, выберите «Забыли пароль?». Укажите подтверждённую почту, введите код из письма и новый пароль. Откроется прежнее рабочее пространство. Для профиля, созданного через Google, используйте кнопку «Продолжить с Google».</p>
+    <details id="android" data-question="install" data-keys="android андроид установка пакет поврежден сбой смартфон телефон apk">
+      <summary>Android пишет «Пакет повреждён». Что делать?</summary>
+      <p>Проверьте, что загрузка завершена и размер APK совпадает с указанным на странице <a href="./download.html#download-android">скачивания для Android</a>. Если размер меньше, загрузите файл заново через устойчивое подключение. Открывайте его из папки «Загрузки».</p>
+      <p>Для обновления устанавливайте APK поверх текущей версии. Удаление приложения может стереть локальную историю. Если ошибка повторится, сообщите поддержке модель устройства, версию системы и размер файла.</p>
     </details>
-    <details class="plan"><summary>Что делать, если не пришёл код?</summary>
-      <p>Проверьте адрес и папку «Спам», затем запросите новый код через минуту. Код действует 10 минут.</p>
+    <details id="password" data-question="login" data-keys="пароль забыл авторизация доступ">
+      <summary>Как восстановить пароль?</summary>
+      <p>На устройстве, где сохранён профиль, выберите «Забыли пароль?». Укажите подтверждённую почту, введите код из письма и новый пароль. Для входа через Google выберите тот же аккаунт Google, которым пользовались при регистрации.</p>
     </details>
-    <details class="plan"><summary>Как выбрать модель?</summary>
-      <p>Нажмите название модели в шапке чата. Значок замка отмечает модели Premium.</p>
+    <details id="mail" data-question="login" data-keys="код письма регистрация почта не приходит не пришел gmail email подтверждение">
+      <summary>Не приходит код подтверждения</summary>
+      <p>Сверьте адрес, проверьте папки «Спам» и «Промоакции». Дождитесь возможности запросить письмо повторно. Используйте код из последнего письма. Никому не передавайте пароль и код, в том числе в обращении в поддержку.</p>
     </details>
-    <details class="plan"><summary>Где найти подписку?</summary>
-      <p>Откройте профиль и выберите «Aish Premium». Тариф и срок доступа отображаются в разделе подписки.</p>
+    <details id="history" data-question="chat" data-keys="история старые чаты диалоги переписка пропали найти архив избранное">
+      <summary>Где найти предыдущие чаты?</summary>
+      <p>Откройте «История» рядом с недавними чатами. Выберите «Все», затем проверьте «Архив». Введите часть названия или фразу из сообщения.</p>
+      <p>У разных профилей свои данные. Проверьте имя в профиле и устройство, на котором начался диалог. Локальная переписка может отсутствовать в веб-чате. Перед переустановкой сохраните важные диалоги через экспорт.</p>
     </details>
-  </main>
-  <footer class="site-legal-footer"><a href="./">Главная</a><a href="./download.html">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a></footer>
-</body>
-</html>
-
+    <details id="models" data-question="chat" data-keys="модели выбор генерация картинок фото чат">
+      <summary>Как сменить модель или создать изображение?</summary>
+      <p>В чате нажмите название модели вверху. Для работы с изображениями откройте «Инструменты» и выберите генерацию изображений. Условия доступа указаны в <a href="./models.html">каталоге моделей</a>.</p>
+    </details>
+    <details id="keyboard" data-question="chat" data-keys="клавиатура отправить клавиши сочетания горячие enter ctrl">
+      <summary>Какие сочетания клавиш есть в Windows?</summary>
+      <p><kbd>Enter</kbd> отправляет сообщение, <kbd>Shift + Enter</kbd> переносит строку, <kbd>Ctrl + N</kbd> открывает новый чат. Для поиска по истории в чате нажмите <kbd>Ctrl + F</kbd>. Быстрые действия открываются через <kbd>Ctrl + P</kbd>.</p>
+    </details>
+    <details id="files" data-question="chat" data-keys="файлы pdf ворд документы docx">
+      <summary>Как открыть документ?</summary>
+      <p>Перейдите в «Файлы» или «Документы», выберите формат и укажите файл. Для сканированного PDF может потребоваться распознавание текста. Если чтение прервалось, попробуйте открыть локальную копию документа.</p>
+    </details>
+    <details id="premium" data-question="plan" data-keys="тарифы оплата платеж лимит подписка premium деньги">
+      <summary>Как проверить оплату и срок Premium?</summary>
+      <p>Откройте <a href="https://app.aishr.cc/account/billing">раздел подписки</a> в том же профиле, в котором оформляли заказ. Обновите статус. Если деньги уже списаны, не платите повторно. Укажите номер заказа и время оплаты в обращении в поддержку.</p>
+    </details>
+  </section>
+  <aside class="contact" id="contact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18a4 4 0 0 1-3-4V7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-7l-6 4zM7 9h10m-10 4h6"/></svg>
+    <h2>Нужна помощь?</h2>
+    <p>Опишите, что произошло, и укажите версию Aish. Ответ появится в личном кабинете.</p>
+    <a class="action-link" href="https://app.aishr.cc/account/support">Написать в поддержку</a>
+    <p class="note">Для обращения потребуется войти в аккаунт.</p>
+  </aside>
+</div>
+</main>
+<footer class="product-footer">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Приложение и поддержка">
+    <a href="./download.html">Скачать</a><a href="./changes.html">Обновления</a>
+    <a href="./premium.html">Premium</a><a href="./models.html">Модели</a>
+    <a href="./help.html">Поддержка</a><a href="./privacy.html">Конфиденциальность</a>
+    <a href="./terms.html">Условия</a>
+  </nav>
+</footer>
+</body></html>

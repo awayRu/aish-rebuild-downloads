@@ -94,6 +94,20 @@ function setupGallery(section) {
       showPreview(preview + (event.key === "ArrowLeft" ? -1 : 1));
     }
   });
+  let swipe;
+  view.addEventListener("touchstart", event => {
+    swipe = event.touches.length === 1 && !view.classList.contains("actual") ? event.touches[0] : null;
+  }, {passive:true});
+  view.addEventListener("touchcancel", () => {swipe = null}, {passive:true});
+  view.addEventListener("touchend", event => {
+    const startPoint = swipe;
+    swipe = null;
+    if (!startPoint || event.touches.length || view.classList.contains("actual") ||
+        (window.visualViewport?.scale || 1) > 1) return;
+    const dx = event.changedTouches[0].clientX - startPoint.clientX;
+    const dy = event.changedTouches[0].clientY - startPoint.clientY;
+    if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy)*1.5) showPreview(preview + (dx > 0 ? -1 : 1));
+  }, {passive:true});
   ratio.addEventListener("click", () => {
     ratio.setAttribute("aria-pressed", String(view.classList.toggle("actual")));
     view.scrollTo(0, 0);

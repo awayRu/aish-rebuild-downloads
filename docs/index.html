@@ -60,35 +60,52 @@
   <link rel="icon" type="image/webp" href="./brand-64.webp">
   <link rel="stylesheet" href="./interface-tokens.css?v=28">
   <link rel="stylesheet" href="./site.css?v=32">
-  <script defer src="./site.js?v=32"></script>
+  <script defer src="./site.js?v=35"></script>
   <link rel="stylesheet" href="./examples.css?v=33">
-  <script defer src="./examples.js?v=33"></script>
+  <script defer src="./examples.js?v=35"></script>
+  <link rel="stylesheet" href="./product.css?v=35">
+  <script defer src="./product.js?v=35"></script>
 </head>
-<body>
+<body class="showcase page-index">
 <a href="#main" class="skip">К содержанию</a>
-<header><div class="wrap bar"><a class="brand" href="./"><img src="./brand-128.webp" width="56" height="52" alt="">Aish</a>
-<nav aria-label="Разделы сайта"><a href="./#features">Возможности</a><a href="./models.html">Модели</a><a href="./download.html">Скачать</a><a href="./help.html">Поддержка</a></nav>
-<a class="login" href="https://app.aishr.cc/account">Войти</a></div></header>
+<header class="product-header"><div class="topbar">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Разделы сайта"><a href="./#features">Возможности</a><a href="./models.html">Модели</a><a href="./download.html">Скачать</a><a href="./help.html">Поддержка</a></nav>
+  <div class="account-links">
+    <button type="button" class="find-open" hidden aria-label="Поиск по сайту" aria-haspopup="dialog" title="Поиск по сайту (Ctrl+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><kbd>Ctrl K</kbd></button>
+    <a class="login" href="https://app.aishr.cc/account">Войти</a>
+  </div>
+</div></header>
 <main id="main">
 <section class="intro wave"><div class="wrap hero">
- <div><h1>Ваши идеи.<br>Пространство <em>Aish</em></h1>
- <p>Чат, документы и код в одном месте.</p>
- <div class="actions"><a class="btn primary" href="https://app.aishr.cc/account/workspace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z M8 11h.2M12 11h.2M16 11h.2"/></svg>Открыть чат</a>
- <a class="btn" href="./download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать</a></div></div>
- <img src="./brand-480.webp" srcset="./brand-480.webp 480w, ./brand-1000.webp 1000w" sizes="(max-width: 720px) min(47vw, 230px), min(36vw, 494px)" width="1000" height="1000" fetchpriority="high" alt="" class="mark"></div></section>
+ <div class="story">
+   <h1>Чат, документы<br>и код в <em>Aish</em></h1>
+   <p>Разберите PDF, составьте план или проверьте код. Продолжайте работу в чате и сохраняйте материалы в проектах.</p>
+   <div class="actions"><a class="btn primary" href="https://app.aishr.cc/account/workspace"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z M8 11h.2M12 11h.2M16 11h.2"/></svg>Открыть чат</a>
+ <a class="btn" href="./download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать</a></div>
+   <a class="try-now" href="#examples">Попробовать без регистрации <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a>
+ </div>
+ <a class="show-product" href="#screens" data-open="windows" aria-label="Посмотреть экраны Aish">
+   <img class="computer-shot" src="./screens/aish-035-home-1250.png" width="1250" height="797" fetchpriority="high" alt="Главная Aish для Windows">
+   <img class="phone-shot" src="./screens/aish-035-chat-390.png" width="390" height="826" alt="Пример диалога в Aish на узком экране">
+ </a>
+</div></section>
 <nav class="wrap features" id="features" aria-label="Возможности"><a href="#screens" data-open="windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 19 3 22l1-6a9 9 0 1 1 4 3Z M8 11h.2M12 11h.2M16 11h.2"/></svg>Чат</a><a href="#screens" data-open="pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v14H5V2ZM14 2v6h5M8 12h8M8 16h6"/></svg>Документы</a><a href="#screens" data-open="images"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3zM3 17l5-5 4 4 4-5 5 5M8 8h.3"/></svg>Изображения</a><a href="#screens" data-open="projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Проекты</a></nav>
 <section class="wrap gallery" id="screens"><h2>Внутри приложения</h2>
  <div class="gallery-picker" hidden>
 <button id="tab-windows" data-panel="screen-windows">Windows</button>
 <button id="tab-android" data-panel="screen-android">Android</button>
+<button id="tab-history" data-panel="screen-history">Поиск в чатах</button>
 <button id="tab-tablet" data-panel="screen-tablet">Планшет</button>
 <button id="tab-pdf" data-panel="screen-pdf">Документы</button>
 <button id="tab-python" data-panel="screen-python">Python</button>
 <button id="tab-images" data-panel="screen-images">Изображения</button>
-<button id="tab-projects" data-panel="screen-projects">Проекты</button></div><article id="screen-windows" class="panel"><div><h3>Диалоги и проекты</h3><p>Откройте переписку из бокового меню. Для отправки нажмите Enter, для новой строки — Shift + Enter.</p><a href="./screens/violet-windows-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
- <template><button class="zoom" aria-label="Увеличить снимок Windows"><img src="./screens/violet-windows-0329.png" width="1160" height="780" decoding="async" loading="lazy" alt="Диалоги и проекты"></button></template></article>
+<button id="tab-projects" data-panel="screen-projects">Проекты</button></div><article id="screen-windows" class="panel"><div><h3>Диалоги и проекты</h3><p>Откройте переписку из бокового меню. Для отправки нажмите Enter, для новой строки — Shift + Enter.</p><a href="./screens/aish-035-home-1250.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок Windows"><img src="./screens/aish-035-home-1250.png" width="1250" height="797" decoding="async" loading="lazy" alt="Диалоги и проекты"></button></template></article>
 <article id="screen-android" class="panel"><div><h3>Инструменты на телефоне</h3><p>Найдите инструмент по названию или выберите раздел. Для генерации изображений откройте верхнюю карточку.</p><a href="./screens/violet-android-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
  <template><button class="zoom" aria-label="Увеличить снимок Android"><img src="./screens/violet-android-0329.png" width="720" height="1550" decoding="async" loading="lazy" alt="Инструменты на телефоне"></button></template></article>
+<article id="screen-history" class="panel"><div><h3>Поиск в переписке</h3><p>Введите несколько слов из сообщения. В результатах появится фрагмент с подсветкой. Нажмите на него, чтобы сразу перейти к нужному ответу.</p><a href="./screens/aish-035-search.png" target="_blank" rel="noopener">Открыть снимок</a></div>
+ <template><button class="zoom" aria-label="Увеличить снимок поиска"><img src="./screens/aish-035-search.png" width="365" height="740" decoding="async" loading="lazy" alt="Результат поиска в избранных чатах"></button></template></article>
 <article id="screen-tablet" class="panel"><div><h3>Больше места для работы</h3><p>В широком окне меню и рабочая область видны одновременно. На снимке показана планшетная компоновка.</p><a href="./screens/violet-tablet-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
  <template><button class="zoom" aria-label="Увеличить снимок Планшет"><img src="./screens/violet-tablet-0329.png" width="820" height="1024" decoding="async" loading="lazy" alt="Больше места для работы"></button></template></article>
 <article id="screen-pdf" class="panel"><div><h3>PDF, DOCX и TXT</h3><p>Откройте документ, извлеките текст или сравните два файла.</p><a href="./screens/violet-pdf-0329.png" target="_blank" rel="noopener">Открыть снимок</a></div>
@@ -109,14 +126,27 @@
 <section class="wrap examples" id="examples" hidden aria-labelledby="example-heading">
  <div class="ex-head">
   <h2 id="example-heading">Попробуйте на своих данных</h2>
-  <p>Оба примера работают в браузере. Введённые данные остаются на устройстве.</p>
+  <p>Работает прямо в браузере. Данные из этих полей остаются на устройстве.</p>
  </div>
  <div class="ex-layout">
   <div class="ex-choices" role="group" aria-label="Выберите задачу">
-   <button type="button" aria-pressed="true" aria-controls="sales-demo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Прибыль и маржа</button>
+   <button type="button" aria-pressed="true" aria-controls="writing-demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h7m2 5 2-5 5-5 2 2-5 5z"/></svg>Статистика текста</button>
+   <button type="button" aria-pressed="false" aria-controls="sales-demo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Прибыль и маржа</button>
    <button type="button" aria-pressed="false" aria-controls="compare-demo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v16h5M15 4h5v16h-5M12 2v20"/></svg>Сравнение текста</button>
   </div>
-  <form id="sales-demo" class="ex-form" autocomplete="off">
+  <form id="writing-demo" class="ex-form" autocomplete="off">
+   <label>Текст<textarea name="article" maxlength="80000" rows="5" spellcheck="false" placeholder="Напишите или вставьте текст">В пятницу мы выпускаем обновление Aish. Проверьте текст объявления и отправьте его команде.</textarea></label>
+   <output aria-live="polite"></output>
+   <div class="edit-actions">
+     <button type="button" data-edit="tidy">Убрать лишние пробелы</button>
+     <button type="button" data-edit="undo" disabled>Отменить</button>
+     <button type="button" data-edit="copy">Копировать</button>
+     <button type="button" data-edit="save">Скачать TXT</button>
+     <button type="button" data-edit="clear">Очистить</button>
+   </div>
+   <small role="status"></small>
+  </form>
+  <form id="sales-demo" class="ex-form" hidden autocomplete="off">
    <div class="ex-inputs">
     <label>Количество<input inputmode="numeric" name="units" maxlength="6" value="12"></label>
     <label>Цена, ₽<input inputmode="decimal" name="price" maxlength="10" value="450"></label>
@@ -147,12 +177,13 @@
  <a class="btn primary" download href="./downloads/v0.3.34/Aish-Rebuild-Android.apk" aria-label="Скачать Aish для Android, APK"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK</a>
  <small>Android 11 и новее · 127,3 МБ</small></article></div>
 <div class="links"><a href="./download.html#guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.7 9a2.3 2.3 0 1 1 3.2 2c-.7.4-.9.8-.9 2M12 16h.1"/></svg>Как установить</a><a href="./help.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 12h3v6H4q-1 0-1-1zM21 12h-3v6h2q1 0 1-1zM20 18q-1 3-6 3"/></svg>Нужна помощь?</a></div></section></main>
-<footer class="wrap"><a class="brand" href="./"><img src="./brand-128.webp" width="56" height="52" alt="">Aish</a><nav aria-label="Документы и поддержка">
-        <a href="./privacy.html">Конфиденциальность</a>
-        <a href="./terms.html">Условия</a>
-        <a href="https://app.aishr.cc/account/billing">Подписка</a>
-        <a href="./models.html">Модели</a>
-        <a href="./changes.html">Обновления</a>
-        <a href="./help.html">Поддержка</a>
-      </nav></footer>
+<footer class="product-footer">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Приложение и поддержка">
+    <a href="./download.html">Скачать</a><a href="./changes.html">Обновления</a>
+    <a href="./premium.html">Premium</a><a href="./models.html">Модели</a>
+    <a href="./help.html">Поддержка</a><a href="./privacy.html">Конфиденциальность</a>
+    <a href="./terms.html">Условия</a>
+  </nav>
+</footer>
 </body></html>

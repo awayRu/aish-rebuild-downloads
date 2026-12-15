@@ -8,9 +8,9 @@ function show(filter) {
     option.setAttribute('aria-pressed', String(option.dataset.filter === filter))
   }
   for (const row of rows) {
-    row.hidden = filter !== 'all' && filter !== 'paid' && ![row.dataset.plan, row.dataset.type].includes(filter)
+    row.hidden = filter !== 'all' && ![row.dataset.plan, row.dataset.type].includes(filter)
   }
-  counter.textContent = filter === 'paid' ? 'Premium включает все модели' :
+  counter.textContent = filter === 'paid' ? 'Только в Premium · ' + rows.filter(row => !row.hidden).length + '. Бесплатные модели тоже остаются доступны.' :
     'Доступно моделей · ' + rows.filter(row => !row.hidden).length
 }
 for (const option of options) {

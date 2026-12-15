@@ -9,10 +9,20 @@
   <meta property="og:description" content="Выберите модель для быстрых ответов, анализа документов или создания изображений. Сравните доступные модели и дневные лимиты Free и Premium.">
   <meta property="og:image" content="https://aishr.cc/brand-1000.webp">
   <meta property="og:url" content="https://aishr.cc/models.html">
-<link rel="icon" type="image/webp" href="./brand-64.webp"><link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3"><link rel="stylesheet" href="./models.css?v=32"><script src="./models.js?v=31" defer></script></head>
-<body><main>
-<header><a class="brand" href="./"><img src="./brand-128.webp" width="36" height="36" alt="">Aish</a>
-<nav aria-label="Навигация"><a href="./download.html">Скачать</a><a href="./premium.html">Тарифы</a><a href="./help.html">Помощь</a></nav></header>
+<link rel="icon" type="image/webp" href="./brand-64.webp"><link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3"><link rel="stylesheet" href="./models.css?v=32"><script src="./models.js?v=35" defer></script>  <link rel="stylesheet" href="./product.css?v=35">
+  <script defer src="./product.js?v=35"></script>
+</head>
+<body class="lightweight page-models">
+<a href="#main" class="skip">К содержанию</a>
+<header class="product-header"><div class="topbar">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Разделы сайта"><a href="./#features">Возможности</a><a href="./models.html" aria-current="page">Модели</a><a href="./download.html">Скачать</a><a href="./help.html">Поддержка</a></nav>
+  <div class="account-links">
+    <button type="button" class="find-open" hidden aria-label="Поиск по сайту" aria-haspopup="dialog" title="Поиск по сайту (Ctrl+K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg><kbd>Ctrl K</kbd></button>
+    <a class="login" href="https://app.aishr.cc/account">Войти</a>
+  </div>
+</div></header>
+<main id="main">
 <div class="intro"><h1>Модели Aish</h1>
 <p>В приложении откройте «Профиль» → «Модели Aish». Выберите чат или изображения. Для серверных моделей личный ключ не нужен.</p>
 <div class="links"><a class="primary" href="https://app.aishr.cc/account/workspace">Открыть веб-чат</a><a href="https://app.aishr.cc/account?next=images">Создать изображение</a></div></div>
@@ -23,7 +33,7 @@
 <button type="button" aria-pressed="false" data-filter="chat">Чат</button>
 <button type="button" aria-pressed="false" data-filter="image">Изображения</button>
 <button type="button" aria-pressed="false" data-filter="free">Free</button>
-<button type="button" aria-pressed="false" data-filter="paid">Premium</button>
+<button type="button" aria-pressed="false" data-filter="paid" title="Показать модели только для Premium">Premium</button>
 </div>
 <p class="meter" aria-live="polite"></p>
 <div class="plans model-list"><article class="plan" data-type="chat" data-plan="free">
@@ -65,4 +75,14 @@
 <details><summary>Чем анализ фото отличается от генерации?</summary><p>GPT Image создаёт новую картинку по описанию. Чтобы задать вопрос по снимку, прикрепите его в чате и выберите модель с поддержкой фото. Если подходящей модели в списке нет, проверьте «Подключения». Для снимка с камеры или экрана откройте визуального помощника и подтвердите отправку одного кадра.</p></details>
 <details><summary>Premium уже оплачен, но модели закрыты</summary>
 <p>Убедитесь, что вошли с той же почтой. Откройте «Профиль» → «Управление подпиской» и нажмите «Обновить статус подписки». Повторная оплата не нужна. Если доступ не появился, <a href="https://app.aishr.cc/account/support">напишите в поддержку</a>.</p></details>
-</section></main><footer class="site-legal-footer"><a href="./">Главная</a><a href="./download.html">Скачать</a><a href="./premium.html">Premium</a><a href="./privacy.html">Конфиденциальность</a></footer></body></html>
+</section></main>
+<footer class="product-footer">
+  <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
+  <nav aria-label="Приложение и поддержка">
+    <a href="./download.html">Скачать</a><a href="./changes.html">Обновления</a>
+    <a href="./premium.html">Premium</a><a href="./models.html">Модели</a>
+    <a href="./help.html">Поддержка</a><a href="./privacy.html">Конфиденциальность</a>
+    <a href="./terms.html">Условия</a>
+  </nav>
+</footer>
+</body></html>
