@@ -1,0 +1,71 @@
+.transfer-links {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+  gap:4px 12px; margin:6px auto 0;
+}
+.transfer-links .copy-link { margin:0 }
+#show-qr {
+  display:inline-flex; align-items:center; gap:7px; color:var(--lavender);
+  background:none; padding:8px; border:0; font:inherit; font-size:14px; cursor:pointer;
+}
+#show-qr:hover { color:white }
+#show-qr svg { width:17px; height:17px }
+#show-qr[hidden],#choose-installer[hidden] { display:none }
+#send-to-phone {
+  position:fixed; margin:auto; text-align:center; width:min(92vw,400px); min-width:0;
+  overflow:auto; max-height:94dvh; padding:30px 24px; border-color:#6053a1;
+  box-shadow:0 27px 90px #070621af; background:#141532;
+}
+#dismiss-qr {
+  position:absolute; right:12px; top:12px; display:grid; place-items:center;
+  cursor:pointer; padding:0; width:36px; height:36px; border-radius:10px;
+  color:#e7e5ff; background:transparent; border:1px solid #47456b;
+}
+#dismiss-qr:hover { background:#312558 }
+#dismiss-qr svg { width:18px; height:18px }
+#send-to-phone h2 { font-size:23px; margin:0 21px 12px; line-height:1.26 }
+#send-to-phone p { font-size:15px; line-height:1.54; color:#d5d3f0 }
+#send-to-phone img { display:block; margin:18px auto; max-width:100%; height:auto; border-radius:12px }
+#send-to-phone a { font-size:14px; color:#c7bcff; text-underline-offset:4px }
+.page-download .links { flex-wrap:wrap; gap:12px 0 }
+.file-check {
+  max-width:min(91%,950px); padding:22px 24px; margin:20px auto 0;
+  text-align:left; scroll-margin-top:114px; border-radius:17px;
+  border:1px solid #474469; background:rgba(22,25,55,.65);
+}
+.file-check:target { border-color:#8e74ee }
+.checker-main {
+  display:grid; gap:18px; align-items:center; grid-template-columns:42px minmax(0,1fr) auto;
+}
+.checker-icon {
+  border-radius:11px; display:grid; place-items:center; width:42px; height:42px;
+  color:#b9a3ff; border:1px solid #574c93; background:#2b245a;
+}
+.checker-icon svg { width:25px;height:25px }
+.file-check h2 { font-size:20px; letter-spacing:-.02em; line-height:1.3; margin:0 0 5px }
+.file-check p { font-size:15px; line-height:1.55; color:#cecae6; margin:0 }
+#choose-installer { margin:0; padding:10px 24px; min-height:44px; font-size:15px; cursor:pointer }
+#file-result:empty { display:none }
+#file-result:not(:empty) { padding:16px 0 0; margin-top:17px; border-top:1px solid #45415f }
+.file-check[data-state="ok"] #file-result { color:#b6eddd }
+.file-check[data-state="ok"] .checker-icon { color:#a3ecda; background:#133436; border-color:#43737e }
+.file-check[data-state="notice"] #file-result { color:#ffdaa5 }
+@media(prefers-reduced-motion:no-preference) {
+  #show-qr,#dismiss-qr,.checker-icon { transition:background .16s ease,color .16s ease }
+  #send-to-phone[open] { animation:qr-enter .18s ease-out }
+  @keyframes qr-enter { from { opacity:0; transform:translateY(7px) scale(.99) } }
+  .file-check[data-state="pending"] .checker-icon { animation:mark-fade 1.15s ease-in-out infinite alternate }
+  @keyframes mark-fade { to { opacity:.58; transform:scale(.94) } }
+}
+@media(max-width:740px) {
+  .transfer-links { margin:0; grid-column:2 }
+  #show-qr { display:none }
+  .page-download .links { gap:8px 14px; margin-inline:auto; max-width:420px }
+  .page-download .links a { padding-inline:0; border:0; font-size:14px; min-height:36px }
+  .file-check { padding:18px; margin-top:10px }
+  .checker-main { grid-template-columns:32px minmax(0,1fr); gap:12px; align-items:start }
+  .checker-icon { width:32px; height:32px; border-radius:9px }
+  .checker-icon svg { width:20px; height:20px }
+  .file-check h2 { font-size:18px; line-height:32px }
+  .file-check p { font-size:14px }
+  #choose-installer { grid-column:1/-1; width:100%; margin-top:3px }
+}

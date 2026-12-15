@@ -76,6 +76,11 @@ def check(folder):
             for url in re.findall(r"url\((.*?)\)", stylesheet.read_text("utf-8")):
                 register(stylesheet.name, url.strip(" '\""))
     manifest = json.loads((DOCS / "release.json").read_text("utf-8"))
+    worker = DOCS / "verify.worker.js"
+    if "docs/verify.worker.js" not in tracked or not worker.is_file():
+        raise ValueError("Missing local file verification worker")
+    if "./verify.worker.js" not in (DOCS / "download.js").read_text("utf8"):
+        raise ValueError("Missing worker link in download page script")
     installers = {}
     for platform in ("windows", "android"):
         artifact = manifest[platform]["artifact"]
