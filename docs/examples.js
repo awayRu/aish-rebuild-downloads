@@ -146,13 +146,7 @@
           status.textContent = "Поле очищено. Последнее действие можно отменить.";
           break;
         case "save": {
-          const link = document.createElement("a");
-          link.href = URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));
-          link.download = "Aish.txt";
-          document.body.append(link);
-          link.click();
-          link.remove();
-          setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+          saveText(text,"Aish.txt","text/plain");
           status.textContent = "Файл Aish.txt подготовлен.";
           break;
         }
@@ -160,11 +154,144 @@
     });
   }
 
-  const choices = [...section.querySelectorAll("[aria-controls]")];
+  // A text source remains editable and is the only copy of task state.
+  // Keep the original line indexes, so duplicate tasks can be checked independently.
+  function checklist(form) {
+    const field = form.elements.lines;
+    const items = form.querySelector(".list-items");
+    const meter = form.querySelector("progress");
+    const count = form.querySelector("output");
+    const action = name => form.querySelector('[data-list="' + name + '"]');
+    const status = form.querySelector("[role=status]");
+    const undo = [];
+    let list = [];
+    function render() {
+      const parsed = [];
+      const tooLong = field.value.length > 50000;
+      if (!tooLong) {
+        const lines = field.value.split("\n");
+        for (let i=0; i<lines.length && parsed.length<=100; i++) {
+          const content = lines[i].trim().replace(/^(?:[-*+•]|\d{1,4}[.)])\s+/u,"");
+          const marker = content.match(/^\[([ xх✓])\](?:\s+|$)/iu);
+          const title = marker ? content.slice(marker[0].length).trim() : content;
+          if (title) parsed.push({line:i, title, checked:Boolean(marker && marker[1] !== " ")});
+        }
+      }
+      const invalid = tooLong || parsed.length>100;
+      list = invalid ? [] : parsed;
+      const done = list.filter(item=>item.checked).length;
+      const message = tooLong ? "Сократите текст до 50 000 знаков." : invalid ?
+        "Выберите до 100 задач. Текст в поле сохранён." : list.length ?
+        "Готово " + done + " из " + list.length : "Добавьте первую задачу";
+      count.textContent = message;
+      field.setAttribute("aria-invalid",String(invalid));
+      meter.hidden = !list.length;
+      meter.max = list.length || 1;
+      meter.value = done;
+      meter.setAttribute("aria-valuetext",message);
+      action("remaining").disabled = !done;
+      action("undo").disabled = !undo.length;
+      action("clear").disabled = !field.value;
+      action("copy").disabled = action("save").disabled = !list.length;
+      const nodes = list.map(({title,checked,line}) => {
+        const label=document.createElement("label");
+        const box=document.createElement("input");
+        box.type="checkbox";
+        box.dataset.line=String(line);
+        box.checked=checked;
+        const text=document.createElement("span");
+        text.textContent=title;
+        label.append(box,text);
+        return label;
+      });
+      const offset=items.scrollTop;
+      items.replaceChildren(...nodes);
+      items.scrollTop=offset;
+    }
+    const markdown = keep => list.filter(keep).map(item =>
+      (item.checked ? "- [x] " : "- [ ] ") + item.title).join("\n");
+    function replace(value) {
+      if (field.value === value) return;
+      undo.push(field.value);
+      if (undo.length>24) undo.shift();
+      const offset=field.scrollTop;
+      field.value=value;
+      field.scrollTop=offset;
+      status.textContent="";
+      render();
+    }
+    field.addEventListener("input",()=>{
+      undo.length=0;
+      status.textContent="";
+      render();
+    });
+    items.addEventListener("change",event=>{
+      const box=event.target;
+      const line=Number(box.dataset.line);
+      const item=list.find(t=>t.line===line);
+      if (!item) return;
+      const rows=field.value.split("\n");
+      rows[line]=(box.checked ? "- [x] " : "- [ ] ")+item.title;
+      replace(rows.join("\n"));
+      items.querySelector('[data-line="'+line+'"]')?.focus({preventScroll:true});
+    });
+    form.addEventListener("click",async event=>{
+      const btn=event.target.closest("[data-list]");
+      if (!btn || btn.disabled) return;
+      const text=markdown(()=>true);
+      switch(btn.dataset.list) {
+        case "save":
+          saveText(text+"\n","Aish.md","text/markdown");
+          status.textContent="Список подготовлен для скачивания.";
+          break;
+        case "copy":
+          try {
+            await navigator.clipboard.writeText(text);
+            status.textContent="Список скопирован.";
+          } catch {
+            replace(text);
+            field.focus();
+            field.select();
+            status.textContent="Список выделен. Выберите «Копировать» в меню устройства.";
+          }
+          break;
+        case "remaining":
+          replace(markdown(row=>!row.checked));
+          status.textContent="Готовые задачи убраны. Действие можно отменить.";
+          break;
+        case "clear":
+          replace("");
+          field.focus();
+          status.textContent="Список очищен. Действие можно отменить.";
+          break;
+        case "undo":
+          if (undo.length) {
+            field.value=undo.pop();
+            render();
+            status.textContent="Изменение отменено.";
+          }
+      }
+    });
+    render();
+  }
+
+  function saveText(text,name,mime) {
+    const link=document.createElement("a");
+    const url=URL.createObjectURL(new Blob([text],{type:mime+";charset=utf-8"}));
+    link.href=url;
+    link.download=name;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),5000);
+  }
+
+  const choices = [...section.querySelectorAll(".ex-choices [aria-controls]")];
   for (const choice of choices) {
     const form = document.getElementById(choice.getAttribute("aria-controls"));
     const update = {"sales-demo": profit, "compare-demo": compare, "writing-demo": writing}[form.id];
-    const render = () => update(form, form.querySelector("output"));
+    const render = () => update?.(form, form.querySelector("output"));
+    if (form.id === "checklist-demo") checklist(form);
     if (form.id === "writing-demo") editor(form, render);
     if (form.id === "compare-demo") {
       form.querySelector("[data-swap]").addEventListener("click", () => {

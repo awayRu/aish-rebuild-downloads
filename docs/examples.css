@@ -21,3 +21,41 @@
 .ex-foot a{color:var(--ui-accent)}
 @media(max-width:780px){.ex-layout{grid-template-columns:1fr}.ex-choices{flex-direction:row}.ex-choices button{flex:1;padding:9px;font-size:14px}}
 @media(max-width:540px){.ex-inputs{grid-auto-flow:row}.ex-choices button{flex-direction:column;justify-content:center;text-align:center}.ex-form input{padding:10px}}
+
+/* Text and live checklist stay side by side where both panels fit. */
+.examples .list-work { display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:start; min-width:0 }
+.examples .list-preview { display:grid; min-width:0; gap:10px }
+.examples .list-preview output { font-size:17px; min-height:0; font-weight:570 }
+.examples .list-preview progress { width:100%; height:7px; appearance:none; border:0; background:#282956; color:#aa8dfd; border-radius:20px; overflow:hidden }
+.examples progress::-webkit-progress-bar { background:#282956 }
+.examples progress::-webkit-progress-value { background:#aa8dfd; border-radius:14px; transition:width .18s ease-out }
+.examples progress::-moz-progress-bar {background:#aa8dfd;border-radius:14px}
+.examples .list-items {max-height:250px; overflow:auto; scrollbar-width:thin; padding:2px; min-width:0}
+.examples .list-items label {cursor:pointer; display:flex; flex-direction:row; align-items:flex-start; min-height:42px; gap:12px; padding:9px 5px; line-height:1.55; border-bottom:1px solid var(--ui-border);color:var(--ui-text)}
+.examples .list-items label:hover {background:#181b3e}
+.examples .list-items label:focus-within { outline:2px solid #b8a1fa; outline-offset:-2px; border-radius:6px }
+.examples .list-items input { width:18px;height:18px;flex-shrink:0;margin:3px 0 0; cursor:pointer; padding:0; accent-color:#bba3ff }
+.examples .list-items span { overflow-wrap:anywhere; min-width:0 }
+.examples .list-items input:checked + span { text-decoration:line-through;color:var(--ui-muted) }
+.examples .list-work textarea { min-height:142px; height:auto }
+.examples .list-work label { min-width:0 }
+.examples .list-work small {font-size:13px;line-height:1.4}
+.examples input[type=checkbox] { accent-color:#bf9cff }
+.examples .ex-form>small { min-height:1.6em }
+.examples .edit-actions button:disabled {opacity:.55;cursor:default}
+@media (max-width:970px) {
+  .examples .list-work {grid-template-columns:minmax(0,1fr);gap:14px}
+  .examples .list-work textarea {height:155px}
+}
+@media (max-width:780px) {
+  .examples .ex-choices {display:grid;grid-template-columns:1fr 1fr}
+  .examples .ex-choices button {display:flex;flex-direction:row;justify-content:flex-start;gap:8px;min-height:44px;text-align:left}
+}
+@media (max-width:420px) {
+  .examples .ex-choices button {padding:8px 5px;font-size:13px;gap:6px}
+  .examples .ex-choices svg {width:17px;height:17px}
+}
+
+.example-help { display:inline-flex; min-height:40px; align-items:center; font-size:14px; color:#d5c7ff;
+  text-decoration:underline; text-decoration-color:#9388cd; text-underline-offset:4px }
+.example-help:hover { color:white }

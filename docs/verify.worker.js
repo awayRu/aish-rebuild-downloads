@@ -28,17 +28,27 @@ async function trusted(platform, record) {
   return crypto.subtle.verify("RSASSA-PKCS1-v1_5", key, bytes(signing.signature), payload);
 }
 self.onmessage = async ({ data }) => {
-  const { file, record, platform, expectedUrl } = data;
+  const { file, record, previous, platform, expectedUrl } = data;
   let validated = false;
   try {
     if (!await trusted(platform, record)) return self.postMessage("unverified");
     if (record.artifact.url !== expectedUrl) return self.postMessage("outdated");
     const {size, sha256} = record.artifact;
-    if (size !== file.size) return self.postMessage("different-size");
     if (size > limit || size <= 0) return self.postMessage("oversize");
     validated = true;
+    // A previous installer is only recognised by its full hash and its own
+    // approved release signature. Size, extension and filename cannot prove it.
+    const prior = previous?.[platform];
+    const candidate = previous?.schema === 1 && prior?.version === "0.3.35"
+      && prior.version !== record.version && file.size === prior.artifact?.size
+      && file.size > 0 && file.size <= limit;
+    if (file.size !== size && !candidate) return self.postMessage("different-size");
     const hash = await digest(await file.arrayBuffer());
-    self.postMessage(hash === sha256 ? "match" : "different");
+    if (file.size === size && hash === sha256) return self.postMessage("match");
+    if (candidate && hash === prior.artifact.sha256 && await trusted(platform, prior)) {
+      return self.postMessage("previous");
+    }
+    self.postMessage(file.size === size ? "different" : "different-size");
   } catch {
     self.postMessage(validated ? "unreadable" : "unverified");
   }

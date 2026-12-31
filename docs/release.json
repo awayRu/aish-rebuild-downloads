@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "windows": {
-    "version": "0.3.35",
+    "version": "0.3.36",
     "changes": [
-      "Поиск в истории находит нужную фразу и открывает сообщение в чате.",
-      "Черновик с главной сохраняется отдельно. Из сообщения можно создать задачу в проекте.",
-      "Планировщик показывает сроки и просроченные задачи. В широком окне рядом со списком есть календарь.",
-      "Обновили карточки, анимации и оформление ответов."
+      "Ищите фразы прямо в диалоге и переходите к нужной реплике.",
+      "Соберите задачи из списка или заметки. Перед сохранением можно исключить повторы.",
+      "В медиатеке появились поиск, фильтры и перенос изображения в новый чат.",
+      "Обновили главную, проекты и профиль. В профиле видно, сколько запросов ещё доступно."
     ],
     "channel": "direct",
     "arches": [
@@ -14,23 +14,23 @@
     ],
     "min_os": "Windows 10",
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.35/Aish-Rebuild-Windows-x64.exe",
-      "sha256": "569cf3ff68ef6de51937cc9ffa2869a7f2de7f6a11f18d75d6869e21816397cd",
-      "size": 122233648
+      "url": "https://aishr.cc/downloads/v0.3.36/Aish-Rebuild-Windows-x64.exe",
+      "sha256": "30a3399b7367a44aa81a23e763169416a34f52dfa18167015b5206742cb2355d",
+      "size": 122295709
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "FcYqVOcGFGn22EsnyWH6d93Hc6B6sm8LeLW2PainUF/1t9hrYKAXx1Iil2tyBUGC9H/UaVNg1Gcenri707QzlZzlTw52JQ6ZGYIysj16Yu5zLq9kpLepYxbfGmefTXzJcph6X2hv+cBDR6cRqmzbkOPudlAXv2J3m2oRvWYDc8WQZn6ezc2DOvzRmBHknQbA0pEoIeJxAZUUu5LdLuKnSSXEtr7SLpdN9ulWf0dUW9u4XWyYMG8QsyHdPqbWvWC8Y1Cq2B8KipceH42h50PG7RwELkmtDCnbZtal8Mll7gXTHx9ERzuOUQVrcIBDiABlNQD8D1bdyEtZKp6mZUxPhlrRFIAUKuAKScwneKvM85P2uw1gaH++30P3ASNY2bIn1pcn+IkIAYFR/01mYD3ysNhBWpRjt6lcSyifnT5fb6OucR4nePvrCVYLUSvQiGPu9ThxlKJbn4qkjRmVv5bu8PkzfeM/cp1bkQv0FbCwjDPv/GTddY3CpKQk77vq7eus"
+      "signature": "pKbAj9bN3B2PUu/viiy+Iv2AW0uVs54WXFD+Et6Qj5zjqMS9qyw0FcvymT5FceJQPgSmuIjMuEaCY3XMWfWWHkY2JvnT+itS0jMdEHYV1Lxf+Bbal5PvmD48JpMooTmJmF4TU9BzVQxx1M3cnv/e6HY3lV8B7JPWpSvMXsY7HwWWWRM0GOaLZAp7fitwUWt822RIcQOdbQ81SvlGJxumg2ryqgHLkNB/84qhdEEb98w9zgKENAqUewCgaHCKd+Zkg5mJixHrS+E8ZGH/ToMzGc54CsqiDVeEW7kc5CDv9q6tMGglr4RjMp2taXGgRlzPi/VHKP7gyvCDRyGlDwsUFm4ZpaOkVE2SBvUOO54yBIerJIYDAEbHZB2+ArFADbX+JNGrGiuEs0gqLsHBPS9k7d6KgYGvD+/5CExbksRUzm5Kbkc4LriWQl1ba0480RmDRsiyG9FX1r0mjT8Xqq2Cz8OjvX6WxOz5XJQzKJO6iYSefeyxlHI/cpoGPA31fMuH"
     }
   },
   "android": {
-    "version": "0.3.35",
+    "version": "0.3.36",
     "changes": [
-      "Поиск в истории находит нужную фразу и открывает сообщение в чате.",
-      "Черновик с главной сохраняется отдельно. Из сообщения можно создать задачу в проекте.",
-      "Планировщик показывает сроки и просроченные задачи. В широком окне рядом со списком есть календарь.",
-      "Обновили карточки, анимации и оформление ответов."
+      "Ищите фразы прямо в диалоге и переходите к нужной реплике.",
+      "Соберите задачи из списка или заметки. Перед сохранением можно исключить повторы.",
+      "В медиатеке появились поиск, фильтры и перенос изображения в новый чат.",
+      "Обновили главную, проекты и профиль. В профиле видно, сколько запросов ещё доступно."
     ],
     "channel": "direct",
     "abis": [
@@ -39,16 +39,16 @@
       "x86_64"
     ],
     "min_sdk": 30,
-    "version_code": 37,
+    "version_code": 38,
     "artifact": {
-      "url": "https://aishr.cc/downloads/v0.3.35/Aish-Rebuild-Android.apk",
-      "sha256": "b70fcf7ca2fe37a6c214b0c4505761c8f19efe057b8b516c65959e4146d676b0",
-      "size": 127280075
+      "url": "https://aishr.cc/downloads/v0.3.36/Aish-Rebuild-Android.apk",
+      "sha256": "e5db30158c0f64542b886bdc2172d0baa6789e872953e1be054839f8f45adee7",
+      "size": 127304651
     },
     "signing": {
       "algorithm": "RS256",
       "public_key": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAs0gXMUC0whzQQDF7I/ax9W1/Z/mVwoB71WJPfzot4OLyKxs8RfmxJ0Ob4j7lRVUORkx/dSHbQtapw7fZpkZU0HQkl4fadCAG38AoHLBn87y5h1dHMgqXTXuvnxjrgCXBwetZMjz/hgX4Cu+BB/fWwS82y4/U2oDrM36FoFDKMOVtoZwCwpxU6yitfsg80M9JafwoVlfL3lRaVXKLaFUN2ea/KdtOEh6BTWrZbrN4sLUZrqZsY625oPUjy0oIAnbh2vfc44vJmu2uHc0NQER/17wfbV8egakFJAF7J9gHrcRc9MMuYlC1Jg2I5LCseZ2DtfHXIFvY3N8L0XMVSgvMp8NthBvqsOG++9Qhee1C9sIYZiINyoxJNiMFuzNt/vxhgyQMLEfoS3ye2jGOgFelT91YLGmwM7k/1dzTr8UAn+b5H1MI21dWXZN4lDNKpX2sOF++93Sqw210jZoNTGmrJVyaEFSZkwgOkrRMMJ7Ij28I/XewKLy02NiOM5iB/mcXAgMBAAE=",
-      "signature": "brQV0+4sm3JcIyjt64wJUlfdYjb3eX8QpafXVn67ttYq0u8OBG56oepXyVrweDP0PNDi9FuvEiwl7BfAiJB5qboYM62AqAvJdRtiM6zlskGIczvS8L9uzQ5GLFmy37pQu3SldgWRTqG7Yio6rbNxDpY9aHAd7gBHtP8otAhD2NfrUs/O3wq1K4K3YgiGcaz+c7TEpPkBAVdeDynNa7sXB71mKElH4szQmcEjMaTJz9lh39SLn6GMvTgjLNF7JemDazSqRVGGfBzfWXrComdLJ4lz3fA4vy657iPO5w6+R/bQIUOmsVZuhwgxPEUhoUp1XDfXPrZYJ3ejc/NgihBRKVFTALSMNfTCQjpkGk0xEZ/FPtUo6YJEVlvQ2UWssfHcKFiA8Jgyl4BvAKUurS1FPcFfajwhnZt80UZ1xkP9jXz76FVKJ69CshA1NF7n/bpou/BxE4oB06ekx95dYgm5ioTNTcBA+aprdQNv78sZtIq8p8GU353LKGDa4DVsDPTZ"
+      "signature": "LUkEFZk92wMuqe/x5DkOvmaEXzZgRmuVUpqwaxKyiPV1lbey8ZUjJCxNu7e/PSkRcly0ilUS1OWzbHElnSl3SlUQAQ5wyspstqywuKTP9889xi/EsDaamCquzxpA+JoUNivUVqP5Nlu5/1GTRFaiPnjqC8cWJ+kZVEwKLimEn06+2SgXSUuY64D6HOnsQ9Tr2ljffyV52UsRb1gHfWwEf+qRq0vPGZmDpHahxlHyh+tpUAu0GPCOArJrodwduXDyZOzCxWcJnzi6UiDd67e1Qx1sQ3rXXcNxOiDgg5MQCerZE78MqAp2/J2dB7u0Th6tMGAiMU8DdCx4pjCNak2tmQTa73UEPyFFi4AttJojZ5bvD7W47CCoAXxZgrNHI22xwZv11X6pHOYL4Mzs+dBCGlL+NY0vAEFlCmDApTsFdY2nWslWSp+bSqlql06RYy3iuw4H8QYEOaUXMt3ONRUmpJWunIe/aaLyWaNS5RbXQp07MRQCojYNIKAC4QZKdqzN"
     }
   }
 }

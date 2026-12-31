@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="250" viewBox="0 0 1600 250" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="t" gradientUnits="userSpaceOnUse" x1="0" x2="1600">
+   <stop stop-color="#795cf7"/><stop offset=".14" stop-color="#ae70ff"/><stop offset=".32" stop-color="#689cff"/><stop offset=".47" stop-color="#5ca5ff"/><stop offset=".65" stop-color="#8856ff"/><stop offset=".79" stop-color="#bb76ff"/><stop offset="1" stop-color="#4ca8ff"/>
+  </linearGradient>
+  <linearGradient id="h" gradientUnits="userSpaceOnUse" x1="0" x2="1600">
+   <stop stop-color="#bc9fff" stop-opacity=".35"/><stop offset=".14" stop-color="#fcddff"/>
+   <stop offset=".23" stop-color="#ba93ff" stop-opacity=".12"/><stop offset=".34" stop-color="#bdffff"/>
+   <stop offset=".46" stop-color="#9aa7ff" stop-opacity=".22"/><stop offset=".7" stop-color="#cba2ff" stop-opacity=".25"/>
+   <stop offset=".82" stop-color="#ffc4ff"/><stop offset=".94" stop-color="#599cff" stop-opacity=".1"/><stop offset="1" stop-color="#91eaff"/>
+  </linearGradient>
+  <path id="a" d="M-50 120 C134 142 169 239 420 146 S699 103 888 126 S1130 243 1390 114 Q1563 23 1650 70"/>
+  <path id="b" d="M-50 146 C144 153 240 233 420 143 S681 91 888 138 S1192 189 1390 119 Q1532 74 1650 48"/>
+  <filter id="x" x="-4%" y="-100%" width="108%" height="300%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="17"/></filter>
+  <filter id="y" x="-4%" y="-50%" width="108%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+ </defs>
+ <g stroke="url(#t)">
+  <use href="#a" opacity=".34" stroke-width="31" filter="url(#x)"/>
+  <use href="#b" opacity=".35" stroke-width="19" filter="url(#x)"/>
+  <use href="#a" opacity=".76" stroke-width="7" filter="url(#y)"/>
+  <use href="#b" opacity=".47" stroke-width="5" filter="url(#y)"/>
+  <path opacity=".2" d="M-50 120 C134 142 169 239 420 146 S699 103 888 126 S1130 243 1390 114 Q1563 23 1650 70 C1444 68 1358 232 1030 149 S517 81 410 129 S132 166 -50 120Z" fill="url(#t)" stroke="none"/>
+  <use href="#a" stroke-width="2.2"/>
+  <use href="#b" opacity=".8" stroke-width="1.25"/>
+  <path opacity=".28" d="M-50 100 C174 276 265 204 420 138 S691 139 888 145 S1128 240 1390 98 Q1559 6 1650 88"/>
+ </g>
+ <use href="#a" stroke="url(#h)" stroke-width="1.55"/>
+ <use href="#b" stroke="url(#h)" opacity=".55"/>
+</svg>

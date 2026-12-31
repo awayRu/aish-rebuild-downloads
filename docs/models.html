@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'">
   <title>Модели Aish для чата и генерации изображений</title>
   <meta name="description" content="Выберите модель для быстрых ответов, анализа документов или создания изображений. Сравните доступные модели и дневные лимиты Free и Premium.">
   <link rel="canonical" href="https://aishr.cc/models.html">
@@ -9,8 +9,9 @@
   <meta property="og:description" content="Выберите модель для быстрых ответов, анализа документов или создания изображений. Сравните доступные модели и дневные лимиты Free и Premium.">
   <meta property="og:image" content="https://aishr.cc/brand-1000.webp">
   <meta property="og:url" content="https://aishr.cc/models.html">
-<link rel="icon" type="image/webp" href="./brand-64.webp"><link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3"><link rel="stylesheet" href="./models.css?v=32"><script src="./models.js?v=35" defer></script>  <link rel="stylesheet" href="./product.css?v=35.2">
-  <script defer src="./product.js?v=35.2"></script>
+<link rel="icon" type="image/webp" href="./brand-64.webp"><link rel="preload" href="./fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./interface-tokens.css?v=36.1"><link rel="stylesheet" href="./legal.css?v=3"><link rel="stylesheet" href="./models.css?v=36.1"><script src="./models.js?v=36.1" defer></script>  <link rel="stylesheet" href="./product.css?v=36.1">
+  <script defer src="./product.js?v=36.1"></script>
 </head>
 <body class="lightweight page-models">
 <a href="#main" class="skip">К содержанию</a>
@@ -24,10 +25,14 @@
 </div></header>
 <main id="main">
 <div class="intro"><h1>Модели Aish</h1>
-<p>В приложении откройте «Профиль» → «Модели Aish». Выберите чат или изображения. Для серверных моделей личный ключ не нужен.</p>
+<p>Выберите модель под задачу и попробуйте пример запроса. Для встроенных моделей нужен аккаунт Aish. Доступность зависит от тарифа и текущего лимита.</p>
 <div class="links"><a class="primary" href="https://app.aishr.cc/account/workspace">Открыть веб-чат</a><a href="https://app.aishr.cc/account?next=images">Создать изображение</a></div></div>
 <div class="catalog">
 <section aria-label="Каталог">
+<div class="model-query" hidden>
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
+ <input type="search" autocomplete="off" maxlength="96" aria-label="Поиск по названию или задаче" placeholder="Например, письмо или код">
+</div>
 <div class="picks" role="group" aria-label="Показать модели" hidden>
 <button type="button" aria-pressed="true" data-filter="all">Все</button>
 <button type="button" aria-pressed="false" data-filter="chat">Чат</button>
@@ -35,27 +40,62 @@
 <button type="button" aria-pressed="false" data-filter="free">Free</button>
 <button type="button" aria-pressed="false" data-filter="paid" title="Показать модели только для Premium">Premium</button>
 </div>
-<p class="meter" aria-live="polite"></p>
-<div class="plans model-list"><article class="plan" data-type="chat" data-plan="free">
+<p class="meter" role="status"></p><button class="reset-models" type="button" hidden>Сбросить поиск и фильтр</button>
+<div class="plans model-list"><article class="plan" data-type="chat" data-plan="free" data-terms="проверка корректор поправь опечатка орфография русский быстро">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 13.9 9l5.8 1.9-5.8 1.9L12 18.6l-1.9-5.8L4.3 10.9 10.1 9z"/><path d="M18.8 3.2 19.5 5l1.8.7-1.8.7-.7 1.8-.7-1.8L16.3 5.7 18.1 5z"/></svg></span><div><h2>Aish Лайт</h2><p>Быстрые вопросы, проверка короткого текста.</p></div><small>Все тарифы</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Исправь опечатки в тексте и коротко объясни каждое исправление. Сохрани мой тон.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="chat" data-plan="free">
+<article class="plan" data-type="chat" data-plan="free" data-terms="текст письмо план идеи быстро приглашение команда рассылка">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.8 5.8 13.4h5.4l-.6 7.8 7.6-11.2h-5.6z"/></svg></span><div><h2>Aish Экспресс</h2><p>Черновики писем, списки идей и планы.</p></div><small>Все тарифы</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Напиши команде короткое письмо о переносе встречи на четверг. Попроси подтвердить участие до среды.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="chat" data-plan="free">
+<article class="plan" data-type="chat" data-plan="free" data-terms="объяснить понять учеба сравнить таблица документ pdf конспект перевод">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2.2-3-3.6-4.1-5.8-4.1a4.1 4.1 0 1 0 0 8.2c2.2 0 3.6-1.1 5.8-4.1 2.2-3 3.6-4.1 5.8-4.1a4.1 4.1 0 1 1 0 8.2c-2.2 0-3.6-1.1-5.8-4.1Z"/></svg></span><div><h2>Aish Баланс</h2><p>Объяснения, сравнение идей и работа с текстом.</p></div><small>Все тарифы</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Сравни две версии текста. Составь таблицу изменений и отметь, где изменился смысл.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="image" data-plan="free">
+<article class="plan" data-type="image" data-plan="free" data-terms="изображение фото рисунок обложка иллюстрация арт картинка генерация">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="4.4" width="17.2" height="15.2" rx="3"/><circle cx="9" cy="10" r="1.7"/><path d="m4.4 17 4.8-4.6 3.5 3.2 2.8-2.4 4.2 3.8"/></svg></span><div><h2>GPT Image</h2><p>Иллюстрации по вашему описанию.</p></div><small>Все тарифы</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Нарисуй горизонтальную обложку для путеводителя. Утренний туман над Петербургом, акварель, мягкие синие тона. Оставь слева место для заголовка.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="chat" data-plan="paid">
+<article class="plan" data-type="chat" data-plan="paid" data-terms="код разработка python программа ошибка тест анализ программирование">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4.2a3 3 0 0 0-3 3 2.8 2.8 0 0 0-1.6 5 2.9 2.9 0 0 0 1.7 4.9 3 3 0 0 0 5.9.7V4.9a3 3 0 0 0-3-3z"/><path d="M14.5 4.2a3 3 0 0 1 3 3 2.8 2.8 0 0 1 1.6 5 2.9 2.9 0 0 1-1.7 4.9 3 3 0 0 1-5.9.7"/></svg></span><div><h2>Aish Глубина</h2><p>Сложные задачи и анализ кода.</p></div><small>Premium</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Проверь код на ошибки. Покажи, на каком входе каждая ошибка проявляется, и предложи минимальные исправления.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="chat" data-plan="paid">
+<article class="plan" data-type="chat" data-plan="paid" data-terms="pdf текст документы сводка конспект договор таблица анализ файл">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span><div><h2>Aish Фокус</h2><p>Разбор документов и точные ответы.</p></div><small>Premium</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Выдели из документа решения, сроки и ответственных. Если для какого-то пункта нет данных, оставь прочерк.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article>
-<article class="plan" data-type="chat" data-plan="paid">
+<article class="plan" data-type="chat" data-plan="paid" data-terms="саммари решение идеи мозговой штурм предложи пример подход стратегия">
  <span class="model-icon"><svg width="23" height="23" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.4 8.6 4.6L12 12.6 3.4 8z"/><path d="m3.4 12.4 8.6 4.6 8.6-4.6M3.4 16.6 12 21.2l8.6-4.6"/></svg></span><div><h2>Aish Спектр</h2><p>Несколько подходов к одной задаче.</p></div><small>Premium</small>
+
+ <details class="model-example">
+  <summary>Пример запроса</summary>
+  <div><p>Предложи три способа проверить спрос на приложение за неделю. Для каждого укажи затраты, риски и критерий успеха.</p><button type="button" hidden>Скопировать пример</button><span role="status"></span></div>
+ </details>
 </article></div>
 </section>
 <aside aria-label="Тарифы и подсказки">

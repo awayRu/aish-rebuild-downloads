@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 
   <title>Помощь Aish — установка, вход и поддержка</title>
   <meta name="description" content="Как установить Aish, войти в аккаунт, выбрать модель и проверить подписку. Ответы на частые вопросы и связь со службой поддержки.">
@@ -17,9 +17,10 @@
   <meta property="og:url" content="https://aishr.cc/help.html">
 
   <link rel="icon" type="image/webp" href="./brand-64.webp">
-  <link rel="stylesheet" href="./interface-tokens.css?v=28"><link rel="stylesheet" href="./legal.css?v=3">
-  <link rel="stylesheet" href="./product.css?v=35.2">
-  <script defer src="./product.js?v=35.2"></script>
+  <link rel="preload" href="./fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./interface-tokens.css?v=36.1"><link rel="stylesheet" href="./legal.css?v=3">
+  <link rel="stylesheet" href="./product.css?v=36.1">
+  <script defer src="./product.js?v=36.1"></script>
 </head>
 <body class="lightweight page-help">
 <a href="#main" class="skip">К содержанию</a>
@@ -64,6 +65,11 @@
       <p>Если размер верный, <a href="./download.html#check">проверьте файл в браузере</a>. Aish сравнит его с текущим выпуском прямо на устройстве. То же можно сделать с установщиком Windows.</p>
       <p>Для обновления устанавливайте APK поверх текущей версии. Удаление приложения может стереть локальную историю. Если ошибка повторится, сообщите поддержке модель устройства, версию системы и размер файла.</p>
     </details>
+    <details id="device" data-question="login" data-keys="перенос данных новый телефон устройство аккаунт вход личный кабинет ПК Windows почта тариф">
+      <summary>Как войти на другом устройстве?</summary>
+      <p>Если на новом устройстве ещё нет локального профиля, выберите «Регистрация». Введите тот же адрес почты, что и в личном кабинете. Придумайте пароль для устройства и подтвердите почту кодом. Aish найдёт ваш тариф и лимиты.</p>
+      <p>Файлы и чаты приложения хранятся на устройстве. Перед переходом сохраните их резервную копию. История веб-чата открывается в <a href="https://app.aishr.cc/account/workspace">личном кабинете</a>.</p>
+    </details>
     <details id="password" data-question="login" data-keys="пароль забыл авторизация доступ">
       <summary>Как восстановить пароль?</summary>
       <p>На устройстве, где сохранён профиль, выберите «Забыли пароль?». Укажите подтверждённую почту, введите код из письма и новый пароль. Для входа через Google выберите тот же аккаунт Google, которым пользовались при регистрации.</p>
@@ -74,17 +80,22 @@
     </details>
     <details id="history" data-question="chat" data-keys="история старые чаты диалоги переписка пропали найти архив избранное">
       <summary>Где найти предыдущие чаты?</summary>
-      <p>Откройте «История» рядом с недавними чатами. Выберите «Все», затем проверьте «Архив». Введите часть названия или фразу из сообщения.</p>
+      <p>Откройте «Чаты» или «История» под списком недавних диалогов. Выберите «Все», затем проверьте «Архив». Введите часть названия или фразу из сообщения.</p>
       <p>В <a href="https://app.aishr.cc/account/workspace">веб-чате</a> нажмите лупу или Ctrl + K. Поиск охватывает названия, вопросы и ответы. Кнопка «Показать ещё» открывает старые диалоги. Внутри чата нажмите «Скачать TXT», чтобы сохранить всю переписку без вложений.</p>
       <p>У разных профилей свои данные. Проверьте имя в профиле и устройство, на котором начался диалог. Локальная переписка может отсутствовать в веб-чате. Перед переустановкой сохраните важные диалоги через экспорт.</p>
     </details>
     <details id="models" data-question="chat" data-keys="модели выбор генерация картинок фото чат">
       <summary>Как сменить модель или создать изображение?</summary>
-      <p>В чате нажмите название модели вверху. Для работы с изображениями откройте «Инструменты» и выберите генерацию изображений. Условия доступа указаны в <a href="./models.html">каталоге моделей</a>.</p>
+      <p>В чате нажмите название модели сверху. В разделе «Все модели» можно искать по названию сервиса или задаче. Для генерации откройте «Профиль» → «Изображения». Здесь же в профиле видно, сколько токенов и изображений осталось сегодня. Условия доступа указаны в <a href="./models.html">каталоге моделей</a>.</p>
+    </details>
+    <details id="checklist" data-question="chat" data-keys="план задачи планировщик дела чек-лист чеклист список вставить импорт Markdown заметки">
+      <summary>Как перенести список с сайта в планировщик?</summary>
+      <p>Откройте <a href="./#checklist-demo">чек-лист</a> и нажмите «Копировать список». В приложении откройте «Планировщик» → «Из списка». Вставьте текст, выберите срок и проверьте, какие строки будут добавлены.</p>
+      <p>Каждая строка станет задачей. Отметка <code>[x]</code> сохранит выполненные дела. Если такая же задача на эту дату уже есть, приложение пропустит повтор.</p>
     </details>
     <details id="keyboard" data-question="chat" data-keys="клавиатура отправить клавиши сочетания горячие enter ctrl">
       <summary>Какие сочетания клавиш есть в Windows?</summary>
-      <p><kbd>Enter</kbd> отправляет сообщение, <kbd>Shift + Enter</kbd> переносит строку, <kbd>Ctrl + N</kbd> открывает новый чат. Для поиска по истории в чате нажмите <kbd>Ctrl + F</kbd>. Быстрые действия открываются через <kbd>Ctrl + P</kbd>.</p>
+      <p><kbd>Enter</kbd> отправляет сообщение, <kbd>Shift + Enter</kbd> переносит строку, <kbd>Ctrl + N</kbd> открывает новый чат. В открытом чате нажмите <kbd>Ctrl + F</kbd> для поиска по сообщениям. Перейти к следующему совпадению можно клавишей <kbd>F3</kbd>, к предыдущему — <kbd>Shift + F3</kbd>. Для поиска по всей истории используйте <kbd>Ctrl + Shift + F</kbd>, для меню команд — <kbd>Ctrl + P</kbd>. В заметках <kbd>Ctrl + F</kbd> открывает поиск, а <kbd>Ctrl + S</kbd> сохраняет изменения.</p>
     </details>
     <details id="files" data-question="chat" data-keys="файлы pdf ворд документы docx">
       <summary>Как открыть документ?</summary>

@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d23">
@@ -19,13 +19,14 @@
   <meta property="og:url" content="https://aishr.cc/download.html">
 
   <link rel="icon" type="image/webp" href="./brand-64.webp">
-  <link rel="stylesheet" href="./interface-tokens.css?v=28">
+  <link rel="preload" href="./fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./interface-tokens.css?v=36.1">
   <link rel="stylesheet" href="./site.css?v=32">
   <script defer src="./site.js?v=35.2"></script>
-  <link rel="stylesheet" href="./product.css?v=35.2">
-  <script defer src="./product.js?v=35.2"></script>
-  <link rel="stylesheet" href="./download.css?v=1">
-  <script defer src="./download.js?v=1"></script>
+  <link rel="stylesheet" href="./product.css?v=36.1">
+  <script defer src="./product.js?v=36.1"></script>
+  <link rel="stylesheet" href="./download.css?v=36.2">
+  <script defer src="./download.js?v=36.2"></script>
 </head>
 <body class="showcase page-download">
 <a href="#main" class="skip">К содержанию</a>
@@ -42,13 +43,13 @@
 <p>Выберите устройство</p><div class="platforms"><article class="platform" id="download-windows">
  <div class="pod windows" aria-hidden="true"><b><i></i><i></i><i></i><i></i></b></div>
  <h2>Для Windows</h2>
- <a class="btn primary" download href="./downloads/v0.3.35/Aish-Rebuild-Windows-x64.exe" aria-label="Скачать Aish для Windows, EXE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать EXE</a>
- <small>Windows 10/11 x64 · 122,2 МБ</small>
+ <a class="btn primary" download href="./downloads/v0.3.36/Aish-Rebuild-Windows-x64.exe" aria-label="Скачать Aish для Windows, EXE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать EXE</a>
+ <small>Windows 10/11 x64 · 122,3 МБ</small>
  <button class="copy-link" type="button" hidden aria-label="Копировать ссылку для Windows">Копировать ссылку</button>
  </article><article class="platform" id="download-android">
  <div class="pod android" aria-hidden="true"><b><i></i><i></i><i></i><i></i></b></div>
  <h2>Для Android</h2>
- <a class="btn primary" download href="./downloads/v0.3.35/Aish-Rebuild-Android.apk" aria-label="Скачать Aish для Android, APK"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK</a>
+ <a class="btn primary" download href="./downloads/v0.3.36/Aish-Rebuild-Android.apk" aria-label="Скачать Aish для Android, APK"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать APK</a>
  <small>Android 11 и новее · 127,3 МБ</small>
  <div class="transfer-links">
    <button class="copy-link" type="button" hidden aria-label="Копировать ссылку для Android">Копировать ссылку</button>
@@ -76,13 +77,17 @@
       </svg>
     </span>
     <div><h2 id="check-title">Проверить загрузку</h2>
-      <p>Сравните скачанный APK или EXE с последней версией Aish. Файл останется на вашем устройстве.</p>
+      <p>Выберите скачанный APK или EXE<span class="drop-tip"> или перетащите его сюда</span>. Проверка пройдёт на вашем устройстве.</p>
     </div>
     <input id="installer" type="file" accept=".apk,.exe" hidden aria-label="Установщик Aish">
     <button class="btn" type="button" id="choose-installer" hidden>Выбрать файл</button>
     <noscript>Для проверки файла нужен JavaScript.</noscript>
   </div>
   <p id="file-result" role="status" aria-live="polite"></p>
+  <div id="file-next" hidden>
+    <a id="version-link" href="#download">К актуальной сборке</a>
+    <a href="./help.html#android" id="trouble-link">Помощь с установкой</a>
+  </div>
 </section>
 <section class="wrap guide" id="guide"><h2>Как установить Aish</h2>
 <details open><summary>Windows</summary><p>Закройте Aish. Запустите скачанный EXE и пройдите установку. Откройте приложение через «Пуск».</p></details>
@@ -97,7 +102,7 @@
         </ol>
       </details>
 <p>Войдите с почтой своего профиля. Если вы впервые открыли Aish, создайте аккаунт и подтвердите почту.</p>
-<a href="./changes.html">Что изменилось в версии 0.3.35</a></section></main>
+<a href="./changes.html">Что изменилось в версии 0.3.36</a></section></main>
 <footer class="product-footer">
   <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
   <nav aria-label="Приложение и поддержка">

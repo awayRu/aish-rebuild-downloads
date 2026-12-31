@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="128" viewBox="0 0 270 128" fill="none">
+ <defs>
+  <linearGradient id="glass" x1="20%" x2="95%" y1="0%" y2="100%"><stop stop-color="#c79bff"/><stop offset=".48" stop-color="#792bb9"/><stop offset="1" stop-color="#181348"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="95%" y1="0" y2="100%"><stop stop-color="#fff"/><stop offset=".23" stop-color="#c79bff"/><stop offset=".65" stop-color="#792bb9"/><stop offset="1" stop-color="#eae6ff"/></linearGradient>
+  <linearGradient id="rim" x1="12%" x2="80%" y1="0%" y2="100%"><stop stop-color="#f8ffff" stop-opacity=".63"/><stop offset=".13" stop-color="#bdd7ff" stop-opacity=".06"/><stop offset=".64" stop-color="#241356" stop-opacity=".5"/><stop offset="1" stop-color="#c79bff" stop-opacity=".7"/></linearGradient>
+  <filter id="f" x="-60%" y="-70%" width="220%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+  <linearGradient id="sky" x1=".2" y1="0" x2=".3" y2=".64"><stop stop-color="#4f51c7"/><stop offset=".37" stop-color="#a764d8"/><stop offset=".73" stop-color="#f390b7"/><stop offset="1" stop-color="#ffa779"/></linearGradient>
+ <clipPath id="photo"><rect x="59" y="19" width="144" height="89" rx="9"/></clipPath>
+ </defs>
+ <ellipse cx="145" cy="93" rx="66" ry="15" fill="#792bb9" opacity=".49" filter="url(#f)"/>
+ <rect x="77" y="24" width="133" height="81" rx="9" stroke="url(#edge)" stroke-width="1.5" fill="url(#glass)" transform="rotate(6 158 89)"/>
+ <g clip-path="url(#photo)">
+  <rect x="59" y="19" width="144" height="89" fill="url(#sky)"/>
+  <circle cx="158" cy="50" r="13" fill="#ffd7ae"/>
+  <path d="m55 68 18-13 25 16 26-9 47 7 17-11 18 2v52H55Z" fill="#9d61c9"/>
+  <path d="m53 82 48-38 25 24 11-7 12 7 13-9 31 16 20-8v48H53Z" fill="#6a43b4"/>
+  <path d="m63 78 38-34-4 9 22 17-19-9 4 5-15-6-11 12 5-8Z" fill="#e390ec"/>
+  <path d="m50 86 43-14 40-30 20 24 11-7 18 13 6-4 20 12v30H50Z" fill="#4a358e"/>
+  <path d="m93 72 40-30 20 24 11-7 18 13-16-6-8 9-22-21 2 10-11-8-8 9 3-7Z" fill="#f3a5cc"/>
+  <path d="m54 83 21 5 38-11 18 5 22-4 9-9 47 14v34H54Z" fill="#252059"/>
+  <path d="M47 89c35-4 55 18 88 4s39-12 80-9v36H47Z" fill="#161947"/>
+ </g>
+ <rect x="59" y="19" width="144" height="89" rx="9" stroke="url(#edge)" stroke-width="1.6"/>
+</svg>

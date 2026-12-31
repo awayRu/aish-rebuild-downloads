@@ -71,3 +71,30 @@ details p { max-width:46rem; margin:0 0 1.5rem }
   header nav { gap:.52rem; font-size:.78rem }
   .links { grid-template-columns:1fr }
 }
+
+.model-query { display:flex; align-items:center; gap:11px; border:1px solid #444777; padding:0 15px; border-radius:12px; margin:0 0 15px; background:#141837;color:#b8c0eb }
+.model-query svg { width:21px;height:21px;flex-shrink:0 }
+.model-query input { padding:12px 0; min-width:0; width:100%; background:transparent; color:var(--ui-text); outline:0; border:0; font:inherit; font-size:16px }
+.model-query input::placeholder { color:#b0b4d4; opacity:1 }
+.model-query:focus-within { outline:2px solid #9873ef; outline-offset:2px }
+.catalog section { min-width:0 }
+.model-list article.plan { align-items:start }
+.model-list .model-example { grid-column:2 / -1; padding:0; margin:0; border:none; min-width:0; background:none }
+.model-list .model-example summary { width:fit-content; color:var(--ui-accent-hover); font-size:.88rem; font-weight:520; padding:.45rem 0; line-height:1.55 }
+.model-example summary:hover { color:white }
+.model-example>div { border-radius:10px; padding:14px 16px; background:#171b39; margin-bottom:5px }
+.model-list article.plan .model-example p { font-size:.94rem; line-height:1.6; margin:0 0 8px; color:#e4e6f8 }
+.model-example button,.reset-models { font:550 .88rem/1.35 var(--ui-font);color:#e5e0ff;border-radius:8px;border:1px solid #59558f; background:#282253; min-height:40px;padding:8px 13px;cursor:pointer }
+.model-example button:hover,.reset-models:hover { border-color:#997bec; color:#fff }
+.reset-models { background:none; margin-bottom:10px }
+.model-example span { display:inline-block; font-size:14px; margin:5px 10px; color:var(--ui-muted) }
+.model-list article.plan[data-type=image] .model-icon {color:#abd8ff;background:#152845;border-color:#406598}
+.model-list article.plan[data-plan=paid] .model-icon {color:#d5b9ff;background:#2c1d52;border-color:#674594}
+@media (max-width:640px) {
+  .model-list article.plan .model-example { grid-column:1 / -1 }
+  .model-list .model-example summary { margin-left:calc(38px + .7rem); min-height:38px; display:flex; align-items:center; gap:8px }
+  .model-list .model-example summary::before { content:""; width:7px; height:7px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(-45deg) }
+  .model-list .model-example[open] summary::before { transform:rotate(45deg) }
+  .model-example summary::-webkit-details-marker { display:none }
+  .model-list article.plan { padding:.9rem 0 .45rem }
+}

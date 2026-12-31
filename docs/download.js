@@ -18,9 +18,15 @@
   const choose = document.getElementById("choose-installer");
   const input = document.getElementById("installer");
   const status = document.getElementById("file-result");
+  const actions = document.getElementById("file-next");
+  const latest = document.getElementById("version-link");
+  const trouble = document.getElementById("trouble-link");
+  const sizeText = value => new Intl.NumberFormat("ru-RU").format(value);
   let active;
   function report(state, text) {
     check.dataset.state = state;
+    check.setAttribute("aria-busy", String(state === "pending"));
+    actions.hidden = true;
     status.textContent = text;
   }
   if (!globalThis.crypto?.subtle || !globalThis.Worker || !globalThis.File?.prototype.arrayBuffer) {
@@ -54,33 +60,46 @@
     }, 35000);
     try {
       // Only a fixed, public URL is fetched. No file name, size or content is sent.
-      const response = await fetch("./release.json", {
-        credentials:"omit", cache:"no-store", redirect:"error", signal:job.controller.signal
-      });
+      const options = {credentials:"omit", cache:"no-store", redirect:"error", signal:job.controller.signal};
+      // Always ask for the same two public records, independent of file contents.
+      const prior = fetch("./previous-release.json", options)
+        .then(r => r.ok ? r.json() : null).catch(() => null);
+      const response = await fetch("./release.json", options);
       if (!response.ok) throw new Error();
       const manifest = await response.json();
+      const previous = await Promise.race([prior, new Promise(resolve => setTimeout(resolve, 1500, null))]);
       if (active !== job) return;
       const record = manifest[platform];
       if (manifest.schema !== 1 || !record?.artifact) throw new Error();
       const system = platform === "android" ? "Android" : "Windows";
       report("pending","Сравниваю файл с выпуском для " + system + "…");
-      job.worker = new Worker("./verify.worker.js?v=1");
+      job.worker = new Worker("./verify.worker.js?v=36.2");
       job.worker.onerror = () => {
         if (active === job) finish("notice","Не удалось запустить проверку. Обновите страницу и попробуйте ещё раз.");
       };
       job.worker.onmessage = ({ data }) => {
         if (active !== job) return;
         const feedback = {
-          "different-size":"Размер отличается от текущего выпуска. Проверьте, завершилась ли загрузка. Возможно, у вас другая версия.",
+          "different-size":"Размер отличается от текущего выпуска. Размер в байтах — " + sizeText(file.size) +
+             ", ожидается " + sizeText(record.artifact.size) + ". " + (file.size < record.artifact.size
+                 ? "Возможно, загрузка прервалась или у вас другая версия." : "Проверьте версию установщика."),
           "different":"Размер совпал, но содержимое отличается. Скачайте актуальный файл заново с этой страницы.",
           "outdated":"На сайте сменился выпуск. Обновите страницу и повторите проверку.",
           "oversize":"Файл слишком большой для проверки в браузере.",
           "unreadable":"Браузер не смог прочитать файл. Выберите его заново."
         };
-        if (data === "match") finish("ok","Файл совпадает с опубликованной сборкой Aish " + record.version + " для " + system + ".");
+        if (data === "match") return finish("ok","Файл совпадает с опубликованной сборкой Aish " + record.version + " для " + system + ".");
+        if (data === "previous") finish("previous","Это предыдущий выпуск Aish " + previous[platform].version +
+          " для " + system + ". Файл целый. Чтобы обновиться, установите новую версию поверх текущей.");
         else finish("notice", feedback[data] || "Подпись сведений о выпуске не подтверждена. Проверка остановлена.");
+        if (["previous", "different-size", "different"].includes(data)) {
+          latest.href = "#download-" + platform;
+          latest.textContent = "К версии " + record.version + " для " + system;
+          trouble.href = "./help.html#" + platform;
+          actions.hidden = false;
+        }
       };
-      job.worker.postMessage({ file, record, platform, expectedUrl });
+      job.worker.postMessage({ file, record, previous, platform, expectedUrl });
     } catch {
       if (active === job) finish("notice","Не удалось получить сведения о выпуске. Проверьте сеть и повторите попытку.");
     }
@@ -88,5 +107,31 @@
   choose.hidden = false;
   choose.addEventListener("click", () => active ? finish("","Проверка отменена.") : input.click());
   input.addEventListener("change", () => verify(input.files[0]));
+  let depth = 0;
+  const hasFiles = e => Array.from(e.dataTransfer?.types || []).includes("Files");
+  check.addEventListener("dragenter", e => {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+    if (++depth === 1 && !active) check.classList.add("dragging");
+  });
+  check.addEventListener("dragover", e => {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = active ? "none" : "copy";
+  });
+  check.addEventListener("dragleave", () => {
+    depth = Math.max(0, depth - 1);
+    if (!depth) check.classList.remove("dragging");
+  });
+  check.addEventListener("drop", e => {
+    if (!hasFiles(e)) return;
+    e.preventDefault();
+    depth = 0;
+    check.classList.remove("dragging");
+    if (active) return;
+    const files = e.dataTransfer.files;
+    if (files.length === 1) verify(files[0]);
+    else finish("notice","Проверяйте по одному файлу за раз.");
+  });
   window.addEventListener("pagehide", () => finish());
 })();
