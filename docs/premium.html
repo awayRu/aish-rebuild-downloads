@@ -21,7 +21,9 @@
   <link rel="preload" href="./fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./interface-tokens.css?v=36.1"><link rel="stylesheet" href="./legal.css?v=3">
   <link rel="stylesheet" href="./product.css?v=36.1">
-  <script defer src="./product.js?v=36.1"></script>
+  <link rel="stylesheet" href="./premium.css?v=36.2">
+  <script defer src="./product.js?v=36.2"></script>
+  <script defer src="./premium.js?v=36.2"></script>
 </head>
 <body class="lightweight page-premium">
 <a href="#main" class="skip">К содержанию</a>
@@ -34,25 +36,70 @@
   </div>
 </div></header>
 <main id="main">
-    <h1>Aish Premium</h1>
-    <p>Работайте с моделями «Фокус», «Глубина» и «Спектр», сравнивайте ответы и проводите углублённые исследования. В Premium доступно 80&nbsp;000 токенов и 5 изображений в день.</p>
-    <div class="plans">
-      <section class="plan">
-        <h2>На 30 дней</h2>
-        <p><strong>50&nbsp;₽</strong></p><small>За 30 дней</small>
-      </section>
-      <section class="plan">
-        <h2>На 90 дней</h2>
-        <p><strong>120&nbsp;₽</strong></p><small>По 40 ₽ за 30 дней</small>
-      </section>
+  <div class="tariff-heading">
+    <h1>Free или Premium?</h1>
+    <a class="jump-estimate" href="#estimate" hidden>Подобрать тариф <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+  </div>
+  <div class="plans">
+    <section class="plan plan-free">
+      <h2><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z"/></svg>Free</h2>
+      <p>«Лайт», «Экспресс» и «Баланс» для чата. GPT Image для изображений.</p>
+      <dl>
+        <div><dt>Токенов в день</dt><dd data-tokens="12000">12 000</dd></div>
+        <div><dt>Изображений в день</dt><dd data-images="3">3</dd></div>
+      </dl>
+      <p class="price">Бесплатно</p>
+      <small>Доступно сразу после входа</small>
+    </section>
+    <section class="plan plan-premium">
+      <h2><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 4 3.5L12 4l5 6.5L21 7l-2 10H5ZM6 20h12"/></svg>Premium</h2>
+      <p>Всё из Free, а также «Глубина» и «Фокус» для анализа кода и документов.</p>
+      <dl>
+        <div><dt>Токенов в день</dt><dd data-tokens="80000">80 000</dd></div>
+        <div><dt>Изображений в день</dt><dd data-images="5">5</dd></div>
+      </dl>
+      <p class="price"><span>50 ₽ за 30 дней</span> <span>120 ₽ за 90 дней</span></p>
+      <small>За 90 дней вы экономите 30 ₽ (20%)</small>
+    </section>
+  </div>
+  <div class="plan-caption">
+    <p>Лимиты обновляются в полночь по Москве.</p>
+    <a href="./models.html">Сравнить модели</a>
+  </div>
+  <div id="est-fallback">
+    <p>Если расчёт не открылся, сравните числа в таблице выше. Для автоматического расчёта нужен JavaScript.</p>
+  </div>
+  <section class="planner" id="estimate" aria-labelledby="est-heading" tabindex="-1" hidden>
+    <div class="plan-input">
+      <div class="plan-input-heading"><h2 id="est-heading">Сколько нужно в день?</h2>
+        <button id="est-reset" type="button">Сбросить</button>
+      </div>
+      <p id="token-explain">Сложите токены в запросах и ответах.</p>
+      <div class="amounts">
+        <label for="est-tokens">Токены<input id="est-tokens" inputmode="numeric" autocomplete="off" type="text" value="8000" aria-describedby="token-explain"></label>
+        <label for="est-images">Изображения<input id="est-images" inputmode="numeric" autocomplete="off" type="text" value="2"></label>
+      </div>
+      <label class="plan-option"><input id="est-extra" type="checkbox">Нужны «Глубина» или «Фокус»</label>
     </div>
-    <div class="billing-links"><a class="action-link" href="https://app.aishr.cc/account/billing">Открыть подписку и заказы</a><a href="./models.html">Сравнить модели</a></div>
-    <h2>Что доступно бесплатно</h2>
-    <p>В тариф Free входят «Экспресс», «Баланс», «Лайт» и GPT Image. Каждый день доступно 12&nbsp;000 токенов и до 3 изображений.</p>
-    <h2>Как проверить оплату</h2>
-    <p>Откройте «Профиль» → «Управление подпиской». Здесь можно проверить заказ. Если вы только что вернулись со страницы оплаты, нажмите «Обновить статус подписки». Когда платёж подтвердится, в профиле появится Premium.</p>
-    <p><a href="./help.html#contact">Помощь с подпиской</a></p>
-  </main>
+    <div class="plan-output" role="status" aria-atomic="true">
+      <h3 id="est-result"></h3>
+      <p id="est-explain"></p>
+      <div class="gauges" aria-hidden="true">
+        <div><span>Токены</span><span id="est-token-count"></span></div>
+        <progress max="12000" value="0" aria-label="Расход токенов"></progress>
+        <div><span>Изображения</span><span id="est-image-count"></span></div>
+        <progress max="3" value="0" aria-label="Расход изображений"></progress>
+      </div>
+    </div>
+  </section>
+  <p class="actual-plan">Расчёт ориентировочный. Лимит одного запроса зависит от модели. <a href="https://app.aishr.cc/account">Проверить остаток в кабинете</a></p>
+  <section class="payment-note">
+    <div><h2>Подписка и заказы</h2>
+      <p>Оплата на сайте сейчас недоступна. Уже оплатили? Откройте заказ и нажмите «Обновить статус». Если деньги списаны, не платите повторно.</p>
+    </div>
+    <div class="billing-links"><a class="action-link" href="https://app.aishr.cc/account/billing">Мои заказы</a><a href="./help.html#contact">Помощь с подпиской</a></div>
+  </section>
+</main>
 <footer class="product-footer">
   <a class="brand" href="./" aria-label="Aish, главная"><img src="./brand-128.webp" width="38" height="38" alt="">Aish</a>
   <nav aria-label="Приложение и поддержка">

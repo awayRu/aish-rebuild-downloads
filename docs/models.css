@@ -28,6 +28,7 @@ h1 { margin:0; padding:0; border:0; font-size:clamp(1.95rem,4vw,2.55rem) }
 .model-list article.plan small { grid-area:auto; padding:.09rem .5rem; border-radius:6px; background:#221d48 }
 .model-list article.plan[data-plan=free] small { color:#b5d6ff; background:#152345 }
 .model-list article.plan p { font-size:.9rem; margin-top:.15rem }
+.model-list article.plan p strong { display:inline; font-size:inherit; letter-spacing:inherit; color:#f3cfa9; font-weight:600 }
 aside { padding:1.4rem; border:1px solid var(--ui-border); background:#111630; border-radius:16px; align-self:start }
 aside h2:first-child { margin:0 }
 aside p,dd { font-size:.9rem; color:var(--ui-muted) }
