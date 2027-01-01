@@ -21,6 +21,7 @@
   const actions = document.getElementById("file-next");
   const latest = document.getElementById("version-link");
   const trouble = document.getElementById("trouble-link");
+  const mirror = document.getElementById("mirror-link");
   const sizeText = value => new Intl.NumberFormat("ru-RU").format(value);
   let active;
   function report(state, text) {
@@ -82,8 +83,10 @@
         const feedback = {
           "different-size":"Размер отличается от текущего выпуска. Размер в байтах — " + sizeText(file.size) +
              ", ожидается " + sizeText(record.artifact.size) + ". " + (file.size < record.artifact.size
-                 ? "Возможно, загрузка прервалась или у вас другая версия." : "Проверьте версию установщика."),
-          "different":"Размер совпал, но содержимое отличается. Скачайте актуальный файл заново с этой страницы.",
+                 ? "До размера выпуска не хватает " + sizeText(record.artifact.size - file.size) +
+                   " байт. Если загрузка прервалась, нажмите «Продолжить» в списке загрузок браузера."
+                 : "Проверьте версию установщика."),
+          "different":"Размер совпал, но содержимое отличается. Не запускайте файл. Скачайте установщик заново с основного или запасного сервера.",
           "outdated":"На сайте сменился выпуск. Обновите страницу и повторите проверку.",
           "oversize":"Файл слишком большой для проверки в браузере.",
           "unreadable":"Браузер не смог прочитать файл. Выберите его заново."
@@ -96,6 +99,11 @@
           latest.href = "#download-" + platform;
           latest.textContent = "К версии " + record.version + " для " + system;
           trouble.href = "./help.html#" + platform;
+          if (mirror) {
+            mirror.href = "https://app.aishr.cc/download.html#download-" + platform;
+            mirror.textContent = "Запасной сервер для " + system;
+            mirror.hidden = data === "previous";
+          }
           actions.hidden = false;
         }
       };

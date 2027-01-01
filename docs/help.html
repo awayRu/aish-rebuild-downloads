@@ -20,7 +20,7 @@
   <link rel="preload" href="./fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./interface-tokens.css?v=36.1"><link rel="stylesheet" href="./legal.css?v=3">
   <link rel="stylesheet" href="./product.css?v=36.1">
-  <script defer src="./product.js?v=36.2"></script>
+  <script defer src="./product.js?v=36.3"></script>
 </head>
 <body class="lightweight page-help">
 <a href="#main" class="skip">К содержанию</a>
@@ -61,9 +61,15 @@
     </details>
     <details id="android" data-question="install" data-keys="android андроид установка пакет поврежден сбой смартфон телефон apk">
       <summary>Android пишет «Пакет повреждён». Что делать?</summary>
-      <p>Проверьте, что загрузка завершена и размер APK совпадает с указанным на странице <a href="./download.html#download-android">скачивания для Android</a>. Если размер меньше, загрузите файл заново через устойчивое подключение. Открывайте его из папки «Загрузки».</p>
+      <p>Проверьте, что загрузка завершена и размер APK совпадает с указанным на странице <a href="./download.html#download-android">скачивания для Android</a>. Если размер меньше, попробуйте <a href="#transfer">продолжить загрузку или сменить сервер</a>. Открывайте его из папки «Загрузки».</p>
       <p>Если размер верный, <a href="./download.html#check">проверьте файл в браузере</a>. Aish сравнит его с текущим выпуском прямо на устройстве. То же можно сделать с установщиком Windows.</p>
       <p>Для обновления устанавливайте APK поверх текущей версии. Удаление приложения может стереть локальную историю. Если ошибка повторится, сообщите поддержке модель устройства, версию системы и размер файла.</p>
+    </details>
+    <details id="transfer" data-question="install" data-keys="скачать не скачивается прервалось обрыв сети медленно загрузка файл интернет вайфай запасной сервер зеркало докачка android windows apk exe">
+      <summary>Загрузка прервалась или не начинается</summary>
+      <p>Откройте список загрузок браузера и нажмите «Продолжить». Если такой кнопки нет, скачайте файл заново. Обе площадки поддерживают докачку.</p>
+      <p>На запасном сервере доступны сборки <a href="https://app.aishr.cc/download.html#download-android" referrerpolicy="no-referrer">для Android</a> и <a href="https://app.aishr.cc/download.html#download-windows" referrerpolicy="no-referrer">для Windows</a>. После скачивания <a href="./download.html#check">проверьте установщик</a> на своём устройстве.</p>
+      <p>Если ошибка повторяется, <a href="https://app.aishr.cc/account/support?category=install#compose-support">напишите в поддержку</a>. Укажите устройство, тип сети, размер полученного файла и текст ошибки.</p>
     </details>
     <details id="device" data-question="login" data-keys="перенос данных новый телефон устройство аккаунт вход личный кабинет ПК Windows почта тариф">
       <summary>Как войти на другом устройстве?</summary>
